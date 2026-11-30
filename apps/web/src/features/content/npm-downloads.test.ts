@@ -2,6 +2,7 @@ import type { NpmDownloadsModel } from "@richtillman/ui/models.ts"
 import {
   FEATURED_MCP_PACKAGES,
   NPM_DOWNLOADS_SEED,
+  PUBLISHED_PACKAGE_COUNT,
   PUBLISHED_PACKAGES
 } from "@richtillman/ui/npm-packages.ts"
 import { describe, expect, it, beforeEach } from "vitest"
@@ -199,6 +200,60 @@ describe("npm downloads", () => {
         NPM_DOWNLOADS_SEED.packages.some((entry) => entry.name === name)
       )
     ).toBe(true)
+  })
+
+  it("states the published package count, including the one npm cannot serve yet", () => {
+    const metrics = applyNpmDownloads(
+      [{ value: NPM_DOWNLOADS_TOKEN, label: "{{npm_package_count}}" }],
+      NPM_DOWNLOADS_SEED
+    )
+
+    expect(metrics[0].label).toBe(String(PUBLISHED_PACKAGE_COUNT))
+    expect(PUBLISHED_PACKAGE_COUNT).toBeGreaterThan(PUBLISHED_PACKAGES.length)
+  })
+
+  it("names the caller, so a bot-managed CDN answers with a count", async () => {
+    const agents: (string | null)[] = []
+    const fetchImpl = async (_input: RequestInfo | URL, init?: RequestInit) => {
+      const headers = init?.headers as Record<string, string> | undefined
+      agents.push(headers?.["user-agent"] ?? null)
+      return pointResponse(100)
+    }
+
+    await fetchNpmDownloads({ fetchImpl })
+
+    expect(agents.length).toBe(PUBLISHED_PACKAGES.length)
+    expect(agents.every((agent) => typeof agent === "string" && agent.length > 0)).toBe(true)
+  })
+
+  it("retries once when the API answers with a server error", async () => {
+    let calls = 0
+    const fetchImpl = async (input: RequestInfo | URL) => {
+      calls += 1
+      if (packageNameFrom(requestUrl(input)) === "forgekit-radix-mcp" && calls <= 2) {
+        return new Response("boom", { status: 503 })
+      }
+      return pointResponse(100)
+    }
+
+    const result = await fetchNpmDownloads({ fetchImpl })
+
+    expect(result.live).toBe(true)
+    expect(result.packages).toHaveLength(PUBLISHED_PACKAGES.length)
+  })
+
+  it("does not retry a 404, because a missing count is an answer", async () => {
+    let calls = 0
+    const fetchImpl = async (input: RequestInfo | URL) => {
+      if (packageNameFrom(requestUrl(input)) === "forgekit-radix-mcp") {
+        calls += 1
+        return new Response("not found", { status: 404 })
+      }
+      return pointResponse(100)
+    }
+
+    await expect(fetchNpmDownloads({ fetchImpl })).rejects.toThrow(/forgekit-radix-mcp/)
+    expect(calls).toBe(1)
   })
 
   it("leaves no hardcoded download figure in the content", () => {
