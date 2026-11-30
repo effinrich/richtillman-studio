@@ -7,7 +7,7 @@ export const CASE_STUDY_DETAIL_SECTIONS: Record<string, CaseStudyDetailSection[]
   "nx-monorepo": [
     {
       label: "Role",
-      body: "Staff Frontend Engineer, promoted to Tech Lead and then Engineering Director from Jul 2022 to May 2024, leading frontend strategy and coordinating delivery across three cross-functional teams (15+ people) on the Redesign Health Platform Portal."
+      body: "Staff Frontend Engineer, promoted to Tech Lead and then Engineering Director from Jul 2022 to Apr 2024, leading frontend strategy and coordinating delivery across three cross-functional teams (15+ people) on the Redesign Health Platform Portal."
     },
     {
       label: "Architecture",
@@ -62,12 +62,12 @@ export const CASE_STUDY_DETAIL_SECTIONS: Record<string, CaseStudyDetailSection[]
   ],
   "design-system-scale": [
     {
-      label: "Freebird (2016–2021)",
+      label: "Freebird (2016-2021)",
       body: "Built one of the earliest production React UI libraries on Storybook: 200 components across B2B, B2C, and React Native from a single system. That library removed the need for separate iOS and Android frontend teams."
     },
     {
-      label: "Redesign Health (2022–2024)",
-      body: "Spearheaded a 50+ component React design system in Storybook + Chromatic with a Next.js docs site, cutting dev time ~30% across a 10–15 engineer org. Chromatic caught visual regressions pre-merge; Zustand-backed data-viz components cut rendering overhead."
+      label: "Redesign Health (2022-2024)",
+      body: "Spearheaded a 74-component React design system in Storybook + Chromatic with a Next.js docs site, cutting dev time ~30% across a 10-15 engineer org. Chromatic caught visual regressions pre-merge; Zustand-backed data-viz components cut rendering overhead."
     },
     {
       label: "Handoff",

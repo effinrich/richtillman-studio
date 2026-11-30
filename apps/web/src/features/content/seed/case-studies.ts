@@ -18,14 +18,14 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: "nx-monorepo",
     title: "Redesign Health Platform Portal",
-    subtitle: "Staff Frontend → Tech Lead → Engineering Director, Jul 2022–May 2024",
+    subtitle: "Staff Frontend → Tech Lead → Engineering Director, Jul 2022 - Apr 2024",
     tags: ["Nx", "Monorepo", "React 19", "Chakra UI v3"],
     summary:
       "Double-promoted to Engineering Director while staying hands-on. Led frontend strategy for an Nx monorepo running the Platform Portal, a mock API server, and a shared design system, coordinating async delivery across three cross-functional teams (15+ people).",
     metrics: [
       { label: "Team members", value: "15+" },
       { label: "Cross-functional teams", value: "3" },
-      { label: "Design system components", value: "50+" }
+      { label: "Design system components", value: "74" }
     ],
     image: "/images/case-studies/nx-monorepo.png"
   },
@@ -80,10 +80,10 @@ export const CASE_STUDIES: CaseStudy[] = [
     subtitle: "Freebird 200-component library → Redesign Health Chromatic workflow",
     tags: ["Storybook", "Chromatic", "React Native", "Figma"],
     summary:
-      "At Freebird (2016–2021), built one of the earliest production React UI libraries on Storybook: 200 components across B2B, B2C, and React Native. At Redesign Health, spearheaded a 50+ component React design system with Storybook + Chromatic that cut dev time ~30% across a 10–15 engineer org.",
+      "At Freebird (2016-2021), built one of the earliest production React UI libraries on Storybook: 200 components across B2B, B2C, and React Native. At Redesign Health, spearheaded a 74-component React design system with Storybook + Chromatic that cut dev time ~30% across a 10-15 engineer org.",
     metrics: [
       { label: "Freebird components", value: "200" },
-      { label: "Redesign DS components", value: "50+" },
+      { label: "Redesign DS components", value: "74" },
       { label: "Dev time reduction", value: "~30%" }
     ]
   }
