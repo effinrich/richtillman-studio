@@ -4,6 +4,7 @@ import type { Metric } from "@richtillman/ui/models.ts"
 import {
   FEATURED_MCP_PACKAGES,
   NPM_DOWNLOADS_SEED,
+  PUBLISHED_PACKAGE_COUNT,
   PUBLISHED_PACKAGES,
   sumDownloads
 } from "@richtillman/ui/npm-packages.ts"
@@ -14,7 +15,23 @@ import type { CaseStudy, Project, ResumeContent } from "#/features/content/seed-
 const NPM_DOWNLOADS_ENDPOINT = "https://api.npmjs.org/downloads/point/last-year"
 const CACHE_TTL_MS = 60 * 60 * 1000
 const FAILURE_BACKOFF_MS = 5 * 60 * 1000
-const REQUEST_TIMEOUT_MS = 1500
+
+/**
+ * The npm API is fronted by Cloudflare, so a cold origin can take a little
+ * over a second. A 1.5s budget was cutting that off and the read failed
+ * closed every time, which is why the site said the API was unreachable.
+ */
+const REQUEST_TIMEOUT_MS = 4000
+
+/** One retry, for a blip. A 4xx is an answer, not a blip. */
+const RETRY_DELAY_MS = 250
+
+/**
+ * The Workers runtime sends no User-Agent of its own, and npm's CDN sits
+ * behind Cloudflare's bot management. Naming the caller is what a public API
+ * client does, and it is the difference between a 200 and a 403.
+ */
+const NPM_USER_AGENT = "richtillman.xyz (npm download counter)"
 
 export const NPM_DOWNLOADS_TOKEN = "{{npm_downloads}}"
 export const FEATURED_NPM_DOWNLOADS_TOKEN = "{{featured_npm_downloads}}"
@@ -144,24 +161,62 @@ function readPointResponse(body: unknown, name: string): { downloads: number; en
   return { downloads, end: typeof end === "string" ? end : "" }
 }
 
+/**
+ * A status the API answered with, as opposed to a transport failure. A 4xx
+ * means the package is published but npm's download index does not serve it
+ * yet, and retrying cannot change that.
+ */
+class NpmApiStatusError extends Error {
+  readonly status: number
+
+  constructor(status: number, name: string) {
+    super(`npm downloads API returned ${status} for ${name}`)
+    this.name = "NpmApiStatusError"
+    this.status = status
+  }
+}
+
+function delay(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms))
+}
+
 async function fetchPackageCount(
   name: string,
   options: NpmDownloadsOptions
 ): Promise<{ name: string; downloads: number; measuredAt: string }> {
   const fetchImpl = options.fetchImpl ?? fetch
   const timeoutMs = options.timeoutMs ?? REQUEST_TIMEOUT_MS
-  const response = await fetchImpl(`${NPM_DOWNLOADS_ENDPOINT}/${encodeURIComponent(name)}`, {
-    signal: AbortSignal.timeout(timeoutMs)
-  })
+  const url = `${NPM_DOWNLOADS_ENDPOINT}/${encodeURIComponent(name)}`
 
-  if (!response.ok) {
-    throw new Error(`npm downloads API returned ${response.status} for ${name}`)
+  let lastError: Error | null = null
+
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    if (attempt > 0) await delay(RETRY_DELAY_MS)
+
+    try {
+      const response = await fetchImpl(url, {
+        signal: AbortSignal.timeout(timeoutMs),
+        headers: { "user-agent": NPM_USER_AGENT, accept: "application/json" }
+      })
+
+      if (!response.ok) {
+        const error = new NpmApiStatusError(response.status, name)
+        if (response.status < 500) throw error
+        lastError = error
+        continue
+      }
+
+      const body: unknown = await response.json()
+      const point = readPointResponse(body, name)
+
+      return { name, downloads: point.downloads, measuredAt: point.end }
+    } catch (error) {
+      if (error instanceof NpmApiStatusError && error.status < 500) throw error
+      lastError = error instanceof Error ? error : new Error(String(error))
+    }
   }
 
-  const body: unknown = await response.json()
-  const point = readPointResponse(body, name)
-
-  return { name, downloads: point.downloads, measuredAt: point.end }
+  throw lastError ?? new Error(`npm downloads API failed for ${name}`)
 }
 
 /**
@@ -219,8 +274,12 @@ export async function getNpmDownloads(
     lastFailureAt = null
     await writeEdgeCache(edgeCache, model)
     return model
-  } catch {
+  } catch (error) {
     lastFailureAt = now
+    // Say why. A silent fallback to the seed is indistinguishable from a
+    // broken measurement, and the Worker log is the only place this is
+    // visible from.
+    console.warn("npm downloads read failed, serving the measured seed", error)
     return cache?.model ?? NPM_DOWNLOADS_SEED
   }
 }
@@ -238,7 +297,7 @@ const TOKEN_RESOLVERS: Record<string, (model: NpmDownloadsModel) => string> = {
   [NPM_DOWNLOADS_TOKEN]: (model) => formatCount(sumDownloads(model)),
   [FEATURED_NPM_DOWNLOADS_TOKEN]: (model) =>
     formatCount(sumDownloads(model, FEATURED_MCP_PACKAGES)),
-  [NPM_PACKAGE_COUNT_TOKEN]: (model) => String(model.packages.length)
+  [NPM_PACKAGE_COUNT_TOKEN]: () => String(PUBLISHED_PACKAGE_COUNT)
 }
 
 const UNRESOLVED_TOKEN = /\{\{\s*[a-z0-9_]+\s*\}\}/i

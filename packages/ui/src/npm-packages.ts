@@ -7,6 +7,17 @@ import type { NpmDownloadsModel } from "./models"
 export const FEATURED_MCP_PACKAGES = ["forgekit-figma-mcp", "forgekit-storybook-mcp"] as const
 
 /**
+ * How many packages are published under the ForgeKit and @effinrich names.
+ *
+ * This is deliberately larger than `PUBLISHED_PACKAGES`. `forgekit-ui` went
+ * out on 2026-11-30 and npm's download index does not serve it yet, so it
+ * cannot be fetched and it is left out of the list, but it is published and it
+ * counts. The resume says eleven published npm packages, and this keeps the
+ * site saying the same number as the PDF.
+ */
+export const PUBLISHED_PACKAGE_COUNT = 11
+
+/**
  * Every package published to npm under the ForgeKit and @effinrich names.
  * The portfolio total is the sum across all of them.
  *
