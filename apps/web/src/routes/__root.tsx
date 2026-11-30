@@ -17,6 +17,23 @@ export const Route = createRootRoute({
         name: "description",
         content:
           "Principal Frontend Engineer building design systems, Nx monorepos, and AI-native developer tooling."
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "Rich Tillman" },
+      { property: "og:image", content: "https://richtillman.xyz/og.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      {
+        property: "og:image:alt",
+        content:
+          "Rich Tillman. Design systems and developer tools that hold up in production."
+      },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://richtillman.xyz/og.jpg" },
+      {
+        name: "twitter:image:alt",
+        content:
+          "Rich Tillman. Design systems and developer tools that hold up in production."
       }
     ],
     links: [
