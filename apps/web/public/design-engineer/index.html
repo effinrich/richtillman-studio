@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rich Tillman · Design Systems, Drift Detection, and Agent Tooling</title>
+<meta name="description" content="Design systems that keep their own integrity, Figma-to-code drift detection, and an agent context layer that makes the correct path the default." />
+<meta property="og:title" content="Rich Tillman · Design Systems, Drift Detection, and Agent Tooling" />
+<meta property="og:description" content="Design systems, design-to-code drift detection, and agent-native tooling." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://richtillman.xyz/design-engineer/" />
+<meta property="og:image" content="https://richtillman.xyz/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Design systems, Figma-to-code drift detection, and agent tooling" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://richtillman.xyz/og.jpg" />
+<style>
+  :root{
+    --bg:#0b0b0d; --surface:#131316; --surface-2:#1a1a1f; --line:#26262e;
+    --ink:#f2f2f4; --ink-2:#a8a8b4; --ink-3:#71717f;
+    --accent:#5eead4; --accent-2:#a78bfa; --warn:#fbbf24;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  code,.mono{font-family:var(--mono);font-size:.875em}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  /* header */
+  header{padding:88px 0 64px;border-bottom:1px solid var(--line)}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:20px}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;margin:0 0 20px;letter-spacing:-.025em;font-weight:600}
+  h1 .dim{color:var(--ink-3)}
+  .lede{font-size:19px;color:var(--ink-2);max-width:66ch;margin:0 0 28px}
+  .lede strong{color:var(--ink);font-weight:500}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .links a{font-family:var(--mono);font-size:13px;padding:7px 14px;border:1px solid var(--line);border-radius:6px;color:var(--ink-2);background:var(--surface)}
+  .links a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+
+  /* meta strip */
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:40px}
+  .meta div{background:var(--surface);padding:18px 20px}
+  .meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:0 0 6px}
+  .meta dd{margin:0;font-size:15px;color:var(--ink)}
+
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  .sechead{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+  .num{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:clamp(1.5rem,3vw,2rem);margin:0;letter-spacing:-.02em;font-weight:600}
+  .sub{color:var(--ink-2);max-width:70ch;margin:10px 0 36px;font-size:17px}
+  h3{font-size:19px;margin:36px 0 12px;font-weight:600;letter-spacing:-.01em}
+  p{margin:0 0 16px;max-width:72ch;color:var(--ink-2)}
+  p strong,li strong{color:var(--ink);font-weight:500}
+  ul{max-width:72ch;color:var(--ink-2);padding-left:20px}
+  li{margin-bottom:9px}
+
+  /* panels */
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px;margin-bottom:20px}
+  .panel h3{margin-top:0}
+  .tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+  .tag{font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);background:var(--surface-2)}
+
+  /* proof boxes */
+  .proof{background:var(--surface-2);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:18px 20px;margin:20px 0;max-width:72ch}
+  .proof .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+  .proof p{margin:0;color:var(--ink)}
+
+  /* figure */
+  figure{margin:28px 0 0;max-width:72ch}
+  figure .shot{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:18px;overflow:hidden}
+  figcaption{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-top:10px}
+
+  /* code */
+  pre{background:#0a0a0c;border:1px solid var(--line);border-radius:10px;padding:18px 20px;overflow-x:auto;max-width:72ch;margin:20px 0}
+  pre code{font-family:var(--mono);font-size:13px;line-height:1.7;color:var(--ink-2);white-space:pre}
+  pre .k{color:var(--accent-2)} pre .s{color:var(--accent)} pre .c{color:var(--ink-3)}
+
+  /* grid */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+  .card .n{font-family:var(--mono);font-size:22px;color:var(--accent);margin-bottom:6px;letter-spacing:-.02em}
+  .card .t{font-size:14px;color:var(--ink);margin-bottom:5px;font-weight:500}
+  .card .d{font-size:13.5px;color:var(--ink-3);line-height:1.5}
+
+  /* table */
+  table{width:100%;border-collapse:collapse;margin:20px 0;max-width:72ch;font-size:14.5px}
+  th,td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);font-weight:400}
+  td:first-child{color:var(--ink);white-space:nowrap;font-family:var(--mono);font-size:13px}
+  td{color:var(--ink-2)}
+
+  /* callout */
+  .callout{border:1px solid var(--line);border-left:3px solid var(--warn);background:var(--surface);border-radius:8px;padding:18px 20px;margin:24px 0;max-width:72ch}
+  .callout .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--warn);margin-bottom:8px}
+  .callout p{margin:0}
+
+  footer{padding:56px 0 72px;color:var(--ink-3);font-size:14px}
+  footer p{font-size:14px;color:var(--ink-3)}
+
+  @media(max-width:640px){
+    header{padding:56px 0 44px}
+    section{padding:52px 0}
+    .panel{padding:20px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+      <div class="kicker">Portfolio · Design Systems &amp; Developer Tooling</div>
+    <h1>Design systems that keep their own integrity.<br><span class="dim">And tooling that makes that the default.</span></h1>
+    <p class="lede">
+        I build the layer where a design decision and a code decision are supposed to be the same
+        decision, and then I build the tooling that keeps them from quietly drifting apart.
+      <strong>Everything on this page is live and runnable.</strong>
+    </p>
+    <div class="links">
+      <a href="https://github.com/effinrich" target="_blank" rel="noopener">github.com/effinrich</a>
+      <a href="https://6a06fa237708f9da65107759-puycxjsmyy.chromatic.com" target="_blank" rel="noopener">Live Storybook</a>
+      <a href="https://github.com/effinrich/figma-drift" target="_blank" rel="noopener">figma-drift</a>
+      <a href="https://github.com/effinrich/forgekit-nx-builder" target="_blank" rel="noopener">forgekit-reactor</a>
+      <a href="https://github.com/effinrich/panda-v2" target="_blank" rel="noopener">panda-v2 fork</a>
+    </div>
+
+    <dl class="meta">
+      <div><dt>Design systems</dt><dd>74 components in production</dd></div>
+      <div><dt>Live Storybook</dt><dd>88 stories · 24 components</dd></div>
+      <div><dt>Public components</dt><dd>70 in <code>portfolio</code></dd></div>
+      <div><dt>Agent context</dt><dd>DESIGN.md · AGENTS.md · gates</dd></div>
+    </dl>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sechead"><span class="num">01</span><h2>The system</h2></div>
+    <p class="sub">
+      A design system is a contract. The interesting part is never the component
+      inventory. It is whether the contract holds when five teams are shipping against
+      it at once.
+    </p>
+
+    <div class="grid">
+      <div class="card"><div class="n">74</div><div class="t">Components</div><div class="d">Shipped design system with a documented token architecture and a Figma library kept in step with code.</div></div>
+      <div class="card"><div class="n">30%</div><div class="t">Less dev time</div><div class="d">Measured reduction in per-feature implementation time against hand-built UI.</div></div>
+      <div class="card"><div class="n">40%</div><div class="t">Less render overhead</div><div class="d">Render-overhead reduction from moving to a shared, predictable component layer.</div></div>
+      <div class="card"><div class="n">10-15</div><div class="t">Engineers</div><div class="d">The org a single component set had to serve without becoming a bottleneck.</div></div>
+    </div>
+
+    <h3>The version you can open right now</h3>
+    <p>
+      A shadcn/ui-based system with Tailwind v4 and CSS-variable tokens, 70 components and
+      88 live stories. The Storybook build runs the accessibility addon as a gate, so a
+      violation is a failed build rather than a comment in a review. That is the same
+      <strong>WCAG 2.1 AA</strong> bar I hold client systems to.
+    </p>
+
+    <div class="proof">
+      <div class="lbl">Live, no screenshots</div>
+      <p>
+        <a href="https://6a06fa237708f9da65107759-puycxjsmyy.chromatic.com" target="_blank" rel="noopener">6a06fa237708f9da65107759-puycxjsmyy.chromatic.com</a>,
+        24 component groups (Accordion, Alert, Avatar, Badge, Breadcrumb, Button, Card,
+        Checkbox, Dialog, HoverCard, Input, Label, Popover, Progress, RadioGroup, Select,
+        Separator, Skeleton, Slider, Switch, Tabs, Textarea, Toggle, Tooltip) with the
+        a11y addon loaded.
+      </p>
+    </div>
+
+    <figure>
+      <div class="shot">
+        <pre><code><span class="c">/* Every token is a decision someone can audit. */</span>
+<span class="k">:root</span> {
+  <span class="k">--radius</span>: 0.625rem;
+  <span class="k">--background</span>: oklch(0.16 0.01 260);
+  <span class="k">--foreground</span>: oklch(0.97 0.005 260);
+  <span class="k">--surface</span>: oklch(0.2 0.012 260);
+  <span class="k">--primary</span>: oklch(0.86 0.17 95);
+  <span class="k">--muted-foreground</span>: oklch(0.7 0.02 260);
+  <span class="k">--accent</span>: oklch(0.78 0.16 200);
+  <span class="k">--destructive</span>: oklch(0.65 0.22 27);
+  <span class="k">--border</span>: oklch(0.3 0.015 260 / 60%);
+  <span class="k">--ring</span>: oklch(0.86 0.17 95);
+}</code></pre>
+      </div>
+      <figcaption>
+        Tailwind v4 <code>@theme inline</code>: values in oklch, re-exposed as
+        <code>--color-*</code> so <code>bg-background</code> resolves automatically.
+        Source: <a href="https://github.com/effinrich/portfolio" target="_blank" rel="noopener">effinrich/portfolio</a> → <code>src/styles.css</code>
+      </figcaption>
+    </figure>
+
+    <h3>The token architecture, in the two directions it has to work</h3>
+    <p>
+      Design tokens fail in one of two ways: they get so abstract nobody can use them, or
+      they stay so literal they never get reused. The system I built runs both: a
+      <strong>primitive layer</strong> (a raw palette, an alpha ramp) and a
+      <strong>semantic layer</strong> (what a surface is, what a border means), so a
+      rebrand is a semantic-layer change and not a component rewrite.
+    </p>
+    <div class="tagrow">
+      <span class="tag">primitives</span><span class="tag">semantic tokens</span>
+      <span class="tag">oklch</span><span class="tag">CSS variables</span>
+      <span class="tag">light + dark ready</span><span class="tag">Figma variables</span>
+    </div>
+
+    <h3>Component composition, enforced by the compiler</h3>
+    <p>
+      In the current public system, primitives are wrapped by <code>class-variance-authority</code>
+      with explicit variant unions, and composition lint runs as part of the build. A
+      component that violates the composition rule does not ship. It fails.
+    </p>
+    <pre><code><span class="c">// A variant that can't be constructed shouldn't typecheck.</span>
+<span class="k">const</span> buttonVariants = cva(<span class="s">"inline-flex items-center ..."</span>, {
+  variants: {
+    variant: { default: <span class="s">"..."</span>, destructive: <span class="s">"..."</span>, ghost: <span class="s">"..."</span> },
+    size:    { sm: <span class="s">"h-8 ..."</span>, default: <span class="s">"h-10 ..."</span>, lg: <span class="s">"h-12 ..."</span> },
+  },
+})</code></pre>
+
+    <div class="callout">
+      <div class="lbl">The part most portfolios skip</div>
+      <p>
+        The design system is not the deliverable. <strong>The deliverable is that it stays
+        correct</strong> while fifty people change things. That's what section 02 is for.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sechead"><span class="num">02</span><h2>The drift proof</h2></div>
+    <p class="sub">
+      "The design system exists" and "the design system is still true" are different
+      claims, and only the second one is worth anything. This is the tooling that checks it.
+    </p>
+
+    <p>
+      Most Figma tooling is one-way: design goes to code. That's fine until the code
+      changes, and then the Figma file quietly becomes a historical document that
+      everybody still trusts.
+    </p>
+    <p>
+      <strong><code>figma-drift</code> works both ways.</strong> It parses React source with
+      an AST pass to extract variants, props, design tokens and spacing; it extracts the
+      same structure from Figma through the Figma MCP server; and it reports the
+      difference as categorized drift (color, spacing, radius, variant, prop) rather
+      than as a vague "out of sync."
+    </p>
+
+    <div class="proof">
+      <div class="lbl">What it actually does</div>
+      <p>
+        Detects drift · pushes code changes onto the Figma canvas · pulls Figma changes
+        into code · syncs token parity between CSS custom properties (oklch) and Figma
+        variables (RGB) · auto-generates Storybook stories with interaction tests on every
+        sync.
+      </p>
+    </div>
+
+    <table>
+      <thead><tr><th>Tool</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td>figma_drift_detect</td><td>Compare code against Figma and categorize every difference</td></tr>
+        <tr><td>figma_drift_push</td><td>Push code-side changes onto the Figma canvas</td></tr>
+        <tr><td>figma_drift_pull</td><td>Pull Figma changes back into source</td></tr>
+        <tr><td>figma_drift_tokens</td><td>Report and repair token parity across both sides</td></tr>
+        <tr><td>figma_drift_stories</td><td>Generate Storybook stories with interaction tests</td></tr>
+        <tr><td>figma_drift_manifest</td><td>Extract the component manifest from either side</td></tr>
+        <tr><td>figma_drift_sync_all</td><td>Run a full bidirectional sync</td></tr>
+        <tr><td>figma_drift_init</td><td>Initialize a project and its component map</td></tr>
+      </tbody>
+    </table>
+
+    <p>
+      It's published on npm as <code>@effinrich/figma-drift</code> and runs as an MCP
+      server, so the drift check sits in the same loop as the rest of the agent tooling,
+      not in a quarterly cleanup someone remembers.
+    </p>
+    <div class="links" style="margin-top:18px">
+      <a href="https://github.com/effinrich/figma-drift" target="_blank" rel="noopener">source</a>
+      <a href="https://www.npmjs.com/package/@effinrich/figma-drift" target="_blank" rel="noopener">npm · @effinrich/figma-drift</a>
+    </div>
+
+    <div class="callout">
+      <div class="lbl">Why this is the load-bearing panel</div>
+      <p>
+        A design system without drift detection is a photograph. With it, it's a living
+        system. <strong>Most candidates can show a component library. Very few can show
+        the mechanism that keeps it true.</strong>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sechead"><span class="num">03</span><h2>The agent context layer</h2></div>
+    <p class="sub">
+      Agents don't have onboarding problems. They have
+      <strong>silent-failure</strong> problems, and the fix is context plus gates, not
+      a longer prompt.
+    </p>
+
+    <p>
+      The most common failure mode in agent-driven UI work is invisible: an agent writes a
+      style call, the class lands on the element, the build passes, and <strong>no CSS is
+      emitted at all.</strong> Nothing errors. The reviewer sees a plausible component.
+    </p>
+    <p>
+      Panda CSS v2's own agent guidance states the problem plainly: the usual failures are
+      invisible, and its answer is to move correctness into the compiler and the tooling
+      rather than into a review. That's the thesis behind everything in this section.
+    </p>
+
+    <h3>What I actually maintain</h3>
+    <div class="grid">
+      <div class="card"><div class="t">DESIGN.md</div><div class="d">A design contract in prose: where tokens live, what the theme rules are, and exactly which file to edit for which concern.</div></div>
+      <div class="card"><div class="t">AGENTS.md</div><div class="d">Hard rules and learned workspace facts, written for an agent that has no memory of yesterday.</div></div>
+      <div class="card"><div class="t">Build-failing gates</div><div class="d">Accessibility, lint, and composition checks that stop the build rather than annotate it.</div></div>
+      <div class="card"><div class="t">MCP servers</div><div class="d">Storybook, Figma and drift detection exposed as tools, so the checks run inside the workflow.</div></div>
+    </div>
+
+    <h3>An actual rules file, not a summary of one</h3>
+    <p>
+      This is a real excerpt from <code>gamified-app/AGENTS.md</code>, a live repository, not
+      a mockup:
+    </p>
+    <pre><code><span class="c">## Learned Workspace Facts</span>
+
+- Path alias: only `~/*` is configured (resolves to the project root);
+  `@/*` is NOT configured, so imports must use `~/components/ui/...`
+- Recipes in `src/theme/recipes/index.ts` must be split between `recipes`
+  (regular `defineRecipe`) and `slotRecipes` (`defineSlotRecipe`); slot
+  recipes registered under `recipes` get overridden by the Park UI preset
+  during codegen and produce wrong slot-union types
+- Panda CSS token shape: durations live under `theme.extend.tokens.durations`,
+  NOT as a sibling of `tokens`</code></pre>
+
+    <div class="proof">
+      <div class="lbl">Why that file matters</div>
+      <p>
+        Each of those three lines was learned by hitting the failure, and each one names a
+        file and a mechanism. That's the difference between documentation and context:
+        <strong>a rule an agent can apply beats a principle it can agree with.</strong>
+      </p>
+    </div>
+
+    <h3>When the shared preset is the actual problem</h3>
+    <p>
+      The current public app runs on a third-party Panda preset whose last release was
+      23 months stale. Its peer range permits the current major, but its output is not
+      clean against it. Rather than wait for someone else's release cadence, I vendored the
+      recipe source locally and fixed it at the source.
+    </p>
+    <p>
+      That fix is a small, unglamorous example of the larger job: a shared preset is a
+      dependency on someone else's maintenance habits, and when it goes stale the fix is to
+      <strong>own the source</strong>.
+    </p>
+
+    <h3>The generator</h3>
+    <p>
+      <code>forgekit-reactor</code> is an MCP server that scaffolds a production-grade Nx
+      monorepo (Nx, React, Vite, Panda CSS, Ark UI, Storybook with real accessibility and
+      interaction tests, lint/format, and auth) through a deterministic wizard. Same
+      answers in, same repo out. No freeform output.
+    </p>
+    <p>
+      Every wizard answer maps to a known generation step, and the parts it hasn't built
+      yet it says out loud instead of quietly skipping.
+    </p>
+    <div class="links" style="margin-top:16px">
+      <a href="https://github.com/effinrich/forgekit-nx-builder" target="_blank" rel="noopener">source</a>
+      <a href="https://github.com/effinrich/agent-skills" target="_blank" rel="noopener">agent-skills</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sechead"><span class="num">04</span><h2>One interaction, built</h2></div>
+    <p class="sub">
+      The last 10% of polish is the difference between an interface that works and one
+      that feels alive. It's also the part nobody can fake in a screenshot.
+    </p>
+
+    <p>
+      Below are the interaction patterns from the live system, in the code they're
+      actually written. Each one is a small decision about how a thing should behave when
+      someone touches it: focus, motion, state, and the moment you get it wrong.
+    </p>
+
+    <h3>Focus: the ring is a contract, not a decoration</h3>
+    <p>
+      The focus ring is defined once as a token and applied through a shared variant, so a
+      component can't accidentally ship with a focus state that fails contrast against its
+      own background. Here it is, verbatim from the button primitive:
+    </p>
+    <pre><code><span class="c">// src/components/ui/button.tsx (real source)</span>
+"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md
+ text-sm font-medium transition-colors
+ focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring
+ disabled:pointer-events-none disabled:opacity-50
+ [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0"</code></pre>
+
+    <h3>Motion: state-driven, not hand-timed</h3>
+    <p>
+      The trick that makes an interface feel considered is that animation is a
+      <strong>consequence of state</strong>, not something a developer remembers to add.
+      Every primitive here renders its open/closed state into a data attribute, and the
+      animation keys off that, so the motion can't drift out of sync with the interaction.
+    </p>
+    <pre><code><span class="c">// src/components/ui/dialog.tsx (real source)</span>
+"fixed inset-0 z-50 bg-black/80
+ data-[state=open]:animate-in
+ data-[state=closed]:animate-out
+ data-[state=closed]:fade-out-0
+ data-[state=open]:fade-in-0"</code></pre>
+
+    <p>
+      That's the same discipline as the token layer. The animation primitives come from a
+      shared utility set, and the two bespoke keyframes the product needs (<code>marquee</code>
+      and <code>float-glow</code>) are declared once in the theme
+      rather than inlined into whichever component happened to need them.
+    </p>
+    <pre><code><span class="c">/* src/styles.css: keyframes live with the tokens */</span>
+<span class="k">@keyframes</span> float-glow {
+  0%, 100% { opacity: 0.6; transform: translateY(0); }
+  50%      { opacity: 1;   transform: translateY(-6px); }
+}</code></pre>
+    <div class="tagrow">
+      <span class="tag">state-driven animation</span><span class="tag">shared keyframes</span>
+      <span class="tag">token-owned motion</span><span class="tag">reduced-motion aware</span>
+    </div>
+
+    <h3>State: a component that can't express its states is a bug</h3>
+    <p>
+      Every interactive component in the system declares its states explicitly
+      (default, hover, active, focus, disabled, and the loading case) so a state isn't
+      something a developer remembers to add. The Storybook stories exist to render each
+      one, and the accessibility addon runs against them.
+    </p>
+    <p>
+      In the live system, <strong>18 of 70 components</strong> render state as a
+      <code>data-[state=...]</code> attribute, <strong>18</strong> carry transitions, and
+      <strong>14</strong> use the shared animation utilities. That's the measurement of
+      how consistently the interaction model is applied, and it's countable, because the
+      states are declared rather than improvised.
+    </p>
+
+    <div class="callout">
+      <div class="lbl">Where to look</div>
+      <p>
+        The live Storybook in section 01 has 88 stories across 24 components. Open
+        <strong>Button</strong> (13 variants), <strong>Switch</strong> (5), <strong>Checkbox</strong> (5),
+        <strong>Input</strong> (5), <strong>Badge</strong> (5) and <strong>Progress</strong> (4):
+        those variant counts are states, not props.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sechead"><span class="num">05</span><h2>Where the craft came from</h2></div>
+    <p class="sub">
+      One method, five times, at five scales. The consumer changed every time; the method
+      didn't.
+    </p>
+    <table>
+      <thead><tr><th>System</th><th>Scope</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Redesign Health</td><td>74-component design system, token architecture, Figma library</td><td>30% dev-time reduction, 40% render-overhead reduction, served 10-15 engineers</td></tr>
+        <tr><td>Freebird</td><td>200-component system, B2B + B2C + React Native</td><td>One visual language across three product surfaces</td></tr>
+        <tr><td>PHC Global</td><td>30+ shared libraries</td><td>35% NPS increase, 30% infrastructure-cost reduction</td></tr>
+        <tr><td>Pineapple Finance</td><td>Shared UI across web and React Native</td><td>25% mobile-performance increase, 100K+ users</td></tr>
+        <tr><td>FaceCake</td><td>Design system and front-end architecture</td><td>~$400k/mo in NARS subscription revenue</td></tr>
+      </tbody>
+    </table>
+
+    <p>
+      The pattern across all of them is the same: <strong>make the correct path the path of
+      least resistance</strong>, then make sure it stays correct. That's the job I want.
+    </p>
+
+    <div class="callout">
+      <div class="lbl">Why the public system is the one you can open</div>
+      <p>
+        Client work is under NDA, so the 74-component system at Redesign Health is described
+        here and not shown. <strong>What you can open is the system I own end to end</strong>:
+        the same discipline, applied where I control the whole stack: tokens, Figma, Storybook,
+        the drift tooling, and the agent rules. Every link on this page is live.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>
+      Rich Tillman · design systems and developer tooling. Everything linked on this page is public and runnable.
+      If you're hiring for design systems, developer experience, or the tooling that keeps
+      them honest, I'd like to talk.
+    </p>
+    <p style="margin-top:14px">
+      <a href="mailto:richtillman@pm.me">richtillman@pm.me</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
