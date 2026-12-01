@@ -202,14 +202,14 @@ describe("npm downloads", () => {
     ).toBe(true)
   })
 
-  it("states the published package count, including the one npm cannot serve yet", () => {
+  it("states the published package count, which matches the fetched list", () => {
     const metrics = applyNpmDownloads(
       [{ value: NPM_DOWNLOADS_TOKEN, label: "{{npm_package_count}}" }],
       NPM_DOWNLOADS_SEED
     )
 
     expect(metrics[0].label).toBe(String(PUBLISHED_PACKAGE_COUNT))
-    expect(PUBLISHED_PACKAGE_COUNT).toBeGreaterThan(PUBLISHED_PACKAGES.length)
+    expect(PUBLISHED_PACKAGE_COUNT).toBe(PUBLISHED_PACKAGES.length)
   })
 
   it("names the caller, so a bot-managed CDN answers with a count", async () => {
