@@ -69,7 +69,7 @@ export function NavigationBar({ activeItem = "home", isAvailable = true }: Navig
               Rich Tillman
               <span className="hidden font-normal text-white/50 lg:inline">
                 {" "}
-                / Principal Frontend Engineer
+                / Staff Software Engineer
               </span>
             </span>
           </a>

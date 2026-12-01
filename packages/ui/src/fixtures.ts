@@ -182,7 +182,7 @@ export const SAMPLE_TESTIMONIALS: TestimonialModel[] = [
 ]
 
 export const SAMPLE_RESUME: ResumeModel = {
-  summary: "Principal Frontend Engineer — design systems, Nx monorepos, AI-native tooling.",
+  summary: "Staff Software Engineer — design systems, Nx monorepos, AI-native tooling.",
   experience: [
     {
       title: "Engineering Director",

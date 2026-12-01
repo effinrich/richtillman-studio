@@ -9,12 +9,12 @@
 <meta property="og:description" content="Design systems, design-to-code drift detection, and agent-native tooling." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://richtillman.xyz/design-engineer/" />
-<meta property="og:image" content="https://richtillman.xyz/og.jpg" />
+<meta property="og:image" content="https://richtillman.xyz/og-design-engineer.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Design systems, Figma-to-code drift detection, and agent tooling" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://richtillman.xyz/og.jpg" />
+<meta name="twitter:image" content="https://richtillman.xyz/og-design-engineer.jpg" />
 <style>
   :root{
     --bg:#0b0b0d; --surface:#131316; --surface-2:#1a1a1f; --line:#26262e;
@@ -88,6 +88,20 @@
   .card .t{font-size:14px;color:var(--ink);margin-bottom:5px;font-weight:500}
   .card .d{font-size:13.5px;color:var(--ink-3);line-height:1.5}
 
+  /* selected work */
+  .work{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:26px;margin-bottom:16px}
+  .workhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+  .workhead h3{margin:0;font-size:18px}
+  .workhead .mark{font-family:var(--mono);font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:5px;padding:1px 8px}
+  .workhead .period{font-family:var(--mono);font-size:12px;color:var(--ink-3)}
+  .work .sum{color:var(--ink-2);font-size:15px;margin:0 0 18px;max-width:78ch}
+  .work dl{display:grid;grid-template-columns:116px 1fr;gap:10px 20px;margin:0;font-size:14.5px}
+  .work dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);padding-top:3px}
+  .work dd{margin:0;color:var(--ink-2);max-width:78ch}
+  .work .links{margin-top:18px}
+  .work .callout{margin:18px 0 0}
+  .work .note{font-size:13.5px;color:var(--ink-3);margin-top:14px;max-width:78ch}
+
   /* table */
   table{width:100%;border-collapse:collapse;margin:20px 0;max-width:72ch;font-size:14.5px}
   th,td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
@@ -107,6 +121,9 @@
     header{padding:56px 0 44px}
     section{padding:52px 0}
     .panel{padding:20px}
+    .work{padding:20px}
+    .work dl{grid-template-columns:1fr;gap:2px 0}
+    .work dd{margin-bottom:12px}
   }
 </style>
 </head>
@@ -126,6 +143,9 @@
       <a href="https://6a06fa237708f9da65107759-puycxjsmyy.chromatic.com" target="_blank" rel="noopener">Live Storybook</a>
       <a href="https://github.com/effinrich/figma-drift" target="_blank" rel="noopener">figma-drift</a>
       <a href="https://github.com/effinrich/forgekit-nx-builder" target="_blank" rel="noopener">forgekit-reactor</a>
+      <a href="https://github.com/effinrich/forgekit-ui" target="_blank" rel="noopener">forgekit-ui</a>
+      <a href="https://forgekit-ui-vxsz.vercel.app" target="_blank" rel="noopener">ForgeKit UI docs</a>
+      <a href="https://www.npmjs.com/package/forgekit-ui" target="_blank" rel="noopener">forgekit-ui@0.1.0</a>
       <a href="https://github.com/effinrich/panda-v2" target="_blank" rel="noopener">panda-v2 fork</a>
     </div>
 
@@ -470,7 +490,248 @@
 
 <section>
   <div class="wrap">
-    <div class="sechead"><span class="num">05</span><h2>Where the craft came from</h2></div>
+    <section id="work">
+  <div class="wrap">
+    <div class="sechead"><span class="num">05</span><h2>Selected work</h2></div>
+    <p class="sub">
+      Each build below is a thing you can open. The task, my contribution, the
+      tools and the reported outcome are stated so a reader can check them
+      against the source rather than take a summary on trust.
+    </p>
+
+    <div class="grid">
+      <div class="card"><div class="n">A / 01</div><div class="t">Systems that scale across teams</div><div class="d">Architecture, component libraries, and adoption. 74 components at Redesign Health; 200 at Freebird, with Storybook, Chromatic, and shared libraries. Now publicly: ForgeKit UI, 84 components on Ark UI and Panda CSS.</div></div>
+      <div class="card"><div class="n">B / 02</div><div class="t">Graphics that live in the browser</div><div class="d">Browser AR for NARS with OpenCV, Emscripten, WebGL, Three.js, and Pixi.js. Mapbox risk heatmaps, route simulations, and 20+ visualization components.</div></div>
+      <div class="card"><div class="n">C / 03</div><div class="t">Design context, made executable</div><div class="d">ForgeKit UI ships a registry, agent guidance and a local MCP server. The earlier ForgeKit CLI connected Figma variables to typed themes; TokenCast previewed and compiled themes in real time.</div></div>
+    </div>
+
+    <div class="work" id="work-forgekit-ui">
+      <div class="workhead">
+        <span class="num">01</span>
+        <h3>ForgeKit UI</h3>
+        <span class="mark">UI</span>
+        <span class="period">Public UI kit · v0.1.0</span>
+      </div>
+      <p class="sum">A React component kit built on Ark UI and Panda CSS v2, created by Rich: 84 registered components, 10 reusable page blocks, and two semantic themes. This portfolio's buttons, badges, cards and text fields are its published components.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Build reusable React primitives and page compositions with semantic theming, and make the design context discoverable for coding agents.</dd>
+        <dt>Contribution</dt>
+        <dd>Created the component, recipe and theme system: Obsidian Dark and Alabaster Light semantic themes; a theme builder exporting CSS custom properties, Panda preset overrides and JSON tokens; CLI scaffolding, a machine-readable registry, agent guidance, and a local MCP server for component, token and block discovery.</dd>
+        <dt>Outcome</dt>
+        <dd>Published forgekit-ui@0.1.0 with live documentation. Catalog scope: 84 components and 10 page blocks.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Ark UI</span><span class="tag">Panda CSS</span><span class="tag">MCP</span></div>
+      <div class="links"><a href="https://forgekit-ui-vxsz.vercel.app/" target="_blank" rel="noopener">Live docs</a><a href="https://github.com/effinrich/forgekit-ui" target="_blank" rel="noopener">GitHub repo</a><a href="https://www.npmjs.com/package/forgekit-ui/v/0.1.0" target="_blank" rel="noopener">npm v0.1.0</a></div>
+    </div>
+
+    <div class="work" id="work-forgekit-bridge">
+      <div class="workhead">
+        <span class="num">02</span>
+        <h3>ForgeKit Bridge</h3>
+        <span class="mark">↔</span>
+        <span class="period">Private repository · public demo</span>
+      </div>
+      <p class="sum">A local two-way bridge that turns a Storybook design system into real, editable Figma components, and turns Figma layout edits back into reviewed source changes.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Move between Storybook component definitions and editable Figma components, then review Figma layout edits as source changes.</dd>
+        <dt>Contribution</dt>
+        <dd>Author-reported: built the local Storybook capture, Figma plugin, Express registry, typed story write-back and Storybook addon panel. Repository implementation and test results have not been independently audited here.</dd>
+        <dt>Outcome</dt>
+        <dd>A public illustrated workflow demo and an author-supplied technical case study. The implementation remains private; targets, reported counts and known limits are detailed below.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">Nx monorepo</span><span class="tag">Bun</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Storybook</span><span class="tag">Playwright</span><span class="tag">Express</span><span class="tag">Figma Plugin API</span><span class="tag">zod</span><span class="tag">axe-core</span><span class="tag">Tailwind v4</span><span class="tag">Panda CSS</span></div>
+      <div class="links"><a href="https://n5gnv47iz6ay0.space.mcode.io/media/forgekit-round-trip-1080p.mp4" target="_blank" rel="noopener">Open hosted film</a><a href="https://n5gnv47iz6ay0.space.mcode.io/media/forgekit-round-trip-1080p.mp4" target="_blank" rel="noopener">Open the workflow film</a></div>
+      <div class="callout"><div class="lbl">Note</div><p>Separate from ForgeKit UI and the earlier ForgeKit CLI/MCP project. This film uses real UI captures with AI-assisted motion and editing, not an unedited end-to-end recording.</p></div>
+    </div>
+
+    <div class="work" id="work-token-pipeline">
+      <div class="workhead">
+        <span class="num">03</span>
+        <h3>Token Pipeline</h3>
+        <span class="mark">{T}</span>
+        <span class="period">Public reference implementation</span>
+      </div>
+      <p class="sum">Figma variables become a committed JSON contract, generated CSS custom properties and a typed TypeScript API in a pnpm + Nx workspace.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Connect design variables to application code through a reviewable artifact, without contacting Figma during a build.</dd>
+        <dt>Contribution</dt>
+        <dd>Implements a local Figma export, artifact-driven generation, a generated-file drift check and compile-time tests that reject unknown or incorrectly cased token names.</dd>
+        <dt>Outcome</dt>
+        <dd>Public source and a technical write-up document the contract and its checks. No production adoption, time savings or passing test-run results are claimed here.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">Figma variables</span><span class="tag">TypeScript</span><span class="tag">CSS custom properties</span><span class="tag">Nx</span><span class="tag">pnpm</span></div>
+      <div class="links"><a href="https://github.com/effinrich/token-pipeline" target="_blank" rel="noopener">Source &amp; design decisions</a><a href="https://github.com/effinrich/token-pipeline/blob/main/libs/tokens/src/type-contract.test.ts" target="_blank" rel="noopener">Compile-time tests</a><a href="https://dev.to/effinrich/design-tokens-as-a-compile-time-contract-figma-variables-to-a-typed-typescript-api-1fnn" target="_blank" rel="noopener">Technical article</a></div>
+      <div class="callout"><div class="lbl">Note</div><p>Separate from TokenCast and the ForgeKit projects. Repository documentation and selected source files were reviewed; the project was not installed or executed for this portfolio.</p></div>
+    </div>
+
+    <div class="work" id="work-forgekit">
+      <div class="workhead">
+        <span class="num">04</span>
+        <h3>ForgeKit CLI + MCP</h3>
+        <span class="mark">F</span>
+        <span class="period">Independent · 2024-present</span>
+      </div>
+      <p class="sum">Open-source CLI and MCP tooling that carried Figma variables into React and Storybook workspaces.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Connect Figma variables to React and Storybook production workspaces and make design context available to AI coding agents.</dd>
+        <dt>Contribution</dt>
+        <dd>Built independent open-source CLI and MCP tooling bridging Figma variables with React and Storybook workspaces; extracted tokens into typed themes for Tailwind, Chakra UI, and shadcn/ui.</dd>
+        <dt>Outcome</dt>
+        <dd>A design-to-code workflow for product teams and AI coding agents. Install counts intentionally omitted: the source resume lists conflicting figures.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">TypeScript</span><span class="tag">Nx</span><span class="tag">Figma MCP</span><span class="tag">Storybook MCP</span></div>
+      <div class="links"><a href="https://forgekit.cloud" target="_blank" rel="noopener">forgekit.cloud</a></div>
+    </div>
+
+    <div class="work" id="work-redesign">
+      <div class="workhead">
+        <span class="num">05</span>
+        <h3>Design systems at scale</h3>
+        <span class="mark">R</span>
+        <span class="period">Redesign Health · 2022-2024</span>
+      </div>
+      <p class="sum">A shared React system and visualization layer for multiple product teams.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Build reusable React components adopted across teams and reduce rendering overhead for large datasets.</dd>
+        <dt>Contribution</dt>
+        <dd>As Staff Frontend Engineer &amp; Tech Lead, later Engineering Director, led three cross-functional teams with 15+ members combined while staying hands-on; built a 74-component React system with Storybook and Chromatic, and 20+ visualization components.</dd>
+        <dt>Outcome</dt>
+        <dd>Resume reports a 30% development-time reduction and a 40% reduction in rendering overhead. Promoted twice.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">React</span><span class="tag">Storybook</span><span class="tag">Chromatic</span><span class="tag">Data visualization</span></div>
+    </div>
+
+    <div class="work" id="work-facecake">
+      <div class="workhead">
+        <span class="num">06</span>
+        <h3>Browser-based AR</h3>
+        <span class="mark">AR</span>
+        <span class="period">FaceCake · 2010-2016</span>
+      </div>
+      <p class="sum">Virtual try-on for NARS Cosmetics, with image processing and 3D graphics running in the browser.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Run real-time computer vision and virtual makeup try-on in the browser for NARS Cosmetics.</dd>
+        <dt>Contribution</dt>
+        <dd>Built browser AR using OpenCV compiled to JavaScript via Emscripten, getUserMedia, WebGL, Three.js, Pixi.js, and a Firebase CMS. Partnered with the creator of Pixi.js.</dd>
+        <dt>Outcome</dt>
+        <dd>Resume reports an approximately $400K/month revenue lift.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">OpenCV</span><span class="tag">Emscripten</span><span class="tag">WebGL</span><span class="tag">Three.js</span><span class="tag">Pixi.js</span></div>
+      <div class="callout"><div class="lbl">Note</div><p>No source project URL was supplied; no live demo is linked.</p></div>
+    </div>
+
+    <div class="work" id="work-freebird">
+      <div class="workhead">
+        <span class="num">07</span>
+        <h3>200-component system</h3>
+        <span class="mark">200</span>
+        <span class="period">Freebird · 2016-2021</span>
+      </div>
+      <p class="sum">A Storybook design system spanning B2B, B2C, and React Native products.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Unify UI components across B2B, B2C, and React Native products.</dd>
+        <dt>Contribution</dt>
+        <dd>Created a 200-component Storybook system; served as primary design-engineering liaison across client, sales, and marketing; built D3 dashboards.</dd>
+        <dt>Outcome</dt>
+        <dd>A 200-component system supporting product experiences and data dashboards.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">React</span><span class="tag">React Native</span><span class="tag">Storybook</span><span class="tag">NestJS</span><span class="tag">D3.js</span></div>
+    </div>
+
+    <div class="work" id="work-pineapple">
+      <div class="workhead">
+        <span class="num">08</span>
+        <h3>Shared UI, mobile speed</h3>
+        <span class="mark">P1</span>
+        <span class="period">Pineapple · 2022</span>
+      </div>
+      <p class="sum">An Nx monorepo, shared UI library, and Expo / React Native foundation.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Create a cross-platform client app with a shared UI library and optimize mobile interface performance.</dd>
+        <dt>Contribution</dt>
+        <dd>Led frontend work across an Nx monorepo, shared UI library, Expo/React Native apps, and a NestJS backend.</dd>
+        <dt>Outcome</dt>
+        <dd>Resume reports a 25% mobile performance optimization for 100K+ users.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">Nx</span><span class="tag">Expo</span><span class="tag">React Native</span><span class="tag">NestJS</span></div>
+    </div>
+
+    <div class="work" id="work-phc">
+      <div class="workhead">
+        <span class="num">09</span>
+        <h3>Mapping risk</h3>
+        <span class="mark">M</span>
+        <span class="period">PHC Global · 2021-2022</span>
+      </div>
+      <p class="sum">Mapbox COVID risk heatmaps and interactive route simulations.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Track real-time COVID risk zones for ground-team scheduling and simulate alternate transit entry pathways.</dd>
+        <dt>Contribution</dt>
+        <dd>As founding frontend engineer, built a Mapbox COVID risk heatmap and interactive route simulations with shared Nx libraries.</dd>
+        <dt>Outcome</dt>
+        <dd>Interactive map-based risk and route experiences.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">Mapbox</span><span class="tag">Nx</span><span class="tag">gRPC</span><span class="tag">Redux Toolkit</span><span class="tag">React Query</span></div>
+    </div>
+
+    <div class="work" id="work-perch">
+      <div class="workhead">
+        <span class="num">10</span>
+        <h3>Perch</h3>
+        <span class="mark">Pe</span>
+        <span class="period">Voice interfaces</span>
+      </div>
+      <p class="sum">A voice-assistant widget delivered as a single script tag or React SDK.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Deliver a drop-in voice assistant through a single script tag or React SDK while isolating API keys.</dd>
+        <dt>Contribution</dt>
+        <dd>Built a dependency-free Shadow DOM widget, React SDK, and signed-URL proxy around ElevenLabs Conversational AI.</dd>
+        <dt>Outcome</dt>
+        <dd>A single-script integration and React SDK.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">React SDK</span><span class="tag">Shadow DOM</span><span class="tag">ElevenLabs</span><span class="tag">Signed-URL proxy</span></div>
+      <div class="callout"><div class="lbl">Note</div><p>The supplied project domain could not be reached during verification; its outbound link is omitted.</p></div>
+    </div>
+
+    <div class="work" id="work-tokencast">
+      <div class="workhead">
+        <span class="num">11</span>
+        <h3>TokenCast</h3>
+        <span class="mark">T</span>
+        <span class="period">Token themes</span>
+      </div>
+      <p class="sum">A real-time token theme previewer and compiler.</p>
+      <dl>
+        <dt>Task</dt>
+        <dd>Preview design-token themes in real time and compile pasted tokens into shadcn/ui and Tailwind configurations.</dd>
+        <dt>Contribution</dt>
+        <dd>Built a real-time token theme previewer and compiler that exports shadcn/ui and Tailwind themes.</dd>
+        <dt>Outcome</dt>
+        <dd>A live preview and export workflow for design tokens.</dd>
+      </dl>
+      <div class="tagrow"><span class="tag">React Router</span><span class="tag">React</span><span class="tag">Tailwind v4</span><span class="tag">Supabase</span></div>
+      <div class="links"><a href="https://tokencast.vercel.app" target="_blank" rel="noopener">tokencast.vercel.app</a></div>
+    </div>
+
+    <div class="callout">
+      <div class="lbl">How to read this section</div>
+      <p>Task descriptions summarize the source material. Private repository claims are
+      author-reported and are labeled where they appear. Nothing here claims a
+      production adoption, a time saving, or a test result that was not measured.</p>
+    </div>
+  </div>
+</section>
+<div class="sechead"><span class="num">06</span><h2>Where the craft came from</h2></div>
     <p class="sub">
       One method, five times, at five scales. The consumer changed every time; the method
       didn't.

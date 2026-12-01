@@ -30,7 +30,7 @@ export function ResumeScreen({ resume, pdfHref = "/resume/rich-tillman.pdf" }: R
                 Rich <span className="neon-text">Tillman</span>
               </>
             }
-            description="Principal Frontend Engineer · Design Systems · Nx Monorepos · MCP Tooling"
+            description="Staff Software Engineer · Developer Experience · AI Platform · Design Systems"
           />
 
           <div className="mb-12">

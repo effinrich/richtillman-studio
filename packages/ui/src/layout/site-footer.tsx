@@ -14,7 +14,7 @@ export function SiteFooter() {
             <div>
               <p className="text-sm font-bold text-white">Rich Tillman</p>
               <p className="text-xs uppercase tracking-widest text-white/50">
-                Principal Frontend Engineer
+                Staff Software Engineer
               </p>
             </div>
           </div>
