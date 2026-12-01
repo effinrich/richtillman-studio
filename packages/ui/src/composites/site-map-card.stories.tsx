@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite"
 import { expect, within } from "storybook/test"
+
 import { SiteMapCard } from "./site-map-card"
 
 const meta: Meta<typeof SiteMapCard> = {
@@ -11,8 +12,8 @@ const meta: Meta<typeof SiteMapCard> = {
       <div className="w-[360px]">
         <Story />
       </div>
-    ),
-  ],
+    )
+  ]
 }
 
 export default meta
@@ -24,12 +25,12 @@ export const Default: Story = {
       title: "Work Portfolio",
       href: "/work",
       description: "TokenCast, MCP Atlas, ForgeKit",
-      accent: "gold",
-    },
+      accent: "Gold"
+    }
   },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement)
     await expect(canvas.getByText("Work Portfolio")).toBeInTheDocument()
     await expect(canvas.getByRole("link")).toHaveAttribute("href", "/work")
-  },
+  }
 }
