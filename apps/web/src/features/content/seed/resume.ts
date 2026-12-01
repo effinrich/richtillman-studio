@@ -95,9 +95,14 @@ export const RESUME_SECTIONS: ResumeContent = {
         "MCP server exposing Storybook metadata, argTypes, and usage patterns for story generation, documentation, and component testing. Direct experience designing the context an agent needs to complete a task correctly."
     },
     {
+      title: "GhostCraft",
+      detail:
+        "AI writing studio (ghostcraft.app): a Gemini AI copilot inside a distraction-free editor, four atmospheric themes, Firestore autosave with version snapshots, and a client-side PDF, Markdown, and JSON export engine. React, Tailwind v4, ProseMirror. Public interactive demo."
+    },
+    {
       title: "Perch",
       detail:
-        "Open-source voice-assistant widget: Drop-in voice AI for any website (one script tag + React SDK) built on ElevenLabs Conversational AI: dependency-free Shadow-DOM core, React SDK, and a serverless signed-URL proxy that keeps the API key server-side. Built end-to-end with Claude Code."
+        "Voice-assistant widget: Drop-in voice AI for any website (one script tag + React SDK) built on ElevenLabs Conversational AI: dependency-free Shadow-DOM core, React SDK, and a serverless signed-URL proxy that keeps the API key server-side. Built end-to-end with Claude Code."
     },
     {
       title: "Santa Chat AI",
