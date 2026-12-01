@@ -220,7 +220,7 @@ export const SAMPLE_SITE_MAP: SiteMapSectionModel[] = [
   {
     id: "01",
     label: "01 — Core Experience",
-    accent: "gold",
+    accent: "Gold",
     links: [
       {
         title: "Interactive Neon Hero",

@@ -122,7 +122,7 @@ export type ResumeModel = {
   skills: string[]
 }
 
-export type SiteMapAccent = "gold" | "cyan" | "magenta"
+export type SiteMapAccent = "Gold" | "Cyan" | "Magenta"
 
 export type SiteMapLinkModel = {
   title: string

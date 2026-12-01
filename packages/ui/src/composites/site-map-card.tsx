@@ -2,15 +2,15 @@ import { GlassPanel } from "../glass-panel"
 import type { SiteMapLinkModel } from "../models"
 
 const accentClass = {
-  gold: "hover:border-gold/30",
-  cyan: "hover:border-cyan/30",
-  magenta: "hover:border-magenta/30",
+  Gold: "hover:border-gold/30",
+  Cyan: "hover:border-cyan/30",
+  Magenta: "hover:border-magenta/30"
 } as const
 
 const titleHover = {
-  gold: "group-hover:text-gold",
-  cyan: "group-hover:text-cyan",
-  magenta: "group-hover:text-magenta",
+  Gold: "group-hover:text-gold",
+  Cyan: "group-hover:text-cyan",
+  Magenta: "group-hover:text-magenta"
 } as const
 
 type SiteMapCardProps = {

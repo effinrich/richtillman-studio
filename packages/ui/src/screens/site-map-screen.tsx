@@ -4,9 +4,9 @@ import type { SiteMapSectionModel } from "../models"
 import { SectionHeader } from "../section-header"
 
 const underlineClass = {
-  gold: "after:bg-gold",
-  cyan: "after:bg-cyan",
-  magenta: "after:bg-magenta",
+  Gold: "after:bg-gold",
+  Cyan: "after:bg-cyan",
+  Magenta: "after:bg-magenta"
 } as const
 
 type SiteMapScreenProps = {
