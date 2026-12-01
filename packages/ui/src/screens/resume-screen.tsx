@@ -34,7 +34,7 @@ export function ResumeScreen({ resume, pdfHref = "/resume/rich-tillman.pdf" }: R
           />
 
           <div className="mb-12">
-            <ButtonAnchor href={pdfHref} download="rich-tillman.pdf" variant="primary">
+            <ButtonAnchor href={pdfHref} download="rich-tillman.pdf" variant="Primary">
               <Download className="h-4 w-4" aria-hidden />
               Download PDF
             </ButtonAnchor>

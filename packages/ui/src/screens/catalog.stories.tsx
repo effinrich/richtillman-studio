@@ -56,7 +56,7 @@ export const Insights: StoryObj<typeof InsightsScreen> = {
     <InsightsScreen
       articles={SAMPLE_ARTICLES}
       featuredCta={
-        <ButtonAnchor href={SAMPLE_ARTICLES[0]?.href ?? "/insights"} variant="primary">
+        <ButtonAnchor href={SAMPLE_ARTICLES[0]?.href ?? "/insights"} variant="Primary">
           Read article
         </ButtonAnchor>
       }
@@ -73,7 +73,7 @@ export const CaseStudies: StoryObj<typeof CaseStudiesScreen> = {
     <CaseStudiesScreen
       caseStudies={SAMPLE_CASE_STUDIES}
       renderCta={(study) => (
-        <ButtonAnchor href={study.href} variant="ghost">
+        <ButtonAnchor href={study.href} variant="Ghost">
           Read case study
         </ButtonAnchor>
       )}
@@ -108,7 +108,7 @@ export const DesignSystem: StoryObj<typeof DesignSystemScreen> = {
     <DesignSystemScreen
       specimenProject={SAMPLE_PROJECTS[1]!}
       actions={
-        <ButtonAnchor href="/work" variant="primary">
+        <ButtonAnchor href="/work" variant="Primary">
           See selected work
         </ButtonAnchor>
       }

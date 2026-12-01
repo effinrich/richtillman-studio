@@ -30,7 +30,7 @@ export function ContactInfo() {
 
       <GlassPanel className="rounded-2xl p-6">
         <div className="mb-2 flex items-center gap-2">
-          <Chip variant="status" dot pulse>
+          <Chip variant="Status" dot pulse>
             Available for new work
           </Chip>
         </div>

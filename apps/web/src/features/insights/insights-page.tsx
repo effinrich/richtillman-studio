@@ -18,7 +18,7 @@ export function InsightsPage({ articles }: InsightsPageProps) {
       }))}
       featuredCta={
         featured ? (
-          <ButtonLink to="/insights/$slug" params={{ slug: featured.slug }} variant="primary">
+          <ButtonLink to="/insights/$slug" params={{ slug: featured.slug }} variant="Primary">
             Read article
           </ButtonLink>
         ) : null

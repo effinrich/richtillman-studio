@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState, type MouseEvent } from "react
 
 import { cn } from "../cn"
 
-export type CanvasIntensity = "ambient" | "recessed"
+export type CanvasIntensity = "Ambient" | "Recessed"
 
 type CanvasBackgroundProps = {
   className?: string
@@ -20,14 +20,14 @@ const FALLBACK_LOAD_DELAY_MS = 200
 const TUBES_LOAD_TIMEOUT_MS = 5000
 
 const TRACE_OPACITY: Record<CanvasIntensity, number> = {
-  ambient: 0.32,
-  recessed: 0.25
+  Ambient: 0.32,
+  Recessed: 0.25
 }
 
 const SCRIM: Record<CanvasIntensity, string> = {
-  ambient:
+  Ambient:
     "pointer-events-none absolute inset-0 z-0 bg-linear-to-b from-black/55 via-black/70 to-black/92",
-  recessed:
+  Recessed:
     "pointer-events-none absolute inset-0 z-0 bg-linear-to-b from-black/68 via-black/80 to-black/94"
 }
 
@@ -138,7 +138,7 @@ function useTubesEnvironment(): TubesEnvironment | null {
   return environment
 }
 
-export function CanvasBackground({ className, intensity = "ambient" }: CanvasBackgroundProps) {
+export function CanvasBackground({ className, intensity = "Ambient" }: CanvasBackgroundProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const appRef = useRef<TubesApp | null>(null)
   const environment = useTubesEnvironment()

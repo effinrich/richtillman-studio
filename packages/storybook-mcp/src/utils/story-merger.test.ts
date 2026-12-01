@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest"
+
 import {
   extractStoryBlock,
   mergeStoryContent,
   mergeStories,
-  parseStoryExports,
+  parseStoryExports
 } from "./story-merger.js"
 
 const existing = `import type { Meta, StoryObj } from "@storybook/react-vite"
@@ -22,7 +23,7 @@ export const Default: Story = {
 }
 
 export const Primary: Story = {
-  args: { variant: "primary" },
+  args: { variant: "Primary" },
 }
 `
 
@@ -34,7 +35,7 @@ describe("parseStoryExports", () => {
 
 describe("extractStoryBlock", () => {
   it("returns one export block", () => {
-    expect(extractStoryBlock(existing, "Primary")).toContain('variant: "primary"')
+    expect(extractStoryBlock(existing, "Primary")).toContain('variant: "Primary"')
   })
 })
 
@@ -42,7 +43,7 @@ describe("mergeStories", () => {
   it("keeps user-added exports", () => {
     const generated = existing.replace(
       /export const Primary:[\s\S]*$/,
-      "export const Default: Story = {\n  args: {},\n}\n",
+      "export const Default: Story = {\n  args: {},\n}\n"
     )
     const result = mergeStories(generated, existing, ["Default"])
     expect(result.preserved).toEqual(["Primary"])
@@ -54,8 +55,8 @@ describe("mergeStoryContent", () => {
   it("appends a new story", () => {
     const next = mergeStoryContent(
       existing,
-      `export const Outline: Story = {\n  args: { variant: "outline" },\n}\n`,
-      "Outline",
+      `export const Outline: Story = {\n  args: { variant: "Outline" },\n}\n`,
+      "Outline"
     )
     expect(parseStoryExports(next)).toEqual(["Default", "Primary", "Outline"])
   })

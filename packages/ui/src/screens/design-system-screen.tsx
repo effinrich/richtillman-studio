@@ -177,15 +177,15 @@ export function DesignSystemScreen({ specimenProject, actions }: DesignSystemScr
             <div className="grid gap-6">
               <Specimen title="Button">
                 <div className="flex flex-wrap items-center gap-3">
-                  <Button variant="primary">
+                  <Button variant="Primary">
                     Primary
                     <ArrowRight className="h-4 w-4" aria-hidden />
                   </Button>
-                  <Button variant="glass">Glass</Button>
-                  <Button variant="outline">Outline</Button>
-                  <Button variant="ghost">Ghost</Button>
-                  <Button variant="muted">Muted</Button>
-                  <Button variant="primary" disabled>
+                  <Button variant="Glass">Glass</Button>
+                  <Button variant="Outline">Outline</Button>
+                  <Button variant="Ghost">Ghost</Button>
+                  <Button variant="Muted">Muted</Button>
+                  <Button variant="Primary" disabled>
                     Disabled
                   </Button>
                 </div>
@@ -197,13 +197,13 @@ export function DesignSystemScreen({ specimenProject, actions }: DesignSystemScr
                     Remote
                   </Chip>
                   <Chip>React + TypeScript</Chip>
-                  <Chip variant="status" dot pulse>
+                  <Chip variant="Status" dot pulse>
                     Available
                   </Chip>
-                  <Badge variant="gold">Featured</Badge>
-                  <Badge variant="cyan">Performance</Badge>
-                  <Badge variant="magenta">AI Engineering</Badge>
-                  <Badge variant="neutral">Neutral</Badge>
+                  <Badge variant="Gold">Featured</Badge>
+                  <Badge variant="Cyan">Performance</Badge>
+                  <Badge variant="Magenta">AI Engineering</Badge>
+                  <Badge variant="Neutral">Neutral</Badge>
                   <Tag>MCP</Tag>
                   <Tag>Nx</Tag>
                   <Tag>Storybook</Tag>
@@ -245,7 +245,7 @@ export function DesignSystemScreen({ specimenProject, actions }: DesignSystemScr
                       placeholder="Tell me about the work."
                     />
                   </Field>
-                  <Button type="submit" variant="primary">
+                  <Button type="submit" variant="Primary">
                     Send message
                   </Button>
                 </form>
@@ -286,7 +286,7 @@ export function DesignSystemScreen({ specimenProject, actions }: DesignSystemScr
                   href="https://forgekit.cloud"
                   target="_blank"
                   rel="noopener noreferrer"
-                  variant="muted"
+                  variant="Muted"
                 >
                   forgekit.cloud
                   <ArrowUpRight className="h-3 w-3" aria-hidden />

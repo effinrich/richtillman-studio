@@ -46,7 +46,7 @@ export function CaseStudyDetailScreen({
               href={caseStudy.liveHref}
               target="_blank"
               rel="noopener noreferrer"
-              variant="ghost"
+              variant="Ghost"
             >
               View live
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />

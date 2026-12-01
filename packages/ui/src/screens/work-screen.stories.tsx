@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite"
+
 import { ButtonAnchor } from "../button"
 import { SAMPLE_PROJECTS } from "../fixtures"
 import { WorkScreen } from "./work-screen"
@@ -6,7 +7,7 @@ import { WorkScreen } from "./work-screen"
 const meta: Meta<typeof WorkScreen> = {
   title: "Screens/Work",
   component: WorkScreen,
-  parameters: { layout: "fullscreen" },
+  parameters: { layout: "fullscreen" }
 }
 
 export default meta
@@ -16,9 +17,9 @@ export const Default: Story = {
   args: {
     projects: SAMPLE_PROJECTS,
     discussCta: (
-      <ButtonAnchor href="/contact" variant="outline">
+      <ButtonAnchor href="/contact" variant="Outline">
         Discuss a project
       </ButtonAnchor>
-    ),
-  },
+    )
+  }
 }

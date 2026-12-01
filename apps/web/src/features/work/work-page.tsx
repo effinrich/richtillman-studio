@@ -13,7 +13,7 @@ export function WorkPage({ projects }: WorkPageProps) {
     <WorkScreen
       projects={projects}
       discussCta={
-        <ButtonLink to="/contact" variant="outline">
+        <ButtonLink to="/contact" variant="Outline">
           Discuss a project
           <ArrowRight className="h-4 w-4" aria-hidden />
         </ButtonLink>

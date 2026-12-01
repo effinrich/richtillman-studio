@@ -14,11 +14,11 @@ export function DesignSystemPage({ specimenProject }: DesignSystemPageProps) {
       specimenProject={specimenProject}
       actions={
         <>
-          <ButtonLink to="/work" variant="primary">
+          <ButtonLink to="/work" variant="Primary">
             See selected work
             <ArrowRight className="h-4 w-4" aria-hidden />
           </ButtonLink>
-          <ButtonLink to="/contact" variant="glass">
+          <ButtonLink to="/contact" variant="Glass">
             Get in touch
           </ButtonLink>
         </>

@@ -1,50 +1,51 @@
-import { Menu, X } from "lucide-react";
-import { useEffect, useId, useState } from "react";
-import { BrandMark } from "../brand-mark";
-import { Chip } from "../chip";
-import { cn } from "../cn";
-import type { NavItem } from "../models";
-import { PRIMARY_NAV } from "./nav";
+import { Menu, X } from "lucide-react"
+import { useEffect, useId, useState } from "react"
+
+import { BrandMark } from "../brand-mark"
+import { Chip } from "../chip"
+import { cn } from "../cn"
+import type { NavItem } from "../models"
+import { PRIMARY_NAV } from "./nav"
 
 type NavigationBarProps = {
-  activeItem?: NavItem;
-  isAvailable?: boolean;
-};
+  activeItem?: NavItem
+  isAvailable?: boolean
+}
 
 export function NavigationBar({ activeItem = "home", isAvailable = true }: NavigationBarProps) {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const menuId = useId();
+  const [menuOpen, setMenuOpen] = useState(false)
+  const menuId = useId()
 
   useEffect(() => {
-    if (typeof window.matchMedia !== "function") return;
-    const media = window.matchMedia("(min-width: 768px)");
+    if (typeof window.matchMedia !== "function") return
+    const media = window.matchMedia("(min-width: 768px)")
     const onChange = () => {
-      if (media.matches) setMenuOpen(false);
-    };
-    onChange();
-    media.addEventListener("change", onChange);
+      if (media.matches) setMenuOpen(false)
+    }
+    onChange()
+    media.addEventListener("change", onChange)
     // oxlint-disable-next-line typescript/consistent-return
-    return () => media.removeEventListener("change", onChange);
-  }, []);
+    return () => media.removeEventListener("change", onChange)
+  }, [])
 
   useEffect(() => {
-    if (!menuOpen) return;
+    if (!menuOpen) return
 
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setMenuOpen(false);
-    };
+      if (event.key === "Escape") setMenuOpen(false)
+    }
 
-    document.addEventListener("keydown", onKeyDown);
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", onKeyDown)
+    const previousOverflow = document.body.style.overflow
+    document.body.style.overflow = "hidden"
 
     return () => {
-      document.removeEventListener("keydown", onKeyDown);
-      document.body.style.overflow = previousOverflow;
-    };
-  }, [menuOpen]);
+      document.removeEventListener("keydown", onKeyDown)
+      document.body.style.overflow = previousOverflow
+    }
+  }, [menuOpen])
 
-  const closeMenu = () => setMenuOpen(false);
+  const closeMenu = () => setMenuOpen(false)
 
   return (
     <>
@@ -81,7 +82,7 @@ export function NavigationBar({ activeItem = "home", isAvailable = true }: Navig
                 href={link.href}
                 className={cn(
                   "inline-flex min-h-11 items-center px-1 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 focus-visible:ring-offset-2 focus-visible:ring-offset-black",
-                  activeItem === link.item ? "text-white" : "text-white/60 hover:text-white",
+                  activeItem === link.item ? "text-white" : "text-white/60 hover:text-white"
                 )}
               >
                 {link.label}
@@ -91,7 +92,7 @@ export function NavigationBar({ activeItem = "home", isAvailable = true }: Navig
 
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             {isAvailable ? (
-              <Chip variant="status" dot pulse>
+              <Chip variant="Status" dot pulse>
                 Available
               </Chip>
             ) : null}
@@ -125,7 +126,7 @@ export function NavigationBar({ activeItem = "home", isAvailable = true }: Navig
                   href={link.href}
                   className={cn(
                     "flex min-h-11 items-center px-1 text-base font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 focus-visible:ring-offset-2 focus-visible:ring-offset-black",
-                    activeItem === link.item ? "text-white" : "text-white/60 hover:text-white",
+                    activeItem === link.item ? "text-white" : "text-white/60 hover:text-white"
                   )}
                   onClick={closeMenu}
                 >
@@ -146,5 +147,5 @@ export function NavigationBar({ activeItem = "home", isAvailable = true }: Navig
         />
       ) : null}
     </>
-  );
+  )
 }

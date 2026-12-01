@@ -12,7 +12,7 @@ export function ArticleCard({ article }: ArticleCardProps) {
       className="group glass-panel block rounded-2xl p-6 transition-all hover:border-gold/30 hover:shadow-[0_0_20px_rgba(255,215,0,0.1)]"
     >
       <div className="mb-4 flex items-center gap-3">
-        <Badge variant="gold">{article.category}</Badge>
+        <Badge variant="Gold">{article.category}</Badge>
         <span className="font-mono text-[10px] text-white/50">{article.publishedAt}</span>
         <span className="h-1 w-1 rounded-full bg-white/20" />
         <span className="font-mono text-[10px] text-white/50">{article.readTime}</span>

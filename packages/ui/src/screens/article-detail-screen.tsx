@@ -1,4 +1,5 @@
 import { ArrowLeft } from "lucide-react"
+
 import { Badge } from "../badge"
 import { GlassPanel } from "../glass-panel"
 import { PortfolioLayout } from "../layout/portfolio-layout"
@@ -23,7 +24,7 @@ export function ArticleDetailScreen({ article, backHref = "/insights" }: Article
 
         <header className="mb-12">
           <div className="mb-6 flex items-center gap-4">
-            <Badge variant="gold">{article.category}</Badge>
+            <Badge variant="Gold">{article.category}</Badge>
             <span className="font-mono text-[10px] text-white/50">{article.publishedAt}</span>
             <span className="h-1 w-1 rounded-full bg-white/20" />
             <span className="font-mono text-[10px] text-white/50">{article.readTime}</span>

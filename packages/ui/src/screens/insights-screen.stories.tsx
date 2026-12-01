@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite"
+
 import { ButtonAnchor } from "../button"
 import { SAMPLE_ARTICLES } from "../fixtures"
 import { InsightsScreen } from "./insights-screen"
@@ -6,7 +7,7 @@ import { InsightsScreen } from "./insights-screen"
 const meta: Meta<typeof InsightsScreen> = {
   title: "Screens/Insights",
   component: InsightsScreen,
-  parameters: { layout: "fullscreen" },
+  parameters: { layout: "fullscreen" }
 }
 
 export default meta
@@ -16,9 +17,9 @@ export const Default: Story = {
   args: {
     articles: SAMPLE_ARTICLES,
     featuredCta: (
-      <ButtonAnchor href={SAMPLE_ARTICLES[0]?.href ?? "/insights"} variant="primary">
+      <ButtonAnchor href={SAMPLE_ARTICLES[0]?.href ?? "/insights"} variant="Primary">
         Read article
       </ButtonAnchor>
-    ),
-  },
+    )
+  }
 }

@@ -33,7 +33,7 @@ export function InsightsScreen({ articles, featuredCta }: InsightsScreenProps) {
           <section className="mb-24">
             <GlassPanel className="grid overflow-hidden rounded-3xl lg:grid-cols-2">
               <div className="flex flex-col justify-center p-8 md:p-12">
-                <Badge variant="gold" className="mb-6 w-fit">
+                <Badge variant="Gold" className="mb-6 w-fit">
                   Featured
                 </Badge>
                 <h2 className="mb-4 text-3xl font-bold tracking-tight md:text-4xl">
