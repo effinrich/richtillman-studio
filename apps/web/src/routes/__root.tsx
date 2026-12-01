@@ -11,12 +11,12 @@ export const Route = createRootRoute({
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#000000" },
       {
-        title: "Rich Tillman · Principal Frontend Engineer"
+        title: "Rich Tillman · Staff Software Engineer"
       },
       {
         name: "description",
         content:
-          "Principal Frontend Engineer building design systems, Nx monorepos, and AI-native developer tooling."
+          "Staff Software Engineer in developer experience, AI platform, and design systems. Nx monorepos, a 74-component design system, and AI-native developer tooling."
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Rich Tillman" },
