@@ -2,7 +2,7 @@ import type { ResumeContent } from "./types"
 
 export const RESUME_SECTIONS: ResumeContent = {
   summary:
-    "Principal Frontend Engineer, 15 years across five 0-to-1 startups, IC to Engineering Director. I build Nx monorepos, design systems, and frontend platforms from Figma through production. Creator of ForgeKit, an open-source CLI and MCP suite with {{featured_npm_downloads}} npm downloads in 12 months. Seeking Principal, Staff Frontend, or Product Engineer roles.",
+    "Staff Software Engineer, 15 years across five 0-to-1 startups, IC to Engineering Director. I build Nx monorepos, design systems, and frontend platforms from Figma through production. Creator of ForgeKit, an open-source CLI and MCP suite with {{featured_npm_downloads}} npm downloads in 12 months. Seeking Staff or Principal roles in developer experience, AI platform, and design systems.",
   experience: [
     {
       title: "Founder and Staff Engineer, Independent",
