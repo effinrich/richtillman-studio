@@ -100,11 +100,6 @@ export const RESUME_SECTIONS: ResumeContent = {
         "AI writing studio (ghostcraft.app): a Gemini AI copilot inside a distraction-free editor, four atmospheric themes, Firestore autosave with version snapshots, and a client-side PDF, Markdown, and JSON export engine. React, Tailwind v4, ProseMirror. Public interactive demo."
     },
     {
-      title: "Perch",
-      detail:
-        "Voice-assistant widget: Drop-in voice AI for any website (one script tag + React SDK) built on ElevenLabs Conversational AI: dependency-free Shadow-DOM core, React SDK, and a serverless signed-URL proxy that keeps the API key server-side. Built end-to-end with Claude Code."
-    },
-    {
       title: "Santa Chat AI",
       detail:
         "AI-powered Santa Claus experience: real-time chat, live phone calls, and SMS with Santa via ElevenLabs text-to-speech and Twilio, Stable Diffusion images, Stripe subscription tokens, and per-user personalization (parents’ child’s name). An ElevenLabs 300K-token grant. Next.js, React, Chakra UI, Zustand, MongoDB."
