@@ -55,7 +55,7 @@ export function WritingScreen({ entries, measuredAt }: WritingScreenProps) {
               {entry.tags.length > 0 ? (
                 <div className="mb-6 flex flex-wrap gap-2">
                   {entry.tags.map((tag) => (
-                    <Badge key={tag} variant="neutral">
+                    <Badge key={tag} variant="Neutral">
                       {tag}
                     </Badge>
                   ))}

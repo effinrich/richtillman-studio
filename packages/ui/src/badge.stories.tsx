@@ -1,59 +1,60 @@
 import type { Meta, StoryObj } from "@storybook/react-vite"
 import { expect, within } from "storybook/test"
+
 import { Badge } from "./badge"
 
 const meta: Meta<typeof Badge> = {
   title: "Primitives/Badge",
   component: Badge,
   parameters: {
-    layout: "centered",
-  },
+    layout: "centered"
+  }
 }
 
 export default meta
 type Story = StoryObj<typeof Badge>
 
 export const Gold: Story = {
-  args: { children: "Featured Analysis", variant: "gold" },
+  args: { children: "Featured Analysis", variant: "Gold" },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement)
     await expect(canvas.getByText("Featured Analysis")).toBeInTheDocument()
-  },
+  }
 }
 
 export const Cyan: Story = {
-  args: { children: "Performance", variant: "cyan" },
+  args: { children: "Performance", variant: "Cyan" },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement)
     await expect(canvas.getByText("Performance")).toBeInTheDocument()
-  },
+  }
 }
 
 export const Magenta: Story = {
-  args: { children: "AI Engineering", variant: "magenta" },
+  args: { children: "AI Engineering", variant: "Magenta" },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement)
     await expect(canvas.getByText("AI Engineering")).toBeInTheDocument()
-  },
+  }
 }
 
 export const Neutral: Story = {
-  args: { children: "Default variant", variant: "neutral" },
+  args: { children: "Default variant", variant: "Neutral" },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement)
     await expect(canvas.getByText("Default variant")).toBeInTheDocument()
-  },
+  }
 }
 
 export const LongContent: Story = {
   args: {
     children: "Design Systems · Nx Monorepos · AI-Native Tooling",
-    variant: "gold",
+    variant: "Gold"
   },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement)
     await expect(
-      canvas.getByText("Design Systems · Nx Monorepos · AI-Native Tooling"),
+      canvas.getByText("Design Systems · Nx Monorepos · AI-Native Tooling")
     ).toBeInTheDocument()
-  },
+  }
 }

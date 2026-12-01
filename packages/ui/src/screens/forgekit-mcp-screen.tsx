@@ -47,7 +47,7 @@ export function ForgekitMcpScreen({ backHref = "/work", npmDownloads }: Forgekit
         </a>
 
         <header className="mb-12">
-          <Badge variant="gold" className="mb-6">
+          <Badge variant="Gold" className="mb-6">
             Open Source · MCP
           </Badge>
           <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-6xl">
