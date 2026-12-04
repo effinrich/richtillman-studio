@@ -131,6 +131,10 @@ export const RESUME_SECTIONS: ResumeContent = {
         "Paste design tokens (Figma variables, CSS custom properties, or a Tailwind config), get a live preview and exportable theme code for Tailwind, Chakra, and shadcn/ui, with server-rendered Save and Share links. React Router, React 19, Supabase; Lighthouse 100 performance, 91 accessibility (measured Nov 2026)."
     },
     {
+      title: "Hira",
+      detail:
+        `${ATLAS.hira.testFiles} test files on an offline-first app: Expo and TanStack DB with durable offline transactions, Firebase rules tested in the emulator, and a Cloudflare Worker API with durable rate limiting. CI fails the build if a quality gate is loosened. Shipping now.`
+    },    {
       title: "Tidy App",
       detail:
         "Offline-first React Native + Expo app; Zustand + TanStack Query; Supabase; Figma Code Connect; 90% test coverage. Built with both Claude Code and Cursor, including production use of Cursor's background agent (verified via git co-author trailers on merged PRs). tidyapp.me."
