@@ -1,3 +1,4 @@
+import { ATLAS } from "@richtillman/ui/atlas.ts"
 import type { ResumeContent } from "./types"
 
 export const RESUME_SECTIONS: ResumeContent = {
@@ -95,9 +96,19 @@ export const RESUME_SECTIONS: ResumeContent = {
         "MCP server exposing Storybook metadata, argTypes, and usage patterns for story generation, documentation, and component testing. Direct experience designing the context an agent needs to complete a task correctly."
     },
     {
-      title: "Perch",
+      title: "ForgeKit UI",
       detail:
-        "Open-source voice-assistant widget: Drop-in voice AI for any website (one script tag + React SDK) built on ElevenLabs Conversational AI: dependency-free Shadow-DOM core, React SDK, and a serverless signed-URL proxy that keeps the API key server-side. Built end-to-end with Claude Code."
+        `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes, a machine-readable registry, an installable agent skill, and an MCP server with ${ATLAS.uiKit.mcpTools} tools and ${ATLAS.uiKit.mcpResources} resources. ${ATLAS.uiKit.downloads12mo} npm downloads since 30 Nov.`
+    },
+    {
+      title: "Agent skills",
+      detail:
+        "Installable agent skills published for teams: npx skills add effinrich/forgekit-ui teaches an agent the design system, the registry and the zero-inline-style contract; npx skills add effinrich/feature-based-skill installs the portable architecture skill."
+    },
+    {
+      title: "GhostCraft",
+      detail:
+        "AI writing studio (ghostcraft.app): a Gemini AI copilot inside a distraction-free editor, four atmospheric themes, Firestore autosave with version snapshots, and a client-side PDF, Markdown, and JSON export engine. React, Tailwind v4, ProseMirror. Public interactive demo."
     },
     {
       title: "Santa Chat AI",
@@ -120,9 +131,14 @@ export const RESUME_SECTIONS: ResumeContent = {
         "Paste design tokens (Figma variables, CSS custom properties, or a Tailwind config), get a live preview and exportable theme code for Tailwind, Chakra, and shadcn/ui, with server-rendered Save and Share links. React Router, React 19, Supabase; Lighthouse 100 performance, 91 accessibility (measured Nov 2026)."
     },
     {
-      title: "Tidy App",
+      title: "Hira",
       detail:
-        "Offline-first React Native + Expo app; Zustand + TanStack Query; Supabase; Figma Code Connect; 90% test coverage. Built with both Claude Code and Cursor, including production use of Cursor's background agent (verified via git co-author trailers on merged PRs). tidyapp.me."
+        `${ATLAS.hira.testFiles} test files on an offline-first app: Expo and TanStack DB with durable offline transactions, Firebase rules tested in the emulator, and a Cloudflare Worker API with durable rate limiting. CI fails the build if a quality gate is loosened. Shipping now.`
+    },
+    {
+      title: "Till",
+      detail:
+        `Tip and sales book for servers and bartenders, in TestFlight: a local book with a Supabase outbox, a merge policy and a state machine for sync, on-device receipt OCR, and the tip math under test. ${ATLAS.till.testFiles} test files. Public repo.`
     },
     {
       title: "Serial One",
