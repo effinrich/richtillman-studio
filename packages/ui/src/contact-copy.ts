@@ -3,10 +3,10 @@
  * hired for, so a reader does not take this for a contract-only portfolio.
  */
 export const CONTACT_AVAILABILITY =
-  "Open to Principal and Staff Frontend roles, product engineering, and engineering leadership."
+  "Open to Staff and Principal roles in developer experience, AI platform, and design systems."
 
 export const CONTACT_ENGAGEMENT_OPTIONS =
-  "Contract, advisory, and fractional engagements welcome too, typically 3-6 months for design systems, monorepo architecture, or MCP tooling."
+  "Advisory and fractional engagements welcome too, typically 3-6 months for design systems, monorepo architecture, or MCP tooling."
 
 /**
  * The address the contact form falls back to when a submission cannot be

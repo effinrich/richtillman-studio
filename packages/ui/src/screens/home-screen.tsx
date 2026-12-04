@@ -20,9 +20,10 @@ export function HomeScreen({ metrics, actions, metricsNote }: HomeScreenProps) {
         <div className="pointer-events-auto max-w-4xl space-y-8">
           <div className="flex flex-wrap items-center gap-3">
             <Chip dot>Remote</Chip>
-            <Chip>React + TypeScript</Chip>
-            <Chip>Storybook • Chromatic</Chip>
+            <Chip>AI Platform • MCP servers</Chip>
+            <Chip>Design systems • Storybook</Chip>
             <Chip>Nx monorepos at scale</Chip>
+            <Chip>React + TypeScript</Chip>
           </div>
 
           <h1 className="text-5xl font-bold leading-[1.05] tracking-tighter text-white drop-shadow-2xl sm:text-6xl md:text-7xl lg:text-8xl">
@@ -30,9 +31,10 @@ export function HomeScreen({ metrics, actions, metricsNote }: HomeScreenProps) {
           </h1>
 
           <p className="max-w-2xl text-lg leading-relaxed font-normal text-white/60 md:text-xl">
-            I&apos;m <span className="font-medium text-white">Rich Tillman</span>, a Principal
-            Frontend Engineer. I build React platforms, Nx monorepos, and design systems with
-            Storybook, Figma, and React Native.
+            I&apos;m <span className="font-medium text-white">Rich Tillman</span>, the founding
+            engineer of <span className="font-medium text-white">ForgeKit</span>, an open-source
+            suite of MCP servers and agent tooling for design systems. Fifteen years of Nx
+            monorepos, React platforms, and the developer experience around them.
           </p>
 
           <div className="flex flex-col flex-wrap items-start gap-4 pt-4 sm:flex-row sm:items-center">
