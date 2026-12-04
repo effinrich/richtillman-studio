@@ -17,13 +17,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "3",
     question: "What types of projects do you take on?",
     answer:
-      "Frontend platform engineering, design systems, Nx monorepos, and developer tooling. I also take on 0→1 product work and MCP server development."
+      "Developer experience and AI platform engineering: MCP servers, agent context layers, design systems, and Nx monorepos. I also take on 0→1 product work and MCP server development."
   },
   {
     id: "4",
     question: "What's your current availability?",
     answer:
-      "I'm open to Principal and Staff Frontend roles, product engineering, and engineering leadership. Contract (3-6 months), advisory, and fractional engagements are welcome too."
+      "I'm open to Staff and Principal roles in developer experience, AI platform, and design systems. Advisory and fractional engagements (3-6 months) are welcome too."
   },
   {
     id: "5",
