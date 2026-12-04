@@ -16,7 +16,7 @@ export const PROJECTS: Project[] = [
     slug: "mcp-atlas",
     title: "MCP Atlas",
     description:
-      "A curated, link-verified directory of real Model Context Protocol servers (official and community), searchable and filterable, built with Astro islands.",
+      "Part of the same agent tooling work as ForgeKit: a curated, link-verified directory of real Model Context Protocol servers, so an agent can find a server instead of guessing at one.",
     tags: ["Astro", "MCP", "TypeScript"],
     metric: "18 verified servers",
     href: "https://mcp-atlas-orcin.vercel.app",
