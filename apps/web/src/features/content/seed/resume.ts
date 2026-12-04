@@ -135,9 +135,9 @@ export const RESUME_SECTIONS: ResumeContent = {
       detail:
         `${ATLAS.hira.testFiles} test files on an offline-first app: Expo and TanStack DB with durable offline transactions, Firebase rules tested in the emulator, and a Cloudflare Worker API with durable rate limiting. CI fails the build if a quality gate is loosened. Shipping now.`
     },    {
-      title: "Tidy App",
+      title: "Till",
       detail:
-        "Offline-first React Native + Expo app; Zustand + TanStack Query; Supabase; Figma Code Connect; 90% test coverage. Built with both Claude Code and Cursor, including production use of Cursor's background agent (verified via git co-author trailers on merged PRs). tidyapp.me."
+        `Tip and sales book for servers and bartenders, in TestFlight: a local book with a Supabase outbox, a merge policy and a state machine for sync, on-device receipt OCR, and the tip math under test. ${ATLAS.till.testFiles} test files. Public repo.`
     },
     {
       title: "Serial One",
