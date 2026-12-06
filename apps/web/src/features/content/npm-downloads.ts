@@ -10,7 +10,7 @@ import {
 } from "@richtillman/ui/npm-packages.ts"
 
 import type { CaseStudyDetailSection } from "#/features/content/case-study-details"
-import type { CaseStudy, Project, ResumeContent } from "#/features/content/seed-data"
+import type { CaseStudy, InDevelopment, Project, ResumeContent } from "#/features/content/seed-data"
 
 const NPM_DOWNLOADS_ENDPOINT = "https://api.npmjs.org/downloads/point/last-year"
 const CACHE_TTL_MS = 60 * 60 * 1000
@@ -336,6 +336,10 @@ function interpolate(value: unknown, model: NpmDownloadsModel): unknown {
 
 export function applyNpmDownloads(metrics: readonly Metric[], model: NpmDownloadsModel): Metric[]
 export function applyNpmDownloads(projects: readonly Project[], model: NpmDownloadsModel): Project[]
+export function applyNpmDownloads(
+  items: readonly InDevelopment[],
+  model: NpmDownloadsModel
+): InDevelopment[]
 export function applyNpmDownloads(
   caseStudies: readonly CaseStudy[],
   model: NpmDownloadsModel

@@ -2,6 +2,7 @@ import type {
   ArticleCardModel,
   CaseStudyModel,
   FaqItemModel,
+  InDevelopmentModel,
   Metric,
   NpmDownloadsModel,
   ProjectCardModel,
@@ -24,6 +25,25 @@ export const SAMPLE_NPM_DOWNLOADS: NpmDownloadsModel = {
   ...NPM_DOWNLOADS_SEED,
   live: true
 }
+
+export const SAMPLE_IN_DEVELOPMENT: InDevelopmentModel[] = [
+  {
+    slug: "pocket-cms",
+    title: "Pocket CMS",
+    status: "Launching",
+    description:
+      "A CMS a client site vendors into its own repo: pages are JSON, and an AI editor drafts inside a bounded region that a human approves before publish.",
+    tags: ["TanStack Start", "Static-first", "Agent harness", "Cloudflare"]
+  },
+  {
+    slug: "design-sync",
+    title: "Two-way Storybook and Figma sync",
+    status: "Launching",
+    description:
+      "A bridge between a compiled Storybook and a Figma file: tagged stories are measured in a real browser into Figma frames, and Figma edits come back as Tailwind classes.",
+    tags: ["Storybook", "Figma plugin", "Playwright", "Nx"]
+  }
+]
 
 export const SAMPLE_PROJECTS: ProjectCardModel[] = [
   {

@@ -11,6 +11,14 @@ export type Project = {
   featured: boolean
 }
 
+export type InDevelopment = {
+  slug: string
+  title: string
+  status: string
+  description: string
+  tags: string[]
+}
+
 export type Article = {
   slug: string
   title: string

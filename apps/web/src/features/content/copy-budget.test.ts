@@ -14,6 +14,7 @@ import {
   ARTICLES,
   CASE_STUDIES,
   FAQ_ITEMS,
+  IN_DEVELOPMENT,
   PROJECTS,
   RESOURCES,
   RESUME_SECTIONS,
@@ -162,6 +163,10 @@ describe("copy budget", () => {
 
     for (const project of PROJECTS) {
       check(offenders, `project ${project.slug}`, project.description, BUDGET.card)
+    }
+
+    for (const item of IN_DEVELOPMENT) {
+      check(offenders, `in development ${item.slug}`, item.description, BUDGET.card)
     }
 
     for (const article of ARTICLES) {
