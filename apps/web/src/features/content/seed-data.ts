@@ -6,6 +6,7 @@
 export * from "./seed/types"
 export { METRICS } from "./seed/metrics"
 export { PROJECTS } from "./seed/projects"
+export { IN_DEVELOPMENT } from "./seed/in-development"
 export { ARTICLES } from "./seed/articles"
 export { TESTIMONIALS } from "./seed/testimonials"
 export { SERVICES } from "./seed/services"

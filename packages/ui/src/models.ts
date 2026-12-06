@@ -24,6 +24,14 @@ export type ProjectCardModel = {
   image?: string
 }
 
+export type InDevelopmentModel = {
+  slug: string
+  title: string
+  status: string
+  description: string
+  tags: string[]
+}
+
 export type ArticleCardModel = {
   slug: string
   title: string
