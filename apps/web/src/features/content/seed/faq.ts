@@ -5,7 +5,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "1",
     question: "What's your background and experience?",
     answer:
-      "Staff Software Engineer with 15 years shipping React at scale: design systems, Nx monorepos, a React Native app serving 100K+ users, and developer tooling like ForgeKit MCP."
+      "Staff Software Engineer with ten years shipping React at scale: design systems, Nx monorepos, a React Native app serving 100K+ users, and developer tooling like ForgeKit MCP."
   },
   {
     id: "2",
