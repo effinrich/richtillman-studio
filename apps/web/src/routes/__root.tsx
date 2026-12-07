@@ -16,7 +16,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Staff Software Engineer building large-scale React applications and the design systems and Nx monorepos they run on. Fifteen years, from enterprise SaaS to a cross-platform app for 100K+ users."
+          "Staff Software Engineer in developer experience, AI platform, and design systems. Nx monorepos, a 74-component design system, AI-native developer tooling, and the large-scale React applications built on them."
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Rich Tillman" },
@@ -26,14 +26,14 @@ export const Route = createRootRoute({
       {
         property: "og:image:alt",
         content:
-          "Rich Tillman. Large-scale React applications, and the design systems and monorepos they run on."
+          "Rich Tillman. Design systems and developer tools that hold up in production."
       },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: "https://richtillman.xyz/og.jpg" },
       {
         name: "twitter:image:alt",
         content:
-          "Rich Tillman. Large-scale React applications, and the design systems and monorepos they run on."
+          "Rich Tillman. Design systems and developer tools that hold up in production."
       }
     ],
     links: [

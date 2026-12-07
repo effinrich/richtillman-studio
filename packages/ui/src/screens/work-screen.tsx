@@ -24,7 +24,7 @@ export function WorkScreen({ projects, inDevelopment, discussCta }: WorkScreenPr
               Portfolio <span className="neon-text">projects</span>
             </>
           }
-          description="Selected work across large React applications, design systems, Nx monorepos, React Native, and developer tooling."
+          description="Selected work across design systems, frontend platforms, React Native, and developer tooling, and the large-scale React applications built on them."
         />
 
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
