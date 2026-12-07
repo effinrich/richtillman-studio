@@ -34,7 +34,7 @@ export function HomeScreen({ metrics, actions, metricsNote }: HomeScreenProps) {
             I&apos;m <span className="font-medium text-white">Rich Tillman</span>, the founding
             engineer of <span className="font-medium text-white">ForgeKit</span>, an open-source
             suite of MCP servers and agent tooling for design systems. Ten years of React
-            platforms and design systems, five of them on Nx monorepos and the developer
+            platforms and design systems, and six years on Nx monorepos and the developer
             experience around them.
             <span className="mt-3 block">
               The design system and the monorepo are where that work starts. What gets built on
