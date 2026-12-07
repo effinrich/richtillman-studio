@@ -27,14 +27,15 @@ export function HomeScreen({ metrics, actions, metricsNote }: HomeScreenProps) {
           </div>
 
           <h1 className="text-5xl font-bold leading-[1.05] tracking-tighter text-white drop-shadow-2xl sm:text-6xl md:text-7xl lg:text-8xl">
-            Design systems and developer tools that hold up in production.
+            Large-scale React applications, and the systems they run on.
           </h1>
 
           <p className="max-w-2xl text-lg leading-relaxed font-normal text-white/60 md:text-xl">
             I&apos;m <span className="font-medium text-white">Rich Tillman</span>, the founding
             engineer of <span className="font-medium text-white">ForgeKit</span>, an open-source
-            suite of MCP servers and agent tooling for design systems. Fifteen years of Nx
-            monorepos, React platforms, and the developer experience around them.
+            suite of MCP servers and agent tooling for design systems. The design system and the
+            monorepo are where the work starts, not where it ends: fifteen years of the
+            applications built on them, from enterprise SaaS to a cross-platform app for 100K+ users.
           </p>
 
           <div className="flex flex-col flex-wrap items-start gap-4 pt-4 sm:flex-row sm:items-center">
