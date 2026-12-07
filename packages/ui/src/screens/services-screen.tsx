@@ -33,7 +33,7 @@ export function ServicesScreen({ services }: ServicesScreenProps) {
               What I <span className="neon-text">build</span>
             </>
           }
-          description="Principal-level engineering for large React applications, and for the design systems and monorepos they run on, plus the agent tooling around them."
+          description="Principal-level platform and developer experience engineering for teams shipping at scale: design systems, monorepos, the agent tooling around them, and the large-scale React applications they carry."
         />
 
         <div className="mb-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">

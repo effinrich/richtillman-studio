@@ -56,11 +56,11 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "nx-monorepo-scale",
-    title: "Redesign Health Platform Portal",
+    title: "Nx Monorepo Scale",
     description:
-      "Led frontend for the Platform Portal, an application serving three cross-functional teams, on an Nx monorepo with a mock API server and a shared design system underneath it.",
-    tags: ["React", "Nx", "Platform"],
-    metric: "3 teams · 15+ engineers",
+      "Led frontend for an Nx monorepo running the Platform Portal, a mock API server, and a shared design system, coordinating async delivery across three cross-functional teams.",
+    tags: ["Nx", "Monorepo", "Platform"],
+    metric: "15+ engineers",
     href: "/case-studies/nx-monorepo",
     featured: true
   },
