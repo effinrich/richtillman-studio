@@ -28,12 +28,13 @@ export const SAMPLE_NPM_DOWNLOADS: NpmDownloadsModel = {
 
 export const SAMPLE_IN_DEVELOPMENT: InDevelopmentModel[] = [
   {
-    slug: "pocket-cms",
-    title: "Pocket CMS",
+    slug: "forgekit-studio",
+    title: "ForgeKit Studio",
     status: "Launching",
     description:
-      "A CMS a client site vendors into its own repo: pages are JSON, and an AI editor drafts inside a bounded region that a human approves before publish.",
-    tags: ["TanStack Start", "Static-first", "Agent harness", "Cloudflare"]
+      "A pocket CMS a client site vendors into its own repo: an AI editor drafts inside a page's editable regions, and a human approves before publish. Feature-sliced Nx, layer gates in CI.",
+    tags: ["Nx", "Feature-Sliced Design", "AI editor", "Static-first"],
+    href: "https://github.com/effinrich/forgekit-studio"
   },
   {
     slug: "design-sync",

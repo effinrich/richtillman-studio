@@ -17,6 +17,7 @@ export type InDevelopment = {
   status: string
   description: string
   tags: string[]
+  href?: string
 }
 
 export type Article = {

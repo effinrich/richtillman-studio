@@ -1,3 +1,4 @@
+import { ExternalLink } from "lucide-react"
 import type { ReactNode } from "react"
 import { ProjectCard } from "../composites/project-card"
 import { GlassPanel } from "../glass-panel"
@@ -46,7 +47,24 @@ export function WorkScreen({ projects, inDevelopment, discussCta }: WorkScreenPr
               {inDevelopment.map((item) => (
                 <GlassPanel key={item.slug} className="rounded-2xl p-6">
                   <div className="mb-3 flex items-baseline justify-between gap-4">
-                    <h2 className="text-lg font-bold text-white">{item.title}</h2>
+                    <h2 className="text-lg font-bold text-white">
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          target={item.href.startsWith("http") ? "_blank" : undefined}
+                          rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                          className="group inline-flex items-center gap-2 hover:text-cyan"
+                        >
+                          {item.title}
+                          <ExternalLink
+                            className="h-4 w-4 text-white/30 group-hover:text-cyan"
+                            aria-hidden
+                          />
+                        </a>
+                      ) : (
+                        item.title
+                      )}
+                    </h2>
                     <span className="shrink-0 font-mono text-[10px] uppercase tracking-widest text-gold/70">
                       {item.status}
                     </span>
