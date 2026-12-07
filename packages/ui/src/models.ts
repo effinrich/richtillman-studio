@@ -30,6 +30,7 @@ export type InDevelopmentModel = {
   status: string
   description: string
   tags: string[]
+  href?: string
 }
 
 export type ArticleCardModel = {

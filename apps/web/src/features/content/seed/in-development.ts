@@ -1,16 +1,17 @@
 import type { InDevelopment } from "./types"
 
-// Work that is not shipped yet. Both entries are private repositories today,
-// so there is nothing to link to: the description is the claim, and the
-// section says plainly that it is still in development.
+// Work that is not shipped yet. The Studio repository is public, so that entry
+// links to it. The bridge is still private, so its entry carries the description
+// alone and says nothing a reader cannot check.
 export const IN_DEVELOPMENT: InDevelopment[] = [
   {
-    slug: "pocket-cms",
-    title: "Pocket CMS",
+    slug: "forgekit-studio",
+    title: "ForgeKit Studio",
     status: "Launching",
     description:
-      "A CMS a client site vendors into its own repo: pages are JSON, and an AI editor drafts inside a bounded region that a human approves before publish.",
-    tags: ["TanStack Start", "Static-first", "Agent harness", "Cloudflare"]
+      "A pocket CMS a client site vendors into its own repo: an AI editor drafts inside a page's editable regions, and a human approves before publish. Feature-sliced Nx, layer gates in CI.",
+    tags: ["Nx", "Feature-Sliced Design", "AI editor", "Static-first"],
+    href: "https://github.com/effinrich/forgekit-studio"
   },
   {
     slug: "design-sync",
