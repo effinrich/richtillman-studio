@@ -188,7 +188,7 @@ export function ContactForm({ onSubmit, onSubmitted }: ContactFormProps) {
         </div>
       ) : null}
 
-      <Button type="submit" variant="primary" fullWidth disabled={loading}>
+      <Button type="submit" variant="Primary" fullWidth disabled={loading}>
         {loading ? "Sending..." : "Send message"}
       </Button>
     </form>

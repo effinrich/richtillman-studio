@@ -16,7 +16,7 @@ export function CaseStudiesPage({ caseStudies }: CaseStudiesPageProps) {
         href: `/case-studies/${study.slug}`
       }))}
       renderCta={(study) => (
-        <ButtonLink to="/case-studies/$slug" params={{ slug: study.slug }} variant="ghost">
+        <ButtonLink to="/case-studies/$slug" params={{ slug: study.slug }} variant="Ghost">
           Read case study
           <ArrowRight className="h-4 w-4" aria-hidden />
         </ButtonLink>

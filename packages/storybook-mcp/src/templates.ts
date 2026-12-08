@@ -46,7 +46,7 @@ function argTypesBlock(component: ComponentInfo): string {
 
 export function generateBasicTemplate(
   component: ComponentInfo,
-  _options: StoryGenerationOptions,
+  _options: StoryGenerationOptions
 ): string {
   return `import type { Meta, StoryObj } from "${STORYBOOK_IMPORT}"
 import { ${component.name} } from "${siblingImport(component)}"
@@ -69,7 +69,7 @@ ${defaultArgs(component)}
 
 export function generateWithControlsTemplate(
   component: ComponentInfo,
-  _options: StoryGenerationOptions,
+  _options: StoryGenerationOptions
 ): string {
   return `import type { Meta, StoryObj } from "${STORYBOOK_IMPORT}"
 import { ${component.name} } from "${siblingImport(component)}"
@@ -92,19 +92,19 @@ ${defaultArgs(component)}
 
 export function generateWithVariantsTemplate(
   component: ComponentInfo,
-  _options: StoryGenerationOptions,
+  _options: StoryGenerationOptions
 ): string {
   const variantStories = component.dependencies.hasVariants
     ? `
 export const Primary: Story = {
   args: {
-    variant: "primary",
+    variant: "Primary",
   },
 }
 
 export const Outline: Story = {
   args: {
-    variant: "outline",
+    variant: "Outline",
   },
 }
 `
@@ -131,7 +131,7 @@ ${variantStories}`
 
 export function generateInteractiveTemplate(
   component: ComponentInfo,
-  options: StoryGenerationOptions,
+  options: StoryGenerationOptions
 ): string {
   const play = options.includePlayFunction
     ? `
@@ -165,7 +165,7 @@ ${play}`
 
 export function generateFormTemplate(
   component: ComponentInfo,
-  _options: StoryGenerationOptions,
+  _options: StoryGenerationOptions
 ): string {
   return `import type { Meta, StoryObj } from "${STORYBOOK_IMPORT}"
 import { ${component.name} } from "${siblingImport(component)}"
@@ -200,10 +200,10 @@ export function getTemplateSource(name: string): string {
     interactive: escapeForTemplate(
       generateInteractiveTemplate(SAMPLE, {
         ...SAMPLE_OPTIONS,
-        includePlayFunction: true,
-      }),
+        includePlayFunction: true
+      })
     ),
-    form: escapeForTemplate(generateFormTemplate(SAMPLE, SAMPLE_OPTIONS)),
+    form: escapeForTemplate(generateFormTemplate(SAMPLE, SAMPLE_OPTIONS))
   }
   return samples[name] ?? samples.basic ?? ""
 }
@@ -232,14 +232,14 @@ const SAMPLE: ComponentInfo = {
     usesStyleSheet: false,
     hasVariants: true,
     hasCompoundVariants: false,
-    complexity: "medium",
+    complexity: "medium"
   },
-  hasStory: true,
+  hasStory: true
 }
 
 const SAMPLE_OPTIONS: StoryGenerationOptions = {
   componentName: "Button",
   includePlayFunction: false,
   includeA11yTests: true,
-  includeControls: true,
+  includeControls: true
 }

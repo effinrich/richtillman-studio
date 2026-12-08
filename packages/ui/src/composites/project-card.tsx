@@ -8,18 +8,18 @@ type ProjectCardProps = {
   project: ProjectCardModel
 }
 
-type CardKind = "project" | "case-study" | "article"
+type CardKind = "Project" | "Case Study" | "Article"
 
 const KIND_META: Record<CardKind, { label: string; Icon: typeof Box }> = {
-  project: { label: "Project", Icon: Box },
-  "case-study": { label: "Case Study", Icon: BarChart3 },
-  article: { label: "Article", Icon: FileText }
+  Project: { label: "Project", Icon: Box },
+  "Case Study": { label: "Case Study", Icon: BarChart3 },
+  Article: { label: "Article", Icon: FileText }
 }
 
 function kindFor(href: string): CardKind {
-  if (href.startsWith("/case-studies/")) return "case-study"
-  if (href.startsWith("/insights/")) return "article"
-  return "project"
+  if (href.startsWith("/case-studies/")) return "Case Study"
+  if (href.startsWith("/insights/")) return "Article"
+  return "Project"
 }
 
 export function ProjectCard({ project }: ProjectCardProps) {

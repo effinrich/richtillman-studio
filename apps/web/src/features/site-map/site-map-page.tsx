@@ -5,7 +5,7 @@ const SECTIONS: SiteMapSectionModel[] = [
   {
     id: "01",
     label: "01 · Core Experience",
-    accent: "gold",
+    accent: "Gold",
     links: [
       {
         title: "Interactive Neon Hero",
@@ -24,7 +24,7 @@ const SECTIONS: SiteMapSectionModel[] = [
   {
     id: "02",
     label: "02 · Engineering Showcase",
-    accent: "cyan",
+    accent: "Cyan",
     links: [
       {
         title: "ForgeKit MCP Detail",
@@ -54,7 +54,7 @@ const SECTIONS: SiteMapSectionModel[] = [
   {
     id: "03",
     label: "03 · Trust & Credentials",
-    accent: "gold",
+    accent: "Gold",
     links: [
       { title: "Testimonials", href: "/testimonials", description: "Engineering leader quotes" },
       { title: "FAQ", href: "/faq", description: "Engagement & process answers" }
@@ -63,7 +63,7 @@ const SECTIONS: SiteMapSectionModel[] = [
   {
     id: "04",
     label: "04 · Knowledge Base",
-    accent: "magenta",
+    accent: "Magenta",
     links: [
       {
         title: "Writing",

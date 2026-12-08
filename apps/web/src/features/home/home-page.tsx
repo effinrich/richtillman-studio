@@ -17,18 +17,18 @@ export function HomePage({ metrics, metricsNote }: HomePageProps) {
       metricsNote={metricsNote}
       actions={
         <>
-          <ButtonLink to="/work" variant="primary" fullWidth>
+          <ButtonLink to="/work" variant="Primary" fullWidth>
             See selected work
             <ArrowRight className="h-4 w-4" aria-hidden />
           </ButtonLink>
-          <ButtonLink to="/contact" variant="glass" fullWidth>
+          <ButtonLink to="/contact" variant="Glass" fullWidth>
             Get in touch
           </ButtonLink>
           <ButtonAnchor
             href="https://forgekit.cloud"
             target="_blank"
             rel="noopener noreferrer"
-            variant="muted"
+            variant="Muted"
           >
             forgekit.cloud
             <ArrowUpRight className="h-3 w-3" aria-hidden />

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react"
+
 import type { NavItem } from "../models"
 import { CanvasBackground } from "./canvas-background"
 import { NavigationBar } from "./navigation-bar"
@@ -14,11 +15,11 @@ type PortfolioLayoutProps = {
 export function PortfolioLayout({
   children,
   activeItem = "home",
-  showTicker = false,
+  showTicker = false
 }: PortfolioLayoutProps) {
   return (
     <div className="relative min-h-screen">
-      <CanvasBackground intensity={activeItem === "design-system" ? "recessed" : "ambient"} />
+      <CanvasBackground intensity={activeItem === "design-system" ? "Recessed" : "Ambient"} />
       <div className="relative z-10 flex min-h-screen flex-col">
         <NavigationBar activeItem={activeItem} />
         <div className="flex-1">{children}</div>

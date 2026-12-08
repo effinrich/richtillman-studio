@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite"
+
 import { ButtonAnchor } from "../button"
 import { SAMPLE_METRICS } from "../fixtures"
 import { HomeScreen } from "./home-screen"
@@ -6,7 +7,7 @@ import { HomeScreen } from "./home-screen"
 const meta: Meta<typeof HomeScreen> = {
   title: "Screens/Home",
   component: HomeScreen,
-  parameters: { layout: "fullscreen" },
+  parameters: { layout: "fullscreen" }
 }
 
 export default meta
@@ -17,13 +18,13 @@ export const Default: Story = {
     metrics: SAMPLE_METRICS,
     actions: (
       <>
-        <ButtonAnchor href="/work" variant="primary" fullWidth>
+        <ButtonAnchor href="/work" variant="Primary" fullWidth>
           See selected work
         </ButtonAnchor>
-        <ButtonAnchor href="/contact" variant="glass" fullWidth>
+        <ButtonAnchor href="/contact" variant="Glass" fullWidth>
           Get in touch
         </ButtonAnchor>
       </>
-    ),
-  },
+    )
+  }
 }

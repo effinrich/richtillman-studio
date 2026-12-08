@@ -1,4 +1,5 @@
 import { ATLAS } from "@richtillman/ui/atlas.ts"
+
 import type { ResumeContent } from "./types"
 
 export const RESUME_SECTIONS: ResumeContent = {
@@ -16,10 +17,10 @@ export const RESUME_SECTIONS: ResumeContent = {
     },
     {
       title: "Consultant, AI Model Evaluation & Red-Teaming",
-      company: "Independent (frontier AI labs)",
+      company: "Independent (Mercor, micro1, Handshake)",
       period: "Nov 2025 - Present",
       highlights: [
-        "Evaluated, ranked, and red-teamed frontier AI model output against React and TypeScript rubrics across three contract engagements for confidential clients, authoring adversarial cases to expose model failure modes."
+        "Evaluated, ranked, and red-teamed frontier AI model output against React and TypeScript rubrics across three contract engagements (Mercor, micro1, Handshake), authoring adversarial cases to expose model failure modes."
       ]
     },
     {
@@ -97,8 +98,7 @@ export const RESUME_SECTIONS: ResumeContent = {
     },
     {
       title: "ForgeKit UI",
-      detail:
-        `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes, a machine-readable registry, an installable agent skill, and an MCP server with ${ATLAS.uiKit.mcpTools} tools and ${ATLAS.uiKit.mcpResources} resources. ${ATLAS.uiKit.downloads12mo} npm downloads since 30 Nov.`
+      detail: `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes, a machine-readable registry, an installable agent skill, and an MCP server with ${ATLAS.uiKit.mcpTools} tools and ${ATLAS.uiKit.mcpResources} resources. ${ATLAS.uiKit.downloads12mo} npm downloads since 30 Nov.`
     },
     {
       title: "Agent skills",
@@ -132,13 +132,11 @@ export const RESUME_SECTIONS: ResumeContent = {
     },
     {
       title: "Hira",
-      detail:
-        `${ATLAS.hira.testFiles} test files on an offline-first app: Expo and TanStack DB with durable offline transactions, Firebase rules tested in the emulator, and a Cloudflare Worker API with durable rate limiting. CI fails the build if a quality gate is loosened. Shipping now.`
+      detail: `${ATLAS.hira.testFiles} test files on an offline-first app: Expo and TanStack DB with durable offline transactions, Firebase rules tested in the emulator, and a Cloudflare Worker API with durable rate limiting. CI fails the build if a quality gate is loosened. Shipping now.`
     },
     {
       title: "Till",
-      detail:
-        `Tip and sales book for servers and bartenders, in TestFlight: a local book with a Supabase outbox, a merge policy and a state machine for sync, on-device receipt OCR, and the tip math under test. ${ATLAS.till.testFiles} test files. Public repo.`
+      detail: `Tip and sales book for servers and bartenders, in TestFlight: a local book with a Supabase outbox, a merge policy and a state machine for sync, on-device receipt OCR, and the tip math under test. ${ATLAS.till.testFiles} test files. Public repo.`
     },
     {
       title: "Serial One",
