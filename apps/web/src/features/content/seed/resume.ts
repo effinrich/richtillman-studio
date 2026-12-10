@@ -7,7 +7,7 @@ export const RESUME_SECTIONS: ResumeContent = {
     "Founding engineer of ForgeKit, an open-source MCP and agent-tooling suite with {{featured_npm_downloads}} npm downloads in 12 months. Fifteen years across five 0-to-1 startups, IC to Engineering Director. I build Nx monorepos, design systems, and React platforms from Figma through production. Seeking Staff or Principal roles in developer experience, AI platform, and design systems.",
   experience: [
     {
-      title: "Founder and Staff Engineer, Independent",
+      title: "Founding Engineer - Open Source & AI Platform",
       company: "ForgeKit (open source)",
       period: "Jun 2024 - Present",
       highlights: [
@@ -16,8 +16,8 @@ export const RESUME_SECTIONS: ResumeContent = {
       ]
     },
     {
-      title: "Consultant, AI Model Evaluation & Red-Teaming",
-      company: "Independent (frontier AI labs)",
+      title: "Senior Software Engineer, AI Platform",
+      company: "",
       period: "Nov 2025 - Present",
       highlights: [
         "Evaluated, ranked, and red-teamed frontier AI model output against React and TypeScript rubrics for confidential clients, authoring adversarial cases to expose model failure modes."
@@ -79,7 +79,7 @@ export const RESUME_SECTIONS: ResumeContent = {
     {
       title: "ForgeKit",
       detail:
-        "Independent open-source developer-tooling venture (Jun 2024 to Present): an open-source CLI and MCP server suite connecting Figma, React, and Storybook. {{featured_npm_downloads}} npm downloads in 12 months across two published Figma-to-React MCP packages."
+        "Open-source developer-tooling venture (Jun 2024 to Present): an open-source CLI and MCP server suite connecting Figma, React, and Storybook. {{featured_npm_downloads}} npm downloads in 12 months across two published Figma-to-React MCP packages."
     },
     {
       title: "ForgeKit Core CLI",
@@ -98,7 +98,7 @@ export const RESUME_SECTIONS: ResumeContent = {
     },
     {
       title: "ForgeKit UI",
-      detail: `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes, a machine-readable registry, an installable agent skill, and an MCP server with ${ATLAS.uiKit.mcpTools} tools and ${ATLAS.uiKit.mcpResources} resources. ${ATLAS.uiKit.downloads12mo} npm downloads since 30 Nov.`
+      detail: `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes, a machine-readable registry, an installable agent skill, and an MCP server with ${ATLAS.uiKit.mcpTools} tools and ${ATLAS.uiKit.mcpResources} resources.`
     },
     {
       title: "Agent skills",

@@ -55,7 +55,9 @@ export function ResumeScreen({ resume, pdfHref = "/resume/rich-tillman.pdf" }: R
                   <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
                     <div>
                       <h3 className="text-xl font-bold text-white">{job.title}</h3>
-                      <p className="text-white/50">{job.company}</p>
+                      {job.company ? (
+                        <p className="text-white/50">{job.company}</p>
+                      ) : null}
                     </div>
                     <span className="font-mono text-xs text-white/50">{job.period}</span>
                   </div>
