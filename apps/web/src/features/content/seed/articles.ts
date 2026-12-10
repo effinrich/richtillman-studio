@@ -5,13 +5,13 @@ export const ARTICLES: Article[] = [
     slug: "red-teaming-frontend-models",
     title: "Red-Teaming Frontier Models on React and TypeScript Tasks",
     excerpt:
-      "What breaks when you attack frontier model output with adversarial frontend cases, and what three contract engagements taught me about the harness around a model.",
+      "What breaks when you attack frontier model output with adversarial frontend cases, and what contract evaluation work taught me about the harness around a model.",
     category: "AI Engineering",
     publishedAt: "2026-08-14",
     readTime: "2 min",
     featured: true,
     content: [
-      "Between November 2025 and now I have run three sequential contract engagements for frontier AI labs, evaluating, ranking, and red-teaming frontier model output against scoring rubrics built for React and TypeScript frontend-engineering tasks.",
+      "Between November 2025 and now I have run contract engagements for frontier AI labs, evaluating, ranking, and red-teaming frontier model output against scoring rubrics built for React and TypeScript frontend-engineering tasks.",
       "Authoring the adversarial cases was the part that changed my practice. A rubric rewards one behaviour; an adversarial case is written so the wrong behaviour still passes a shallow check, and you find out which failure mode the model actually has.",
       "I worked in ChatGPT Pro and Cursor across four frontier LLMs throughout. The gap between a model's ceiling and its daily output turned out to be about the harness around it far more often than about the model itself."
     ]

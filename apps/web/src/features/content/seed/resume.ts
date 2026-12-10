@@ -20,7 +20,7 @@ export const RESUME_SECTIONS: ResumeContent = {
       company: "Independent (frontier AI labs)",
       period: "Nov 2025 - Present",
       highlights: [
-        "Evaluated, ranked, and red-teamed frontier AI model output against React and TypeScript rubrics across three contract engagements for confidential clients, authoring adversarial cases to expose model failure modes."
+        "Evaluated, ranked, and red-teamed frontier AI model output against React and TypeScript rubrics for confidential clients, authoring adversarial cases to expose model failure modes."
       ]
     },
     {
