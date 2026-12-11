@@ -32,13 +32,13 @@ export const SAMPLE_IN_DEVELOPMENT: InDevelopmentModel[] = [
     title: "ForgeKit Studio",
     status: "Launching",
     description:
-      "A pocket CMS a client site vendors into its own repo: an AI editor drafts inside a page's editable regions, and a human approves before publish. Feature-sliced Nx, layer gates in CI.",
+      "An Overlay CMS a client site vendors into its own repo: an inline editor where an AI drafts inside a page's editable regions and a human approves before publish. Feature-sliced Nx, layer gates in CI.",
     tags: ["Nx", "Feature-Sliced Design", "AI editor", "Static-first"],
     href: "https://github.com/effinrich/forgekit-studio"
   },
   {
     slug: "design-sync",
-    title: "Two-way Storybook and Figma sync",
+    title: "ForgeKit Bridge",
     status: "Launching",
     description:
       "A bridge between a compiled Storybook and a Figma file: tagged stories are measured in a real browser into Figma frames, and Figma edits come back as Tailwind classes.",
