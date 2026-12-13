@@ -5,6 +5,7 @@ import { Chip } from "../chip"
 import { GlassPanel } from "../glass-panel"
 import { PortfolioLayout } from "../layout/portfolio-layout"
 import type { ResumeModel } from "../models"
+import { RESUME_PDF_URL } from "../resume-pdf"
 import { SectionHeader } from "../section-header"
 
 type ResumeScreenProps = {
@@ -12,7 +13,7 @@ type ResumeScreenProps = {
   pdfHref?: string
 }
 
-export function ResumeScreen({ resume, pdfHref = "/resume/rich-tillman.pdf" }: ResumeScreenProps) {
+export function ResumeScreen({ resume, pdfHref = RESUME_PDF_URL }: ResumeScreenProps) {
   return (
     <PortfolioLayout activeItem="resume">
       {/*
@@ -36,7 +37,7 @@ export function ResumeScreen({ resume, pdfHref = "/resume/rich-tillman.pdf" }: R
           <div className="mb-12">
             <ButtonAnchor href={pdfHref} download="rich-tillman.pdf" variant="Primary">
               <Download className="h-4 w-4" aria-hidden />
-              Download PDF
+              Export as PDF
             </ButtonAnchor>
           </div>
 
