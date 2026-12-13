@@ -56,9 +56,27 @@ export const RESUME_SECTIONS: ResumeContent = {
       ]
     },
     {
+    {
+      title: "Greenfield Engineer",
+      company: "Verizon Business (BlueJeans)",
+      period: "2021",
+      highlights: [
+        "Greenfield engineer in a brand-new division built around an acquired company, on a WebRTC video SDK at enterprise scale."
+      ]
+    },
+    {
+      title: "Frontend Architect & Tech Lead",
+      company: "EPCVIP - microfrontend platform",
+      period: "Jan 2020 - Jul 2020",
+      highlights: [
+        "Built EPCVIP's microfrontend platform: a hub plus four authenticated applications as services, turning two React developers into feature owners.",
+        "Made the correct path the only path: TypeScript, opinionated linting, a feature-based layout and Storybook component-driven development, enforced by tooling rather than argument.",
+        "Sold them the thing they couldn't imagine: a UI library first. A custom Chakra UI build went up, and the Storybook feedback loop took them from copy-paste to owning dashboard features."
+      ]
+    },
       title: "Lead Frontend Engineer",
       company: "Freebird",
-      period: "Sep 2016 - Jan 2021",
+      period: "Sep 2016 - Jan 2020",
       highlights: [
         "Built one of the earliest production React UI libraries on Storybook: a 200-component design system spanning B2B, B2C, and React Native, eliminating the need for separate iOS and Android teams.",
         "Migrated the team's Redux + Redux-Saga boilerplate to Redux Toolkit (RTK) in 2019, cutting state-management boilerplate and standardizing patterns across the design system.",
