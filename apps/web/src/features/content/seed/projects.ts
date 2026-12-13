@@ -11,6 +11,7 @@ export const PROJECTS: Project[] = [
     tags: ["Ark UI", "Panda CSS", "MCP"],
     metric: `${ATLAS.uiKit.downloads12mo} npm downloads`,
     href: "https://ui.forgekit.cloud",
+    image: "/images/projects/forgekit-ui.png",
     featured: true
   },
   {
@@ -84,6 +85,7 @@ export const PROJECTS: Project[] = [
     tags: ["Nx", "Monorepo", "Platform"],
     metric: "15+ engineers",
     href: "/case-studies/nx-monorepo",
+    image: "/images/case-studies/nx-monorepo.png",
     featured: true
   },
   {
@@ -94,6 +96,7 @@ export const PROJECTS: Project[] = [
     tags: ["React Native", "Expo", "Supabase"],
     metric: "TestFlight beta",
     href: "https://tidyapp.me",
+    image: "/images/projects/tidy-app.png",
     featured: false
   },
   {
@@ -104,6 +107,7 @@ export const PROJECTS: Project[] = [
     tags: ["MCP", "Storybook", "AI"],
     metric: "Active production use",
     href: "https://www.npmjs.com/package/forgekit-storybook-mcp",
+    image: "/images/projects/forgekit-storybook-mcp.png",
     featured: false
   }
 ]
