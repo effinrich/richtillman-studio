@@ -56,7 +56,6 @@ export const RESUME_SECTIONS: ResumeContent = {
       ]
     },
     {
-    {
       title: "Greenfield Engineer",
       company: "Verizon Business (BlueJeans)",
       period: "2021",
@@ -74,6 +73,7 @@ export const RESUME_SECTIONS: ResumeContent = {
         "Sold them the thing they couldn't imagine: a UI library first. A custom Chakra UI build went up, and the Storybook feedback loop took them from copy-paste to owning dashboard features."
       ]
     },
+    {
       title: "Lead Frontend Engineer",
       company: "Freebird",
       period: "Sep 2016 - Jan 2020",
