@@ -1,6 +1,28 @@
+import { ATLAS } from "@richtillman/ui/atlas.ts"
+
 import type { Project } from "./types"
 
 export const PROJECTS: Project[] = [
+  {
+    slug: "forgekit-ui",
+    title: "ForgeKit UI",
+    description:
+      `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes, zero inline styles enforced twice, and an MCP server with ${ATLAS.uiKit.mcpTools} tools. MIT.`,
+    tags: ["Ark UI", "Panda CSS", "MCP"],
+    metric: `${ATLAS.uiKit.downloads12mo} npm downloads`,
+    href: "https://ui.forgekit.cloud",
+    featured: true
+  },
+  {
+    slug: "agent-skills",
+    title: "Agent skills",
+    description:
+      "Installable skills and harnesses for coding agents: the ForgeKit UI skill, the feature-based and Feature-Sliced Design architecture skills, agent-harness and spec-stack.",
+    tags: ["Agent skills", "MCP", "Claude Code"],
+    metric: "Installable with npx skills add",
+    href: "https://github.com/effinrich/agent-harness",
+    featured: true
+  },
   {
     slug: "tokencast",
     title: "TokenCast",

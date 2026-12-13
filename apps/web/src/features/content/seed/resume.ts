@@ -77,53 +77,18 @@ export const RESUME_SECTIONS: ResumeContent = {
   ],
   projects: [
     {
+      title: "ForgeKit UI",
+      detail: `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes on one token set, zero inline styles enforced twice, ${ATLAS.uiKit.stories} stories with play interaction tests, and an MCP server with ${ATLAS.uiKit.mcpTools} tools and ${ATLAS.uiKit.mcpResources} resources. MIT, at ui.forgekit.cloud.`
+    },
+    {
       title: "ForgeKit",
       detail:
-        "Open-source developer-tooling venture (Jun 2024 to Present): an open-source CLI and MCP server suite connecting Figma, React, and Storybook. {{featured_npm_downloads}} npm downloads in 12 months across two published Figma-to-React MCP packages."
+        "Open-source MCP server suite and Figma plugin: forgekit-storybook-mcp, forgekit-figma-mcp, forgekit-radix-mcp and forgekit-nx-builder, plus the Nx plugins. {{featured_npm_downloads}} npm downloads in 12 months."
     },
     {
-      title: "ForgeKit Core CLI",
+      title: "ForgeKit Bridge",
       detail:
-        "TypeScript CLI for scaffolding Nx monorepos with React 18, Storybook 10+, Vitest, Playwright, and GitHub Actions CI/CD; targets Chakra UI, shadcn/ui, and Tamagui across web and universal React Native. Used to scaffold ForgeKit itself."
-    },
-    {
-      title: "ForgeKit Figma MCP",
-      detail:
-        "MCP server extracting Figma variables and design tokens; generates typed theme configs for Chakra UI, Tailwind, and shadcn, enabling AI-driven design-to-code workflows."
-    },
-    {
-      title: "ForgeKit Storybook MCP",
-      detail:
-        "MCP server exposing Storybook metadata, argTypes, and usage patterns for story generation, documentation, and component testing. Direct experience designing the context an agent needs to complete a task correctly."
-    },
-    {
-      title: "ForgeKit UI",
-      detail: `${ATLAS.uiKit.components} components on Ark UI v5 and Panda CSS v2, ${ATLAS.uiKit.pageBlocks} open-code page blocks, two semantic themes, a machine-readable registry, an installable agent skill, and an MCP server with ${ATLAS.uiKit.mcpTools} tools and ${ATLAS.uiKit.mcpResources} resources.`
-    },
-    {
-      title: "Agent skills",
-      detail:
-        "Installable agent skills published for teams: npx skills add effinrich/forgekit-ui teaches an agent the design system, the registry and the zero-inline-style contract; npx skills add effinrich/feature-based-skill installs the portable architecture skill."
-    },
-    {
-      title: "GhostCraft",
-      detail:
-        "AI writing studio (ghostcraft.app): a Gemini AI copilot inside a distraction-free editor, four atmospheric themes, Firestore autosave with version snapshots, and a client-side PDF, Markdown, and JSON export engine. React, Tailwind v4, ProseMirror. Public interactive demo."
-    },
-    {
-      title: "Santa Chat AI",
-      detail:
-        "AI-powered Santa Claus experience: real-time chat, live phone calls, and SMS with Santa via ElevenLabs text-to-speech and Twilio, Stable Diffusion images, Stripe subscription tokens, and per-user personalization (parents’ child’s name). An ElevenLabs 300K-token grant. Next.js, React, Chakra UI, Zustand, MongoDB."
-    },
-    {
-      title: "Textation",
-      detail:
-        "AI character chat and avatar platform, pivoted from Santa Chat AI: custom characters with LLM chat, ElevenLabs text-to-speech, Deepgram speech-to-text, image generation, SadTalker talking-head video, and live WebSocket voice, with Stripe payments and Twilio SMS. Next.js, React, Chakra UI, Zustand, MongoDB."
-    },
-    {
-      title: "MCP Atlas",
-      detail:
-        "Curated, link-verified directory of 18 official and community Model Context Protocol servers, searchable and filterable. Astro with Zod-validated content collections and islands architecture; Lighthouse 100 accessibility, 100 performance (measured Nov 2026)."
+        "Bidirectional between a compiled Storybook build and a Figma file: tagged stories are measured in a real browser and built into Figma frames, and Figma edits come back as Tailwind classes. A write is confined to its own story."
     },
     {
       title: "TokenCast",
@@ -131,17 +96,52 @@ export const RESUME_SECTIONS: ResumeContent = {
         "Paste design tokens (Figma variables, CSS custom properties, or a Tailwind config), get a live preview and exportable theme code for Tailwind, Chakra, and shadcn/ui, with server-rendered Save and Share links. React Router, React 19, Supabase; Lighthouse 100 performance, 91 accessibility (measured Nov 2026)."
     },
     {
-      title: "Hira",
-      detail: `${ATLAS.hira.testFiles} test files on an offline-first app: Expo and TanStack DB with durable offline transactions, Firebase rules tested in the emulator, and a Cloudflare Worker API with durable rate limiting. CI fails the build if a quality gate is loosened. Shipping now.`
+      title: "GhostCraft",
+      detail:
+        "AI writing studio (ghostcraft.app): a Gemini AI copilot inside a distraction-free editor, four atmospheric themes, Firestore autosave with version snapshots, and a client-side PDF, Markdown, and JSON export engine. React, Tailwind v4, ProseMirror. Public interactive demo."
     },
     {
       title: "Till",
       detail: `Tip and sales book for servers and bartenders, in TestFlight: a local book with a Supabase outbox, a merge policy and a state machine for sync, on-device receipt OCR, and the tip math under test. ${ATLAS.till.testFiles} test files. Public repo.`
     },
     {
-      title: "Serial One",
+      title: "Hira",
+      detail: `${ATLAS.hira.testFiles} test files on an ADHD brain dump and micro-task planner: Expo and TanStack DB with durable offline transactions, Firebase rules tested in the emulator, and a Cloudflare Worker API with durable rate limiting. Shipping now.`
+    },
+    {
+      title: "Santa Chat AI",
       detail:
-        "Dec 2021 to Jan 2022: Turborepo monorepo browsing live Candy Digital NFT sale listings (MLB-licensed digital trading cards), filterable by player name and rarity tier, with Coinbase Commerce crypto-donation checkout. Next.js, React, Chakra UI, MongoDB, SWR. app.serialone.io."
+        "AI-powered Santa Claus experience: real-time chat, live phone calls, and SMS with Santa via ElevenLabs text-to-speech and Twilio, Stable Diffusion images, Stripe subscription tokens, and per-user personalization. Next.js, React, Chakra UI, Zustand, MongoDB."
+    },
+    {
+      title: "agent-harness",
+      detail:
+        "A project-agnostic harness for feature work with Claude Code subagents: an architect, implementer and QA loop, a gate that writes its verdict from exit codes only, and a CI guard that fails a pull request that weakens the gates. It runs on every project and repository."
+    },
+    {
+      title: "spec-stack",
+      detail:
+        "Spec-driven development for Claude Code: research, clarify, propose, hard gate, implement, verify, archive, re-entrant at every step and enforced by hooks, with parallel agents and a bounded QA cycle."
+    },
+    {
+      title: "feature-based-skill",
+      detail:
+        "The portable feature-based architecture skill, plus the per-project agent workflow files (AGENTS.md, CLAUDE.md, Cursor and Windsurf rules) that point at it. Installable with npx skills add effinrich/feature-based-skill."
+    },
+    {
+      title: "feature-sliced-design-skill",
+      detail:
+        "Feature-Sliced Design skills that keep coding agents on the layer and public-API path: a closed gate, a stop hook and a shell guard that blocks hook bypasses, with an Nx variant that generates slices."
+    },
+    {
+      title: "pix-headroom",
+      detail:
+        "A manager for token-optimization plugins in the Pi coding agent: one overlay lists every managed optimizer, toggles it, sets its intensity, and warns when two enabled plugins overlap in coverage."
+    },
+    {
+      title: "ForgeKit Studio - Overlay CMS",
+      detail:
+        "An Overlay CMS a client site vendors into its own repo: an inline editor where an AI drafts inside a bounded region that a human approves before publish. In development."
     }
   ],
   skills: [
