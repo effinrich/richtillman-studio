@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "data": {
+    "summary": { "total": 2, "measured": 0, "estimated": 2 },
+    "opportunities": [
+      {
+        "query": "best orkas direct tools",
+        "type": "content_gap",
+        "source": "inferred",
+        "data_tier": "Estimated",
+        "target_page_url": "https://orkas.ai/",
+        "current_signal": "inferred from page title/H1/topic: Orkas — Direct your AI team by chat, and scale your business.",
+        "priority_score": 54,
+        "priority": "Medium",
+        "confidence": "Low",
+        "recommended_action": "Validate demand in Search Console/Bing or SERP research; if relevant, add a dedicated answer-first section or page.",
+        "leading_indicator": "The query appears in console data or starts receiving impressions after publication.",
+        "failure_criterion": "No measured impressions or citations appear after the observation window."
+      },
+      {
+        "query": "orkas direct guide",
+        "type": "content_gap",
+        "source": "inferred",
+        "data_tier": "Estimated",
+        "target_page_url": "https://orkas.ai/",
+        "current_signal": "inferred from page title/H1/topic: Orkas — Direct your AI team by chat, and scale your business.",
+        "priority_score": 40,
+        "priority": "Low",
+        "confidence": "Low",
+        "recommended_action": "Validate demand in Search Console/Bing or SERP research; if relevant, add a dedicated answer-first section or page.",
+        "leading_indicator": "The query appears in console data or starts receiving impressions after publication.",
+        "failure_criterion": "No measured impressions or citations appear after the observation window."
+      }
+    ]
+  }
+}

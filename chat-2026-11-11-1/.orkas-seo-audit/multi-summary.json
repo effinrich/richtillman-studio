@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "pages": [
+    {
+      "url": "https://orkas.ai/pricing/",
+      "status_code": 200,
+      "title": "Orkas Pricing — Plans, Credits & Cloud Sync",
+      "health_score": 98,
+      "geo_score": 90,
+      "critical": 0,
+      "high": 0,
+      "ok": true
+    },
+    {
+      "url": "https://orkas.ai/compare/",
+      "status_code": 200,
+      "title": "Orkas AI Agent Comparisons — ChatGPT, Codex, n8n & More",
+      "health_score": 100,
+      "geo_score": 90,
+      "critical": 0,
+      "high": 0,
+      "ok": true
+    },
+    {
+      "url": "https://orkas.ai/use/",
+      "status_code": 200,
+      "title": "AI Agent Use Cases — What a Team of Agents Actually Does | Orkas",
+      "health_score": 98,
+      "geo_score": 90,
+      "critical": 0,
+      "high": 0,
+      "ok": true
+    },
+    {
+      "url": "https://orkas.ai/docs/",
+      "status_code": 200,
+      "title": "Orkas User Guide — Agents, Skills, Automations, Connectors",
+      "health_score": 100,
+      "geo_score": 90,
+      "critical": 0,
+      "high": 0,
+      "ok": true
+    },
+    {
+      "url": "https://orkas.ai/security/",
+      "status_code": 200,
+      "title": "Orkas Security — API Keys, Local-First Data & No Proxy for Your Keys",
+      "health_score": 96,
+      "geo_score": 90,
+      "critical": 0,
+      "high": 0,
+      "ok": true
+    }
+  ]
+}

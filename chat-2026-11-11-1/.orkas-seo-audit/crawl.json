@@ -1,0 +1,302 @@
+{
+  "ok": true,
+  "data": {
+    "site": {
+      "origin": "https://orkas.ai",
+      "fetched_at": "2026-11-12T00:38:28Z",
+      "robots": {
+        "status": 200,
+        "exists": true,
+        "sitemaps": ["https://orkas.ai/sitemap.xml"],
+        "text": "User-agent: *\nAllow: /\nDisallow: /share/\n\n# Crawl rules\nDisallow: /api/\nDisallow: /cdn-cgi/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Static CSS/JS in /comp/, /tools/, and the public AccountMgr.js shell helper is\n# required for search engines to render public pages correctly.\n\n# AI search / user-triggered crawlers — allowed (read & cite, not train)\nUser-agent: OAI-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ChatGPT-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: PerplexityBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Perplexity-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Model-training / bulk-collection crawlers — allowed (build brand recall in AI models)\nUser-agent: GPTBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Google-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: CCBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Bytespider\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: meta-externalagent\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\nSitemap: https://orkas.ai/sitemap.xml\n"
+      }
+    },
+    "pages": [
+      {
+        "url": "https://orkas.ai/",
+        "final_url": "https://orkas.ai/",
+        "status_code": 200,
+        "redirect_chain": [],
+        "response_time_ms": 172,
+        "fetched_at": "2026-11-12T00:38:28Z",
+        "https": true,
+        "content_type": "text/html; charset=UTF-8",
+        "lang": "en",
+        "title": "Orkas — Direct your AI team by chat, and scale your business.",
+        "title_length": 61,
+        "meta_description": "Orkas is for solo founders and small teams: direct AI agents by chat to deliver research, docs, slides, videos, websites and much more. Free, open source, Mac and Windows.",
+        "meta_robots": "index,follow,max-image-preview:large,max-snippet:-1",
+        "canonical": "https://orkas.ai/",
+        "og_title": "Orkas — Direct your AI team by chat, and scale your business.",
+        "og_description": "Orkas is for solo founders and small teams: direct AI agents by chat to deliver research, docs, slides, videos, websites and much more. Free, open source, Mac and Windows.",
+        "og_image": "https://orkas.ai/res/og.jpg",
+        "twitter_card": "summary_large_image",
+        "viewport": "width=device-width,initial-scale=1",
+        "charset": "UTF-8",
+        "h1s": ["Scale your businesswithout hiring"],
+        "h1_count": 1,
+        "h2_count": 6,
+        "heading_order": [
+          1, 2, 3, 3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 2, 3, 3, 2, 3, 3, 3, 3, 2, 2, 3, 3
+        ],
+        "word_count": 2262,
+        "images_total": 8,
+        "images_missing_alt": 6,
+        "images": [
+          { "src": "https://orkas.ai/res/orkas.png", "alt": "Orkas" },
+          {
+            "src": "https://orkas.ai/res/home-hero-capabilities-poster.jpg?v=20261022-approved-cover-v14",
+            "alt": ""
+          },
+          {
+            "src": "https://orkas.ai/res/home-scenes/lamp.jpg?v=20261020-html-scenes-v1",
+            "alt": ""
+          },
+          {
+            "src": "https://orkas.ai/res/home-scenes/lamp.jpg?v=20261020-html-scenes-v1",
+            "alt": ""
+          },
+          {
+            "src": "https://orkas.ai/res/home-scenes/lamp.jpg?v=20261020-html-scenes-v1",
+            "alt": ""
+          },
+          {
+            "src": "https://orkas.ai/res/home-scenes/lamp.jpg?v=20261020-html-scenes-v1",
+            "alt": ""
+          },
+          {
+            "src": "https://orkas.ai/res/home-scenes/lamp.jpg?v=20261020-html-scenes-v1",
+            "alt": ""
+          },
+          { "src": "https://orkas.ai/res/orkas.png", "alt": "Orkas logo" }
+        ],
+        "internal_link_count": 150,
+        "external_link_count": 11,
+        "internal_links": [
+          "https://orkas.ai/",
+          "https://orkas.ai/agents/",
+          "https://orkas.ai/agents/commander/",
+          "https://orkas.ai/agents/content-writer/",
+          "https://orkas.ai/agents/deep-researcher/",
+          "https://orkas.ai/agents/ecommerce-analyzer/",
+          "https://orkas.ai/agents/ecommerce-operator/",
+          "https://orkas.ai/agents/ecommerce-researcher/",
+          "https://orkas.ai/agents/ecommerce-reviewer/",
+          "https://orkas.ai/agents/image-studio/",
+          "https://orkas.ai/agents/office-worker/",
+          "https://orkas.ai/agents/ppt-maker/",
+          "https://orkas.ai/agents/product-developer/",
+          "https://orkas.ai/agents/seo-geo-agent/",
+          "https://orkas.ai/agents/stock-analyser/",
+          "https://orkas.ai/agents/ui-designer/",
+          "https://orkas.ai/agents/video-studio/",
+          "https://orkas.ai/agents/voice-studio/",
+          "https://orkas.ai/api-docs/",
+          "https://orkas.ai/api-docs/#chat",
+          "https://orkas.ai/blog/",
+          "https://orkas.ai/blog/self-evolution/",
+          "https://orkas.ai/cdn-cgi/l/email-protection#493a3c3939263b3d09263b22283a672820",
+          "https://orkas.ai/claude-code-opencode-cline-orchestration/",
+          "https://orkas.ai/compare/",
+          "https://orkas.ai/compare/orkas-vs-chatgpt/",
+          "https://orkas.ai/compare/orkas-vs-claude-code/",
+          "https://orkas.ai/compare/orkas-vs-cline/",
+          "https://orkas.ai/compare/orkas-vs-deepseek-harness/",
+          "https://orkas.ai/compare/orkas-vs-hermes-agent/",
+          "https://orkas.ai/compare/orkas-vs-langchain/",
+          "https://orkas.ai/compare/orkas-vs-openclaw/",
+          "https://orkas.ai/docs/",
+          "https://orkas.ai/download/",
+          "https://orkas.ai/local-first-ai-agent/",
+          "https://orkas.ai/open-source-ai-assistant/",
+          "https://orkas.ai/pricing/",
+          "https://orkas.ai/security/",
+          "https://orkas.ai/use/",
+          "https://orkas.ai/use/automate-workspace/",
+          "https://orkas.ai/use/build-apps/",
+          "https://orkas.ai/use/chat-with-documents/",
+          "https://orkas.ai/use/client-projects/",
+          "https://orkas.ai/use/content-writing/",
+          "https://orkas.ai/use/data-analysis/",
+          "https://orkas.ai/use/developers/",
+          "https://orkas.ai/use/ecommerce/",
+          "https://orkas.ai/use/make-images/",
+          "https://orkas.ai/use/make-videos/",
+          "https://orkas.ai/use/office-documents/",
+          "https://orkas.ai/use/product-launch/",
+          "https://orkas.ai/use/researchers/",
+          "https://orkas.ai/use/seo-geo/",
+          "https://orkas.ai/use/small-teams/",
+          "https://orkas.ai/use/ui-design/",
+          "https://orkas.ai/views/legal/privacy.html",
+          "https://orkas.ai/views/legal/terms.html",
+          "https://orkas.ai/views/marketplace/"
+        ],
+        "external_links": [
+          "https://beian.miit.gov.cn/#/Integrated/index",
+          "https://github.com/Orkas-AI/Orkas",
+          "https://orkas-sg-1367889399.cos.ap-singapore.myqcloud.com/public/products/mac/latest/Orkas-mac-arm64.dmg",
+          "https://orkas-sg-1367889399.cos.ap-singapore.myqcloud.com/public/products/mac/latest/Orkas-mac-x64.dmg",
+          "https://orkas-sg-1367889399.cos.ap-singapore.myqcloud.com/public/products/win/latest/Orkas-Setup.exe",
+          "https://startups.fm/startups/orkas",
+          "https://thesaasdir.com/product/orkas?ref=badge",
+          "https://twelve.tools"
+        ],
+        "has_structured_data": true,
+        "structured_data_types": ["Organization", "SoftwareApplication", "WebSite", "FAQPage"],
+        "structured_data": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://orkas.ai/#organization",
+            "name": "Orkas",
+            "alternateName": ["Orkas AI", "Orkas Desktop"],
+            "url": "https://orkas.ai/",
+            "logo": { "@type": "ImageObject", "url": "https://orkas.ai/res/orkas.png" },
+            "description": "Open-source, local-first multi-agent AI desktop client. Build and command an AI agent team through conversation.",
+            "sameAs": ["https://github.com/Orkas-AI", "https://github.com/Orkas-AI/Orkas"]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "@id": "https://orkas.ai/#software",
+            "name": "Orkas",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "AI Agent",
+            "operatingSystem": "Windows, macOS",
+            "description": "Orkas is for solo founders and small teams: direct AI agents by chat to deliver research, docs, slides, videos, websites and much more. Free, open source, Mac and Windows.",
+            "url": "https://orkas.ai/",
+            "downloadUrl": "https://orkas.ai/download/",
+            "isAccessibleForFree": true,
+            "license": "https://github.com/Orkas-AI/Orkas/blob/main/LICENSE",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "publisher": { "@id": "https://orkas.ai/#organization" }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://orkas.ai/#website",
+            "name": "Orkas",
+            "url": "https://orkas.ai/",
+            "publisher": { "@id": "https://orkas.ai/#organization" },
+            "inLanguage": ["en", "zh-CN", "ja", "pt-BR"]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Orkas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Orkas is an open-source, local-first multi-agent AI desktop client for macOS and Windows. A super-powered Commander coordinates specialist agents to complete complex work together."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What can I build with Orkas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Use Orkas as a coordinated AI team for complex work: research markets, turn findings into reports or slides, read PDFs with citations, fix bugs and open PRs, analyze data, create apps or videos, organize inbox and calendar work, connect external tools, and more, then turn repeated work into reusable agents and skills."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is Orkas different from ChatGPT, Codex, Claude Code, or Cline?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ChatGPT is a hosted assistant, while Codex, Claude Code, and Cline focus on coding sessions. Orkas is an open-source, local-first AI workforce where a Commander coordinates specialist agents to complete complex work together."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to bring my own model key?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Orkas can provide managed official models that run through Orkas-managed model service. You can also connect your own providers through OAuth or API keys, including OpenAI, Claude, Gemini, DeepSeek, Kimi, and GLM; bring-your-own-provider calls go directly to that provider."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will my files, history, or API keys be uploaded to Orkas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "By default, your configs, history, knowledge bases, and generated files stay on your machine. If you bring your own keys, they are stored locally and requests go directly to your provider. Orkas-managed models and optional cloud features use Orkas services only for those selected features."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Orkas free, and what would I pay for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The desktop app is free and includes 500 bonus credits for managed official models; bring-your-own-provider usage is billed by your provider. Free accounts also include limited project collaboration: 5 shared projects with up to 5 members each and 100 MB of cloud storage. Paid plans add monthly credits, multi-device sync, more cloud storage, and more shared projects and members. Remote control is planned."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are Orkas credits, and when do I need them?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Credits meter the Orkas-managed model service only. If you connect your own provider key, those calls go straight to that provider and are billed by it, so they use no credits. Paid plans include a monthly allowance — 0–50,000 on Lite, 0–50,000 on Pro, and 0–50,000 on Max — and you can also buy lifetime credit packs as a one-time purchase, which work exactly like monthly credits and are available whether or not you subscribe (monthly credits are spent first). Consumption follows each provider's official pricing: roughly 100–300 credits per million input tokens, 2–6 per million cached input tokens, and 200–600 per million output tokens, so repeated context costs far less than it looks."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Orkas open source, and where is the repository?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The Orkas desktop client is open source under the MIT license at github.com/Orkas-AI/Orkas. You can read the source, build it yourself, and audit exactly what the app sends over the network."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I self-host Orkas, and how does the open-source build differ from the official release?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The open-source desktop edition is free to download and self-host, and it runs without an Orkas account: you add your own provider keys and your conversations, files, and keys stay on your machine. The official release adds the optional hosted services — managed models, multi-device sync, and cloud storage — and those need an Orkas account. One thing worth being clear about: Orkas is a desktop client, not a server, so self-hosting means running the app on your own machine rather than deploying a server for a team."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which platforms and interface languages does Orkas support?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The official download page provides macOS and Windows builds. The open-source repository also supports Linux, which you build yourself. The interface offers 18 language options, including regional variants; you can switch language in the app at any time."
+                }
+              }
+            ]
+          }
+        ],
+        "hreflang_tags": [
+          { "hreflang": "en", "href": "https://orkas.ai/" },
+          { "hreflang": "es", "href": "https://orkas.ai/?lang=es" },
+          { "hreflang": "fr", "href": "https://orkas.ai/?lang=fr" },
+          { "hreflang": "ko", "href": "https://orkas.ai/?lang=ko" },
+          { "hreflang": "de", "href": "https://orkas.ai/?lang=de" },
+          { "hreflang": "ru", "href": "https://orkas.ai/?lang=ru" },
+          { "hreflang": "it", "href": "https://orkas.ai/?lang=it" },
+          { "hreflang": "zh-CN", "href": "https://orkas.ai/?lang=zh" },
+          { "hreflang": "ja", "href": "https://orkas.ai/?lang=ja" },
+          { "hreflang": "pt-BR", "href": "https://orkas.ai/?lang=pt" },
+          { "hreflang": "x-default", "href": "https://orkas.ai/" },
+          { "hreflang": "ar", "href": "https://orkas.ai/?lang=ar" },
+          { "hreflang": "zh-TW", "href": "https://orkas.ai/?lang=zh-tw" },
+          { "hreflang": "hi", "href": "https://orkas.ai/?lang=hi" },
+          { "hreflang": "id", "href": "https://orkas.ai/?lang=id" },
+          { "hreflang": "pt-PT", "href": "https://orkas.ai/?lang=pt-pt" },
+          { "hreflang": "th", "href": "https://orkas.ai/?lang=th" },
+          { "hreflang": "tr", "href": "https://orkas.ai/?lang=tr" },
+          { "hreflang": "vi", "href": "https://orkas.ai/?lang=vi" }
+        ],
+        "is_indexable": true,
+        "noindex": false,
+        "first_paragraph": "Your AI team·Desktop app for macOS & Windows",
+        "text_length": 16614,
+        "text_sample": "OrkasHomePricingTeam membersCommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use casesResearch & knowledgeMarket entry decisionInternal knowledge Q&AData analysisContent & mediaMarketing contentImage design & productionVideo production workflowProduct & buildProduct workflow launchSoftware developmentServe customersEditable UI deliveryOperations & growthStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →ResourcesSecurityDocsAPI DocsBlogDownload GitHubHomePricingTeam members+CommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use cases+Market entry decisionInternal knowledge Q&AData analysisMarketing contentImage design & productionVideo production workflowProduct workflow launchSoftware developmentServe customersEditable UI deliveryStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →Resources+SecurityDocsAPI DocsBlogDownloadGitHub简体中文繁體中文EnglishFrançaisDeutschहिन्दीBahasa IndonesiaItaliano日本語한국어Português (Brasil)Português (Portugal)РусскийEspañolEspañol (Latinoamérica)ไทยTürkçeTiếng ViệtالعربيةYour AI team·Desktop app for macOS & WindowsScale your businesswithout hiringSet a goal. Orkas’s AI team delivers results and keeps your business running. Build a bigger business with a smaller team. Download for macOSFree · Get 500 credits on download Apple SiliconM1 / M2 / M3 / M4 IntelIntel-based MacUnable to identify your Mac’s chip. Download for WindowsFree · Get 500 credits on downloadDownload OrkasFree · Get 500 credits on download Copy link Email link✓Starting your download Didn’t start, or need another platform? Open the download page. Didn’t start or was blocked? Try another browser or adjust system security; for other platforms, open the download page.Download the app and start free. Official models work out of the box, or connect your own model provider and local agents. 0:00 / 0:00 Use casesFrom one delivery to work that keeps movingPick a job. See what the team delivers, and how it keeps moving inside your project.Marketing contentStore reviewClient deliverySoftware developmentServe customersOnline store · Lamp storeFresh content every week, in your brand voiceStart with a request“Make a launch kit for the new desk lamp: a 30-second video, product page copy and a week of posts.”You getA 30-second video with captionsProduct page copy in your voiceA week of posts with imagesMake it a recurring taskEvery Mon at 09:00Draft next week’s content planCovers work you’d otherwise outsource: copywriting, video editing, social posts.Explore the full workflowVideoStudio2026-10-19 09:20AURORA / 01A little light. A slower evening.0:12 / 0:30launch.mp4ContentWriter2026-10-19 09:06A little light. A slower evening.2700K warm light that's easy on the eyes at nightRa 95 color rendering, so pages look true to lifeproduct-copy.mdImageStudio2026-10-19 09:12AURORAA little light. A slower evening.2700K · Ra 95Why warm light?AURORA30 minutes before bedsocial-posts/AutoDraft next week’s content planPlan next week's topics from this week's results and draft the postsContentWriterThis deviceEnabledEvery Mon at 09:00Last: 10-19 09:00Online coffee shop · Harbor CoffeeSee the three things your store needs this weekStart with a request“Every Monday, check orders, reviews and stock, and tell me the three things to fix.”You getA weekly brief: sales vs. goal and what changedReply drafts for reviews and supplier emailsFollow-ups added as to-dosMake it a recurring taskEvery Mon at 08:30Weekly briefEvery 2 hoursReply draftsCovers work you’d otherwise outsource: a virtual assistant, weekly reporting.Explore the full workflowECommerceAnalyzer2026-10-19 08:41Sales are 4% above goal this week. Three things need attention:SalesOrdersRating$12,4802484.8 / 5weekly-review.xlsxTo-doReplenish the bestsellerECommerceOperatorLinPendingConfirm the delivery dateECommerceOperatorLinIn progressReply to the reviewECommerceReviewerLinAwaiting confirmationECommerceReviewer2026-10-19 10:02A reply draft for review #HC-0248 is waiting for your approval:Thanks for your feedback. We are checking the delivery and will follow up.reply-drafts.mdAutoWeekly briefCheck orders, reviews and stock, then list the three things to fixECommerceAnalyzerThis deviceEnabledEvery Mon at 08:30Last: 10-19 08:30Reply draftsCheck new reviews and draft replies for your approvalECommerceReviewerThis deviceEnabledEvery 2 hoursLast: 10-19 10:00Marketing agency · North StudioClient reports and meeting briefs, with the same project contextStart with a request“Prepare Friday’s update deck for Bright Dental from this week’s numbers, in our template.”You getClient update deck in your templateA brief before every client callEmail drafts for your reviewMake it a recurring taskEvery Fri at 16:00Client update deckEvery day at 08:00Meeting briefsCovers work you’d otherwise outsource: an analyst, a slide designer.Explore the full workflowOfficeWorker2026-10-17 15:40This week's numbers from both ad accounts, cleaned and combined:ChannelEnquiriesCPLGoogle Ads18$17.20Meta Ads14$20.40Total32$18.60weekly-data.xlsxContentWriter2026-10-17 16:18Friday updateHi Bright Dental team, this week's update deck is attached: 32 new enquiries at $18.60 each. Shall we confirm next quarter's budget on Thursday?email-drafts.mdPptMaker2026-10-17 16:12SLIDES010203+ 5NORTH STUDIO · BRIGHT DENTAL03 / 08Weekly campaign reviewOct 12–18 · prepared for Friday's call0132Enquiries02$18.60CPL033.2%CTRBright DentalNorth Studioclient-weekly.pptxAutoClient update deckPull this week's numbers and update the client deckPptMakerThis deviceEnabledEvery Fri at 16:00Last: 10-17 16:00Meeting briefsPrepare a brief before each client call from the project filesOfficeWorkerThis deviceEnabledEvery day at 08:00Last: 10-20 08:00Indie builder · NotelyFrom UI design to working code, build in one projectStart with a request“Design the Notely interface, add note search, and fix the login bug with tests.”You getInterface and feature code you can useBug fixes with testsDevelopment notes and changelogMake it a recurring taskEvery Fri at 17:00Development notes and changelogCovers work you’d otherwise outsource: a designer, a second developer.Explore the full workflowNotely · Software developmentTasks4Automation1To-do2Last 7 daysDesign the Notely interfaceUIDesignerFix the lost session after loginProductDeveloperAdd note searchProductDeveloperDevelopment notes and changelogContentWriterResourcesAgents3Library6UIDesignerProductDeveloperContentWriterUIDesigner2026-10-16 10:41Notely · index.html⋯NotelyNew noteSearch notes: loginFix the lost session after loginBug fixes with testsAutoDevelopment notes and changelogSummarize this week’s features, fixes and tests in development notes and the changelog.ContentWriterThis deviceEnabledEvery Fri at 17:00Last: 10-16 17:00Online store · Lamp storePublish your app and start serving customersStart with a request“Build a wholesale quote tool for our lamps and publish it as a web app customers can use from a link.”You getA self-service quote tool for customersA public link you can shareApp updates and visit statisticsPublish compatible apps with an eligible plan. Published web apps cannot directly use desktop AI, local files or connectors.Covers work you’d otherwise outsource: a web developer.Explore the full workflowAppsWholesale quotePublishedView detailsapp-k3m9q2.orkas.aiAURORA / B2BWholesale quoteAuroraUSD 18.40Quantity120TotalUSD 2,208.00Wholesale quotePublic addresshttps://app-k3m9q2.orkas.ai/OpenCopyPublished2026-10-15 14:31Updated2026-10-18 09:12Page viewsTotal page views 1,286 · Today 42Update publicationUnpublishWhy it worksBuilt to keep your business movingMP4lamp-launch.mp4HTMLlanding-page.htmlPDFseo-fixes.pdfFinished work, not draftsVideos, pages, reports and decks you can publish or send — each made by a specialist agent.Wholesale quotePublishedTotalUSD 2,208.00app-k3m9q2.orkas.aiPublish apps. Serve customers.Turn quote tools and product showcases into web apps. Share a link to put them in your customers’ hands.Publish compatible apps with an eligible planAutomationsWeekly briefEvery Mon at 08:30CommanderThis deviceEnabledKeeps moving between check-insAuto-advance works through the to-do list and automations run on schedule. If your computer slept, the latest missed run catches up when it wakes.Lamp storeLLinOwnerMMiaFix SEO on 12 product pagesMiaIn progressBring in your peopleConnect your everyday tools and invite teammates. People and AI share the same goals, files and to-dos in one project.Private by default.You stay in control.How we protect your dataYour work stays on your computerFiles, chats and memory live on your machine. AI requests go to the model you choose; cloud sync is optional.Keys stay encrypted on this computerAPI keys you add are encrypted locally and kept out of cloud sync.Connections and permissions, your choiceYou choose which services to connect and which permissions to grant. Disconnect whenever you want.Open source, no black boxThe code is open — read exactly what Orkas and each agent do.Your AI teamAI experts working for youAnd they keep your preferences.Team leadCommanderResearcherDeepResearcherContent writingContentWriterImage creationImageStudioVideo productionVideoStudioAudio productionVoiceStudioDeck designerPptMakerOffice assistantOfficeWorkerUI designUIDesignerDeveloperProductDeveloperSEO/GEO optimizationSeoGeoAgentStock analystStockAnalyserProduct scoutECommerceResearcherBusiness analysisECommerceAnalyzerStore operatorECommerceOperatorCustomer feedback analysisECommerceReviewerOfficial AgentsOrkasMissing a role? Describe it.“Create an agent that writes our weekly newsletter from the best sellers.”↓Newsletter writerReady · added to your agentsWrites a weekly member newsletter from this week’s best sellers, in your brand voice.Workflow · 3 stepsPull this week’s best sellersDraft the newsletter in your voiceSend it to you for reviewOrkas writes the agent’s workflow for you. Edit it anytime in AI Team.Tell it once. It remembers.MemoryProject · Lamp storePreferencesCalm tone, no exclamation marksLead with the warm lightFactsAurora desk lamp is the best sellerWholesale discounts top out at 15%Applied to the next draft“The Aurora desk lamp gives soft, warm light for late-night reading.”Orkas saves key preferences and facts from your chats and uses them in later tasks. Review, edit or delete them anytime in Memory.Open and extensibleOpen by design, so you are never locked inOrkas is an open-source, local-first multi-agent desktop app with model choice, MCP tool connections and team collaboration.MIT open sourceThe desktop app is open source. Read exactly what it and every agent do before you install.Read the code on GitHubFrontier modelsOfficial models work out of the box, or connect your own provider with OAuth or an API key.Orkas OpenAI Anthropic Google Gemini DeepSeek Zhipu GLM Moonshot / Kimi MiniMax Doubao OpenRouterFrontier agentsBring the coding agents you already use into the same team.Supports Claude Code Codex OpenClaw OpenCode HermesOpen APIMembership credits can be used in external products with an API key.FAQFrequently asked questionsWhat is Orkas?Orkas is an open-source, local-first multi-agent AI desktop client for macOS and Windows. A super-powered Commander coordinates specialist agents to complete complex work together.What can I build with Orkas?Use Orkas as a coordinated AI team for complex work: research markets, turn findings into reports or slides, read PDFs with citations, fix bugs and open PRs, analyze data, create apps or videos, organize inbox and calendar work, connect external tools, and more, then turn repeated work into reusable agents and skills.How is Orkas different from ChatGPT, Codex, Claude Code, or Cline?ChatGPT is a hosted assistant, while Codex, Claude Code, and Cline focus on coding sessions. Orkas is an open-source, local-first AI workforce where a Commander coordinates specialist agents to complete complex work together.Do I need to bring my own model key?No. Orkas can provide managed official models that run through Orkas-managed model service. You can also connect your own providers through OAuth or API keys, including OpenAI, Claude, Gemini, DeepSeek, Kimi, and GLM; bring-your-own-provider calls go directly to that provider.Will my files, history, or API keys be uploaded to Orkas?By default, your configs, history, knowledge bases, and generated files stay on your machine. If you bring your own keys, they are stored locally and requests go directly to your provider. Orkas-managed models and optional cloud features use Orkas services only for those selected features.Is Orkas free, and what would I pay for?The desktop app is free and includes 500 bonus credits for managed official models; bring-your-own-provider usage is billed by your provider. Free accounts also include limited project collaboration: 5 shared projects with up to 5 members each and 100 MB of cloud storage. Paid plans add monthly credits, multi-device sync, more cloud storage, and more shared projects and members. Remote control is planned.What are Orkas credits, and when do I need them?Credits meter the Orkas-managed model service only. If you connect your own provider key, those calls go straight to that provider and are billed by it, so they use no credits. Paid plans include a monthly allowance — 0–50,000 on Lite, 0–50,000 on Pro, and 0–50,000 on Max — and you can also buy lifetime credit packs as a one-time purchase, which work exactly like monthly credits and are available whether or not you subscribe (monthly credits are spent first). Consumption follows each provider's official pricing: roughly 100–300 credits per million input tokens, 2–6 per million cached input tokens, and 200–600 per million output tokens, so repeated context costs far less than it looks.Is Orkas open source, and where is the repository?Yes. The Orkas desktop client is open source under the MIT license at github.com/Orkas-AI/Orkas. You can read the source, build it yourself, and audit exactly what the app sends over the network.Can I self-host Orkas, and how does the open-source build differ from the official release?Yes. The open-source desktop edition is free to download and self-host, and it runs without an Orkas account: you add your own provider keys and your conversations, files, and keys stay on your machine. The official release adds the optional hosted services — managed models, multi-device sync, and cloud storage — and those need an Orkas account. One thing worth being clear about: Orkas is a desktop client, not a server, so self-hosting means running the app on your own machine rather than deploying a server for a team.Which platforms and interface languages does Orkas support?The official download page provides macOS and Windows builds. The open-source repository also supports Linux, which you build yourself. The interface offers 18 language options, including regional variants; you can switch language in the app at any time.Give your AI team its first goalFree500 creditsmacOS & Windows Download Orkas Orkas · Scale your business without hiring© 2026 OrkasExploreTeam membersOfficial AgentsCommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentVoiceStudioStockAnalyserECommerceResearcherECommerceAnalyzerECommerceOperatorECommerceReviewerUse casesMonthly business reviewAll use cases →Store reviewMarket entry decisionInternal knowledge Q&AData analysisMarketing contentImage design & productionVideo production workflowProduct workflow launchServe customersEditable UI deliveryClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsComparisonsAll comparisonsOrkas vs ChatGPTOrkas vs Claude CodeOrkas vs ClineOrkas vs OpenClawOrkas vs LangChainOrkas vs Hermes AgentOrkas vs DeepSeek HarnessMarketplaceResourcesAbout OrkasLocal-first AI agentOpen-source AI assistantCoding agent orchestrationMemory and self-evolutionDocs Security Blog GitHubCompany Pricing Privacy Terms Contact us 粤ICP备2025473014号twelve.tools Startups.fm TheSaaSDir×Receive the download link SendYour email is used only to send this download link.×Lite WaitlistBe the first to knowLite is in the works. Leave your email and we'll reach out first thing when it's ready. JoinBy submitting you agree to be contacted at this email.",
+        "requested_url": "https://orkas.ai/",
+        "truncated": false
+      }
+    ]
+  }
+}

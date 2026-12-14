@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "data": {
+    "health_score": 96,
+    "assessed_dimensions": [
+      "content_meta",
+      "crawlability",
+      "i18n",
+      "indexability",
+      "media",
+      "mobile",
+      "schema",
+      "security",
+      "structure"
+    ],
+    "not_assessed": [],
+    "dimension_scores": {
+      "security": 100,
+      "indexability": 100,
+      "content_meta": 96,
+      "structure": 100,
+      "schema": 100,
+      "i18n": 100,
+      "media": 100,
+      "mobile": 100,
+      "crawlability": 100
+    },
+    "summary": { "critical": 0, "high": 0, "medium": 0, "low": 2, "total": 2 },
+    "findings": [
+      {
+        "id": "title_long",
+        "dimension": "content_meta",
+        "severity": "low",
+        "title": "Title may truncate in results",
+        "evidence": "title length 68 chars",
+        "recommendation": "Tighten to ~50–60 characters.",
+        "leading_indicator": "title ≤60 chars on recrawl",
+        "failure_criterion": "title still >60 chars",
+        "data_tier": "Measured"
+      },
+      {
+        "id": "meta_desc_long",
+        "dimension": "content_meta",
+        "severity": "low",
+        "title": "Meta description may truncate",
+        "evidence": "description length 203 chars",
+        "recommendation": "Trim to ~150–160 characters.",
+        "leading_indicator": "description ≤160 on recrawl",
+        "failure_criterion": "description still >165",
+        "data_tier": "Measured"
+      }
+    ],
+    "meta": {
+      "url": "https://orkas.ai/security/",
+      "final_url": "https://orkas.ai/security/",
+      "fetched_at": "2026-11-11T23:00:51Z",
+      "origin": "https://orkas.ai",
+      "source": "fetch"
+    }
+  }
+}

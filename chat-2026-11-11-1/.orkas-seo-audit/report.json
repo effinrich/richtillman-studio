@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "root": {
+    "type": "Stack",
+    "props": { "gap": "md" },
+    "children": [
+      { "type": "Metric", "props": { "label": "SEO Health", "value": "82", "tone": "positive" } },
+      {
+        "type": "Alert",
+        "props": {
+          "level": "warning",
+          "title": "Not assessed: Perf",
+          "body": "audit_coverage could not be checked, so it is not scored; the health score covers the remaining checks only."
+        }
+      },
+      { "type": "Metric", "props": { "label": "GEO Score", "value": "86", "tone": "positive" } },
+      {
+        "type": "Grid",
+        "props": { "columns": 4, "gap": "sm" },
+        "children": [
+          { "type": "Metric", "props": { "label": "Critical", "value": "0", "tone": "neutral" } },
+          { "type": "Metric", "props": { "label": "High", "value": "0", "tone": "neutral" } },
+          { "type": "Metric", "props": { "label": "Medium", "value": "2", "tone": "warning" } },
+          { "type": "Metric", "props": { "label": "Low", "value": "3", "tone": "neutral" } }
+        ]
+      },
+      {
+        "type": "Chart",
+        "props": {
+          "kind": "bar",
+          "data": [
+            { "x": "Security", "y": 100 },
+            { "x": "Index", "y": 100 },
+            { "x": "Meta", "y": 96 },
+            { "x": "Content", "y": 94 },
+            { "x": "Structure", "y": 100 },
+            { "x": "Schema", "y": 98 },
+            { "x": "i18n", "y": 100 },
+            { "x": "Media", "y": 94 },
+            { "x": "Mobile", "y": 100 },
+            { "x": "Crawl", "y": 100 }
+          ]
+        }
+      },
+      {
+        "type": "Chart",
+        "props": {
+          "kind": "bar",
+          "data": [
+            { "x": "Citability", "y": 60 },
+            { "x": "Structure", "y": 100 },
+            { "x": "Multimodal", "y": 70 },
+            { "x": "Authority", "y": 100 },
+            { "x": "Tech access", "y": 100 }
+          ]
+        }
+      },
+      {
+        "type": "Table",
+        "props": {
+          "columns": [
+            { "key": "sev", "label": "Severity" },
+            { "key": "area", "label": "Area" },
+            { "key": "issue", "label": "Issue" },
+            { "key": "fix", "label": "Recommendation" }
+          ],
+          "rows": [
+            {
+              "sev": "medium",
+              "area": "media",
+              "issue": "Images missing alt text",
+              "fix": "Add descriptive alt text to content images (accessibility + image search)."
+            },
+            {
+              "sev": "medium",
+              "area": "content",
+              "issue": "No direct answer in the opening",
+              "fix": "Front-load a 1–2 sentence direct answer in the first 30% of the page (GEO answer-first pattern)."
+            },
+            {
+              "sev": "low",
+              "area": "content_meta",
+              "issue": "Title may truncate in results",
+              "fix": "Tighten to ~50–60 characters."
+            },
+            {
+              "sev": "low",
+              "area": "content_meta",
+              "issue": "Meta description may truncate",
+              "fix": "Trim to ~150–160 characters."
+            },
+            {
+              "sev": "low",
+              "area": "schema",
+              "issue": "FAQPage no longer yields rich results for most sites",
+              "fix": "Keep the markup if the visible content matches, but don't expect a FAQPage rich result (Google restricted it)."
+            }
+          ]
+        }
+      },
+      { "type": "Separator", "props": {} },
+      {
+        "type": "Grid",
+        "props": { "columns": 3, "gap": "sm" },
+        "children": [
+          {
+            "type": "Metric",
+            "props": { "label": "Keyword opportunities", "value": "2", "tone": "positive" }
+          },
+          {
+            "type": "Metric",
+            "props": { "label": "High priority", "value": "0", "tone": "neutral" }
+          },
+          { "type": "Metric", "props": { "label": "Measured", "value": "0", "tone": "neutral" } }
+        ]
+      },
+      {
+        "type": "Table",
+        "props": {
+          "columns": [
+            { "key": "query", "label": "Query" },
+            { "key": "type", "label": "Type" },
+            { "key": "source", "label": "Source" },
+            { "key": "signal", "label": "Signal" },
+            { "key": "priority", "label": "Priority" },
+            { "key": "action", "label": "Action" }
+          ],
+          "rows": [
+            {
+              "query": "best orkas direct tools",
+              "type": "content_gap",
+              "source": "inferred / Estimated",
+              "signal": "inferred from page title/H1/topic: Orkas — Direct your AI team by chat, and scale your business.",
+              "priority": "Medium (54)",
+              "action": "Validate demand in Search Console/Bing or SERP research; if relevant, add a dedicated answer-first section or page."
+            },
+            {
+              "query": "orkas direct guide",
+              "type": "content_gap",
+              "source": "inferred / Estimated",
+              "signal": "inferred from page title/H1/topic: Orkas — Direct your AI team by chat, and scale your business.",
+              "priority": "Low (40)",
+              "action": "Validate demand in Search Console/Bing or SERP research; if relevant, add a dedicated answer-first section or page."
+            }
+          ]
+        }
+      },
+      {
+        "type": "Markdown",
+        "props": {
+          "text": "Diagnosed `https://orkas.ai/` · crawl/audit signals come from this live fetch; optional opportunity and GEO snapshot rows keep their own data tier."
+        }
+      }
+    ]
+  }
+}

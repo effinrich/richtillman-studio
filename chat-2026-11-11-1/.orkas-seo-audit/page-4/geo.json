@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "data": {
+    "geo_score": 90,
+    "geo_dimensions": {
+      "citability": 60,
+      "structure": 100,
+      "multimodal": 100,
+      "authority": 100,
+      "technical": 100
+    },
+    "not_assessed": [],
+    "entity_status": "recognized",
+    "geo_recommendations": [
+      {
+        "dimension": "geo:citability",
+        "title": "No extractable answer up top",
+        "evidence": "opening paragraph 11 chars",
+        "recommendation": "Open with a 1–2 sentence direct answer in the first 30% (answer-first).",
+        "leading_indicator": "opening carries a quotable direct answer",
+        "failure_criterion": "answer still buried",
+        "data_tier": "Estimated"
+      }
+    ],
+    "meta": { "url": "https://orkas.ai/docs/", "entity_status": "recognized", "source": "fetch" }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "ok": true,
+  "data": {
+    "site": {
+      "origin": "https://orkas.ai",
+      "fetched_at": "2026-11-11T23:00:51Z",
+      "robots": {
+        "status": 200,
+        "exists": true,
+        "sitemaps": ["https://orkas.ai/sitemap.xml"],
+        "text": "User-agent: *\nAllow: /\nDisallow: /share/\n\n# Crawl rules\nDisallow: /api/\nDisallow: /cdn-cgi/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Static CSS/JS in /comp/, /tools/, and the public AccountMgr.js shell helper is\n# required for search engines to render public pages correctly.\n\n# AI search / user-triggered crawlers — allowed (read & cite, not train)\nUser-agent: OAI-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ChatGPT-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: PerplexityBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Perplexity-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Model-training / bulk-collection crawlers — allowed (build brand recall in AI models)\nUser-agent: GPTBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Google-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: CCBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Bytespider\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: meta-externalagent\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\nSitemap: https://orkas.ai/sitemap.xml\n"
+      }
+    },
+    "pages": [
+      {
+        "url": "https://orkas.ai/security/",
+        "final_url": "https://orkas.ai/security/",
+        "status_code": 200,
+        "redirect_chain": [],
+        "response_time_ms": 359,
+        "fetched_at": "2026-11-11T23:00:51Z",
+        "https": true,
+        "content_type": "text/html; charset=UTF-8",
+        "lang": "en",
+        "title": "Orkas Security — API Keys, Local-First Data & No Proxy for Your Keys",
+        "title_length": 68,
+        "meta_description": "See how Orkas protects API keys and workspace data with local-first storage, AES-256-GCM encryption at rest, no proxying of model traffic when you bring your own keys, and open-source code you can audit.",
+        "meta_robots": "index,follow,max-image-preview:large,max-snippet:-1",
+        "canonical": "https://orkas.ai/security/",
+        "og_title": "Orkas Security — API Keys, Local-First Data & No Proxy for Your Keys",
+        "og_description": "See how Orkas protects API keys and workspace data with local-first storage, AES-256-GCM encryption at rest, no proxying of model traffic when you bring your own keys, and open-source code you can audit.",
+        "og_image": "https://orkas.ai/res/og.jpg",
+        "twitter_card": "summary_large_image",
+        "viewport": "width=device-width,initial-scale=1",
+        "charset": "UTF-8",
+        "h1s": ["Your keys, your data,on your machine."],
+        "h1_count": 1,
+        "h2_count": 6,
+        "heading_order": [1, 2, 3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 2, 3, 3, 2, 3, 3, 3, 2, 2],
+        "word_count": 1248,
+        "images_total": 1,
+        "images_missing_alt": 0,
+        "images": [{ "src": "https://orkas.ai/res/orkas.png", "alt": "Orkas" }],
+        "internal_link_count": 74,
+        "external_link_count": 4,
+        "internal_links": [
+          "https://orkas.ai/",
+          "https://orkas.ai/agents/commander/",
+          "https://orkas.ai/agents/content-writer/",
+          "https://orkas.ai/agents/deep-researcher/",
+          "https://orkas.ai/agents/image-studio/",
+          "https://orkas.ai/agents/office-worker/",
+          "https://orkas.ai/agents/ppt-maker/",
+          "https://orkas.ai/agents/product-developer/",
+          "https://orkas.ai/agents/seo-geo-agent/",
+          "https://orkas.ai/agents/ui-designer/",
+          "https://orkas.ai/agents/video-studio/",
+          "https://orkas.ai/api-docs/",
+          "https://orkas.ai/blog/",
+          "https://orkas.ai/docs/",
+          "https://orkas.ai/download/",
+          "https://orkas.ai/pricing/",
+          "https://orkas.ai/security/",
+          "https://orkas.ai/use/",
+          "https://orkas.ai/use/automate-workspace/",
+          "https://orkas.ai/use/build-apps/",
+          "https://orkas.ai/use/chat-with-documents/",
+          "https://orkas.ai/use/client-projects/",
+          "https://orkas.ai/use/content-writing/",
+          "https://orkas.ai/use/data-analysis/",
+          "https://orkas.ai/use/developers/",
+          "https://orkas.ai/use/ecommerce/",
+          "https://orkas.ai/use/make-images/",
+          "https://orkas.ai/use/make-videos/",
+          "https://orkas.ai/use/product-launch/",
+          "https://orkas.ai/use/researchers/",
+          "https://orkas.ai/use/seo-geo/",
+          "https://orkas.ai/use/small-teams/",
+          "https://orkas.ai/use/ui-design/",
+          "https://orkas.ai/views/legal/privacy.html",
+          "https://orkas.ai/views/legal/terms.html",
+          "https://orkas.ai/views/marketplace/"
+        ],
+        "external_links": [
+          "https://csrc.nist.gov/pubs/sp/800/38/d/final",
+          "https://github.com/Orkas-AI/Orkas",
+          "https://www.rfc-editor.org/rfc/rfc6749"
+        ],
+        "has_structured_data": true,
+        "structured_data_types": ["Organization", "BreadcrumbList", "FAQPage"],
+        "structured_data": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://orkas.ai/#organization",
+            "name": "Orkas",
+            "alternateName": ["Orkas AI", "Orkas Desktop"],
+            "url": "https://orkas.ai/",
+            "logo": { "@type": "ImageObject", "url": "https://orkas.ai/res/orkas.png" },
+            "description": "Open-source, local-first multi-agent AI desktop client. Build and command an AI agent team through conversation.",
+            "sameAs": ["https://github.com/Orkas-AI", "https://github.com/Orkas-AI/Orkas"]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orkas.ai/" },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Security & Trust",
+                "item": "https://orkas.ai/security/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Where does Orkas store my API keys?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "On your own machine only, in an encrypted local config file (auth-profiles.json under your local config directory). With your own keys, they're never uploaded to Orkas servers and are excluded from cloud sync."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my API keys encrypted?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes — encrypted at rest with authenticated AES-256-GCM through a local secret store before it's written to disk, and the GCM auth tag makes tampering detectable. We're candid about the scope: this protects against casual disclosure — a config file landing in a cloud backup that runs OCR, a stray log or crash dump, another app reading the folder, a glance in a text editor. It is not hardware- or keychain-bound, and it does not defend against an attacker who holds both your disk and the app binary. Because the code is open, you can read exactly how it works."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Orkas proxy my model traffic?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "With your own keys, no — Orkas calls your chosen LLM provider directly from your machine using your key, and your prompts, completions, and keys are never routed through, stored by, or wrapped by Orkas servers. Official models run through Orkas's managed model service."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does any of my data go to Orkas's servers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "With your own keys, your API keys and model traffic never do — keys stay in a local config that isn't synced, and model calls go straight to your provider. Official models run through Orkas's managed model service. Two other things can involve Orkas: if you turn on cloud sync, your synced data is stored on Orkas servers so it's available across devices; and the free edition sends limited, privacy-respecting usage analytics to help improve the product. Neither uploads your keys or proxies your model calls."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I review what an agent is about to do?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Orkas provides three local-access modes: workspace approval, all-files approval (the default), and all-files auto. In approval modes, sensitive local file or shell operations ask for confirmation, while routine operations may run without a prompt; all-files auto does not prompt for sensitive operations. Some destructive in-app actions have separate confirmation dialogs."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What if I stop using Orkas — can I take my keys and data?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Your keys, chats, knowledge bases, and memory are local files in your app directory; uninstalling Orkas leaves them on disk for you to keep or delete. If you used cloud sync, a copy of your synced data also sits on Orkas servers — you can stop syncing and remove it."
+                }
+              }
+            ]
+          }
+        ],
+        "hreflang_tags": [
+          { "hreflang": "en", "href": "https://orkas.ai/security/" },
+          { "hreflang": "es", "href": "https://orkas.ai/security/?lang=es" },
+          { "hreflang": "fr", "href": "https://orkas.ai/security/?lang=fr" },
+          { "hreflang": "ko", "href": "https://orkas.ai/security/?lang=ko" },
+          { "hreflang": "de", "href": "https://orkas.ai/security/?lang=de" },
+          { "hreflang": "ru", "href": "https://orkas.ai/security/?lang=ru" },
+          { "hreflang": "it", "href": "https://orkas.ai/security/?lang=it" },
+          { "hreflang": "zh-CN", "href": "https://orkas.ai/security/?lang=zh" },
+          { "hreflang": "ja", "href": "https://orkas.ai/security/?lang=ja" },
+          { "hreflang": "pt-BR", "href": "https://orkas.ai/security/?lang=pt" },
+          { "hreflang": "x-default", "href": "https://orkas.ai/security/" },
+          { "hreflang": "ar", "href": "https://orkas.ai/security/?lang=ar" },
+          { "hreflang": "zh-TW", "href": "https://orkas.ai/security/?lang=zh-tw" },
+          { "hreflang": "hi", "href": "https://orkas.ai/security/?lang=hi" },
+          { "hreflang": "id", "href": "https://orkas.ai/security/?lang=id" },
+          { "hreflang": "pt-PT", "href": "https://orkas.ai/security/?lang=pt-pt" },
+          { "hreflang": "th", "href": "https://orkas.ai/security/?lang=th" },
+          { "hreflang": "tr", "href": "https://orkas.ai/security/?lang=tr" },
+          { "hreflang": "vi", "href": "https://orkas.ai/security/?lang=vi" }
+        ],
+        "is_indexable": true,
+        "noindex": false,
+        "first_paragraph": "Home › Security & Trust",
+        "text_length": 8511,
+        "text_sample": "OrkasHomePricingTeam membersCommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use casesResearch & knowledgeMarket entry decisionInternal knowledge Q&AData analysisContent & mediaMarketing contentImage design & productionVideo production workflowProduct & buildProduct workflow launchSoftware developmentServe customersEditable UI deliveryOperations & growthStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →ResourcesSecurityDocsAPI DocsBlogDownload GitHubHomePricingTeam members+CommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use cases+Market entry decisionInternal knowledge Q&AData analysisMarketing contentImage design & productionVideo production workflowProduct workflow launchSoftware developmentServe customersEditable UI deliveryStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →Resources+SecurityDocsAPI DocsBlogDownloadGitHub简体中文繁體中文EnglishFrançaisDeutschहिन्दीBahasa IndonesiaItaliano日本語한국어Português (Brasil)Português (Portugal)РусскийEspañolEspañol (Latinoamérica)ไทยTürkçeTiếng ViệtالعربيةHome › Security & TrustSecurity & TrustYour keys, your data,on your machine.Orkas is a local-first, open-source desktop client. Your work lives on your machine by default. With your own keys, your API keys and model traffic never go through Orkas — keys stay in an encrypted local config, and model calls go straight to your own provider, fully auditable. Official models run through Orkas's managed model service.Download Orkas and control the boundaryAES-256-GCM at rest Never proxied 100% open sourceKey takeawaysFree to download for macOS and Windows, with 500 bonus credits for managed official models.Direct a team of AI agents by chat to deliver research, documents, slides, videos, websites and more.Local-first: your files, keys and outputs stay on your machine; use managed official models or connect your own provider.API key lifecycleWhat happens to a key, from paste to callYou bring your own model key. Here is every step it takes — and where it never goes.1You add itPaste an API key, or sign in with OAuth, in Settings on your own device.on-device2Encrypted at restIt's sealed with authenticated AES-256-GCM through a local secret store before it touches disk.AES-256-GCM3Stored locallyWritten to an encrypted config file in your local app directory — excluded from cloud sync.never synced4Used directlyDecrypted in memory only to call your provider's API straight from your machine.no proxyHow it's storedThe technical details, in the openBecause Orkas is open source, none of this is a claim you have to take on faith — read the code.AES-256-GCM encryptionCredentials are encrypted with authenticated AES-256-GCM before touching disk, and the GCM auth tag makes tampering detectable. We're candid about scope: this guards against casual disclosure — a backup that runs OCR, a stray log or crash dump, another app reading the folder, a glance in a text editor — not a forensic attacker holding both your disk and the app.auth-profiles.json · at-rest, tamper-evidentLocal config, never syncedWith your own keys, they live in your machine-private config directory. They're explicitly excluded from cloud sync and from the \"clear cache\" path — they never cross the wire.<user>/local/config/ · sync-excludedOAuth or API keyConnect via OAuth where supported, or paste a raw API key. Either way the credential is yours — Orkas stores it, then steps out of the request path.oauth · api_key · masked in UIAuditable & redacted in logsThe codebase is open. Logs redact key and token fields by name, so a stray debug log never leaks a secret.open source · log redactionStandards referencesThe AES-GCM mode cited above is defined by NIST Special Publication 800-38D. The OAuth 2.0 authorization framework is defined by RFC 6749.These references define the technologies; they are not a certification or endorsement of Orkas.Data boundaryWhat stays vs. what leavesStays on your machine by defaultAPI keys & OAuth tokens (encrypted, never synced)Chat history, plans, generated filesAgent configs, skills, knowledge basesPersonal memory (preferences & facts)These stay local unless you turn on cloud sync — then the data you sync is stored on Orkas servers so it's available across your devices.Leaves only on your commandThe API call to your own LLM provider, made directlyConnector calls you explicitly authorize (GitHub, Notion…)If you turn on cloud sync, your synced data is stored on Orkas serversLimited, privacy-respecting usage analytics to help improve the productWith your own keys, your keys and model traffic never touch Orkas servers — no proxy, no key telemetryYou stay in controlOpen by design — read before you runAgents are capable and run autonomously on your machine. You stay in control because nothing is a black box: read exactly what any agent or skill does before you install it, and it only ever has the access you grant the app.Read before you installEvery agent and skill is plain, open source. Read precisely what it will do before you bring it in.Runs with the access you grantAgents execute locally on your machine, using only the permissions you give the app — nothing reaches the cloud on its own.Confirm on destructive actionsDeleting an agent, app, or memory asks you to confirm first — so a hard-to-undo action is never a single misclick.Loved by builders. Auditable by everyone. Yours forever.100%Open source & auditable0Your own keys or their model traffic to our serversAES-256Encryption at rest2macOS · WindowsFAQSecurity questions, answeredWhere does Orkas store my API keys?On your own machine only, in an encrypted local config file (auth-profiles.json under your local config directory). With your own keys, they're never uploaded to Orkas servers and are excluded from cloud sync.Are my API keys encrypted?Yes — encrypted at rest with authenticated AES-256-GCM through a local secret store before it's written to disk, and the GCM auth tag makes tampering detectable. We're candid about the scope: this protects against casual disclosure — a config file landing in a cloud backup that runs OCR, a stray log or crash dump, another app reading the folder, a glance in a text editor. It is not hardware- or keychain-bound, and it does not defend against an attacker who holds both your disk and the app binary. Because the code is open, you can read exactly how it works.Does Orkas proxy my model traffic?With your own keys, no — Orkas calls your chosen LLM provider directly from your machine using your key, and your prompts, completions, and keys are never routed through, stored by, or wrapped by Orkas servers. Official models run through Orkas's managed model service.Does any of my data go to Orkas's servers?With your own keys, your API keys and model traffic never do — keys stay in a local config that isn't synced, and model calls go straight to your provider. Official models run through Orkas's managed model service. Two other things can involve Orkas: if you turn on cloud sync, your synced data is stored on Orkas servers so it's available across devices; and the free edition sends limited, privacy-respecting usage analytics to help improve the product. Neither uploads your keys or proxies your model calls.Can I review what an agent is about to do?Orkas provides three local-access modes: workspace approval, all-files approval (the default), and all-files auto. In approval modes, sensitive local file or shell operations ask for confirmation, while routine operations may run without a prompt; all-files auto does not prompt for sensitive operations. Some destructive in-app actions have separate confirmation dialogs.What if I stop using Orkas — can I take my keys and data?Your keys, chats, knowledge bases, and memory are local files in your app directory; uninstalling Orkas leaves them on disk for you to keep or delete. If you used cloud sync, a copy of your synced data also sits on Orkas servers — you can stop syncing and remove it.Put Orkas's security boundaries on your own machineDownload Orkas, choose managed official models or your own provider, and keep control of local data, credentials, permissions, and confirmations.Download Orkas — freeOrkas · Scale your business without hiringPrivacy · Terms · © 2026 Orkas",
+        "requested_url": "https://orkas.ai/security/",
+        "truncated": false
+      }
+    ]
+  }
+}
