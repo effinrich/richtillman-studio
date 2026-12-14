@@ -1,0 +1,260 @@
+{
+  "ok": true,
+  "data": {
+    "site": {
+      "origin": "https://orkas.ai",
+      "fetched_at": "2026-11-11T23:00:50Z",
+      "robots": {
+        "status": 200,
+        "exists": true,
+        "sitemaps": ["https://orkas.ai/sitemap.xml"],
+        "text": "User-agent: *\nAllow: /\nDisallow: /share/\n\n# Crawl rules\nDisallow: /api/\nDisallow: /cdn-cgi/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Static CSS/JS in /comp/, /tools/, and the public AccountMgr.js shell helper is\n# required for search engines to render public pages correctly.\n\n# AI search / user-triggered crawlers — allowed (read & cite, not train)\nUser-agent: OAI-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ChatGPT-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: PerplexityBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Perplexity-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Model-training / bulk-collection crawlers — allowed (build brand recall in AI models)\nUser-agent: GPTBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Google-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: CCBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Bytespider\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: meta-externalagent\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\nSitemap: https://orkas.ai/sitemap.xml\n"
+      }
+    },
+    "pages": [
+      {
+        "url": "https://orkas.ai/docs/",
+        "final_url": "https://orkas.ai/docs/",
+        "status_code": 200,
+        "redirect_chain": [],
+        "response_time_ms": 375,
+        "fetched_at": "2026-11-11T23:00:50Z",
+        "https": true,
+        "content_type": "text/html; charset=UTF-8",
+        "lang": "en",
+        "title": "Orkas User Guide — Agents, Skills, Automations, Connectors",
+        "title_length": 58,
+        "meta_description": "Learn Orkas core features one by one: models, projects, automations, agents, skills, connectors, Library, Apps, and cloud sync, plus privacy and FAQ.",
+        "meta_robots": "index,follow,max-image-preview:large,max-snippet:-1",
+        "canonical": "https://orkas.ai/docs/",
+        "og_title": "Orkas User Guide — Agents, Skills, Automations, Connectors",
+        "og_description": "Learn Orkas core features one by one: models, projects, automations, agents, skills, connectors, Library, Apps, and cloud sync, plus privacy and FAQ.",
+        "og_image": "https://orkas.ai/res/og.jpg",
+        "twitter_card": "summary_large_image",
+        "viewport": "width=device-width,initial-scale=1",
+        "charset": "UTF-8",
+        "h1s": ["Orkas User Guide"],
+        "h1_count": 1,
+        "h2_count": 13,
+        "heading_order": [
+          1, 2, 2, 3, 3, 3, 3, 3, 3, 2, 3, 3, 3, 2, 3, 3, 3, 3, 3, 2, 3, 3, 3, 2, 3, 3, 3, 2, 3, 3,
+          3, 2, 3, 3, 3, 2, 3, 3, 3, 3, 2, 3, 3, 3, 2, 3, 3, 3, 3, 3, 2, 2, 3, 3, 3, 3
+        ],
+        "word_count": 5403,
+        "images_total": 1,
+        "images_missing_alt": 0,
+        "images": [{ "src": "https://orkas.ai/res/orkas.png", "alt": "Orkas" }],
+        "internal_link_count": 79,
+        "external_link_count": 2,
+        "internal_links": [
+          "https://orkas.ai/",
+          "https://orkas.ai/agents/commander/",
+          "https://orkas.ai/agents/content-writer/",
+          "https://orkas.ai/agents/deep-researcher/",
+          "https://orkas.ai/agents/image-studio/",
+          "https://orkas.ai/agents/office-worker/",
+          "https://orkas.ai/agents/ppt-maker/",
+          "https://orkas.ai/agents/product-developer/",
+          "https://orkas.ai/agents/seo-geo-agent/",
+          "https://orkas.ai/agents/ui-designer/",
+          "https://orkas.ai/agents/video-studio/",
+          "https://orkas.ai/api-docs/",
+          "https://orkas.ai/blog/",
+          "https://orkas.ai/docs/",
+          "https://orkas.ai/download/",
+          "https://orkas.ai/pricing/",
+          "https://orkas.ai/security/",
+          "https://orkas.ai/use/",
+          "https://orkas.ai/use/automate-workspace/",
+          "https://orkas.ai/use/build-apps/",
+          "https://orkas.ai/use/chat-with-documents/",
+          "https://orkas.ai/use/client-projects/",
+          "https://orkas.ai/use/content-writing/",
+          "https://orkas.ai/use/data-analysis/",
+          "https://orkas.ai/use/developers/",
+          "https://orkas.ai/use/ecommerce/",
+          "https://orkas.ai/use/make-images/",
+          "https://orkas.ai/use/make-videos/",
+          "https://orkas.ai/use/product-launch/",
+          "https://orkas.ai/use/researchers/",
+          "https://orkas.ai/use/seo-geo/",
+          "https://orkas.ai/use/small-teams/",
+          "https://orkas.ai/use/ui-design/",
+          "https://orkas.ai/views/legal/privacy.html",
+          "https://orkas.ai/views/legal/terms.html",
+          "https://orkas.ai/views/marketplace/"
+        ],
+        "external_links": ["https://github.com/Orkas-AI/Orkas"],
+        "has_structured_data": true,
+        "structured_data_types": [
+          "Organization",
+          "WebSite",
+          "BreadcrumbList",
+          "TechArticle",
+          "HowTo",
+          "FAQPage"
+        ],
+        "structured_data": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://orkas.ai/#organization",
+            "name": "Orkas",
+            "alternateName": ["Orkas AI", "Orkas Desktop"],
+            "url": "https://orkas.ai/",
+            "logo": { "@type": "ImageObject", "url": "https://orkas.ai/res/orkas.png" },
+            "description": "Open-source, local-first multi-agent AI desktop client. Build and command an AI agent team through conversation.",
+            "sameAs": ["https://github.com/Orkas-AI", "https://github.com/Orkas-AI/Orkas"]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": "Orkas",
+            "url": "https://orkas.ai/",
+            "publisher": { "@type": "Organization", "name": "Orkas" }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orkas.ai/" },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Docs",
+                "item": "https://orkas.ai/docs/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "TechArticle",
+            "headline": "Orkas User Guide",
+            "datePublished": "2026-06-05",
+            "dateModified": "2026-10-17",
+            "description": "Start a task and learn Orkas core features one by one, including models, projects, automations, agents, skills, connectors, Library, Apps, and cloud sync, plus privacy and FAQ.",
+            "author": { "@type": "Organization", "name": "Orkas" },
+            "publisher": { "@type": "Organization", "name": "Orkas" },
+            "articleSection": [
+              "Getting started",
+              "Models",
+              "Projects",
+              "Automation",
+              "Agents",
+              "Skills",
+              "Connectors",
+              "Library",
+              "Apps",
+              "Cloud sync",
+              "Privacy and security",
+              "FAQ"
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "Complete a task in Orkas",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Open Commander",
+                "text": "Start a new task from the main conversation area."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Describe the outcome",
+                "text": "Say what a successful result looks like and which constraints matter."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Add only relevant context",
+                "text": "Attach a file or select an agent, skill, connector, or Library source when the task needs it."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Choose the runtime",
+                "text": "Use the model shown in the task input. To add an external CLI agent, use Connect a coding agent on the AI Team page, or the @ agent picker in the composer."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Follow progress",
+                "text": "Answer decision, detail, permission, or form requests. A Codex question panel can appear above the message input while work continues: choose or type each answer, then select Send answer. Drafts survive switching tasks. Unanswered cards remain available while the current CLI turn accepts input. Select Cancel to dismiss an unanswered question without sending an answer or stopping the task. Cancelled questions stay closed after switching tasks or reloading. If cancellation fails, your draft is kept for retry. The panel also closes after answering or when the turn ends. The submitted answer stays in the conversation. Send a new message to continue after the turn ends. For Claude Code questions, select the requested choices or enter a custom answer, then confirm."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Review the result",
+                "text": "Open or download the output, then ask for a focused revision in the same task when its context still applies."
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do I start a task in Orkas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open a new task and describe the result you want. You can list several tasks one per line. Add only the files or resources the work needs, then follow the visible status until the result is ready."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When should I use a task attachment, Library, or Project?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Use a task attachment for one conversation, Library for material you want to reuse, and a Project when multiple tasks share instructions, sources, memory, or automations."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What should I check when a task will not run?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Check the visible task state first. You can ask Commander to inspect supported sanitized app status and offer a shortcut to the relevant screen. Answer any waiting question, restore an unavailable resource, and retry only after checking whether an external action already succeeded."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where do I manage models, permissions, memory, sync, and account data?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open the account entry at the bottom of the sidebar and choose Account settings. Use Account for Plan and Credits left, Data for Memory and sync, Models for chat and service setup, and General for permissions, notifications, language, and updates."
+                }
+              }
+            ]
+          }
+        ],
+        "hreflang_tags": [
+          { "hreflang": "en", "href": "https://orkas.ai/docs/" },
+          { "hreflang": "es", "href": "https://orkas.ai/docs/?lang=es" },
+          { "hreflang": "fr", "href": "https://orkas.ai/docs/?lang=fr" },
+          { "hreflang": "ko", "href": "https://orkas.ai/docs/?lang=ko" },
+          { "hreflang": "de", "href": "https://orkas.ai/docs/?lang=de" },
+          { "hreflang": "ru", "href": "https://orkas.ai/docs/?lang=ru" },
+          { "hreflang": "it", "href": "https://orkas.ai/docs/?lang=it" },
+          { "hreflang": "zh-CN", "href": "https://orkas.ai/docs/?lang=zh" },
+          { "hreflang": "ja", "href": "https://orkas.ai/docs/?lang=ja" },
+          { "hreflang": "pt-BR", "href": "https://orkas.ai/docs/?lang=pt" },
+          { "hreflang": "x-default", "href": "https://orkas.ai/docs/" },
+          { "hreflang": "ar", "href": "https://orkas.ai/docs/?lang=ar" },
+          { "hreflang": "zh-TW", "href": "https://orkas.ai/docs/?lang=zh-tw" },
+          { "hreflang": "hi", "href": "https://orkas.ai/docs/?lang=hi" },
+          { "hreflang": "id", "href": "https://orkas.ai/docs/?lang=id" },
+          { "hreflang": "pt-PT", "href": "https://orkas.ai/docs/?lang=pt-pt" },
+          { "hreflang": "th", "href": "https://orkas.ai/docs/?lang=th" },
+          { "hreflang": "tr", "href": "https://orkas.ai/docs/?lang=tr" },
+          { "hreflang": "vi", "href": "https://orkas.ai/docs/?lang=vi" }
+        ],
+        "is_indexable": true,
+        "noindex": false,
+        "first_paragraph": "Home › Docs",
+        "text_length": 34746,
+        "text_sample": "OrkasHomePricingTeam membersCommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use casesResearch & knowledgeMarket entry decisionInternal knowledge Q&AData analysisContent & mediaMarketing contentImage design & productionVideo production workflowProduct & buildProduct workflow launchSoftware developmentServe customersEditable UI deliveryOperations & growthStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →ResourcesSecurityDocsAPI DocsBlogDownload GitHubHomePricingTeam members+CommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use cases+Market entry decisionInternal knowledge Q&AData analysisMarketing contentImage design & productionVideo production workflowProduct workflow launchSoftware developmentServe customersEditable UI deliveryStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →Resources+SecurityDocsAPI DocsBlogDownloadGitHub简体中文繁體中文EnglishFrançaisDeutschहिन्दीBahasa IndonesiaItaliano日本語한국어Português (Brasil)Português (Portugal)РусскийEspañolEspañol (Latinoamérica)ไทยTürkçeTiếng ViệtالعربيةGetting startedDescribe your task Your first taskCore featuresModel setup Projects Automation Agents Skills Connectors Library Apps Cloud syncSafety & supportPrivacy & security FAQMoreAPI documentation Marketplace Engineering blogHome › DocsOrkas User GuideStart with a task, then learn each core feature through the controls you can see in the desktop app. Privacy, security, and FAQ are collected separately.# Tell Orkas what you want to doOpen a new task and describe the result you want in one or two sentences. If you have several tasks, list them one per line. Orkas will help break them down and ask for important missing details.For example:Summarize this report and list the decisions I need to make.Compare these three options and recommend one for my budget.Turn these notes into a presentation for next week's review.You can also ask Commander how to use Orkas. For supported requests it can offer a click-to-open shortcut or complete the change through the dedicated workflow; protected or consequential steps still require your action.# Your first taskA useful request names the result, the source material, the audience or intended use, and any important format, deadline, or approval boundary.If the sign-in page does not open automatically, select Copy and paste the link into a browser to sign in.In the commercial edition, return to Orkas after a purchase and open Account settings > Account to check its confirmation. If payment is unconfirmed or paid benefits are still updating, choose Refresh status. This checks the same purchase without another payment; an unconfirmed result alone does not mean payment failed.1Open CommanderStart a new task from the main conversation area.2Describe the outcomeSay what a successful result looks like and which constraints matter.3Add only relevant contextAttach a file or select an agent, skill, connector, or Library source when the task needs it.4Choose the runtimeUse the model shown in the task input. To add an external CLI agent, use Connect a coding agent on the AI Team page, or the @ agent picker in the composer.5Follow progressAnswer decision, detail, permission, or form requests. A Codex question panel can appear above the message input while work continues: choose or type each answer, then select Send answer. Drafts survive switching tasks. Unanswered cards remain available while the current CLI turn accepts input. Select Cancel to dismiss an unanswered question without sending an answer or stopping the task. Cancelled questions stay closed after switching tasks or reloading. If cancellation fails, your draft is kept for retry. The panel also closes after answering or when the turn ends. The submitted answer stays in the conversation. Send a new message to continue after the turn ends. For Claude Code questions, select the requested choices or enter a custom answer, then confirm.6Review the resultOpen or download the output, then ask for a focused revision in the same task when its context still applies.Keep control: Use Stop when the current direction should not continue. Stopping does not undo actions that already completed.Queued messages offer Send now when available, Edit, and Cancel. Edit puts the message, attachments, references, and resource chips back in the main input box. Other queued messages wait while replies already in progress continue. Use the check button to save in the same queue position, Escape to keep the original message, or Cancel on its queue row to cancel it without sending. Each completed action restores your previous draft. Edits survive switching tasks and reloading the window; a failed save keeps your text for retry.Use @ or the recipient panel to choose Agents; selected Agents appear at the top for removal. Panel mentions are inserted at the cursor. An opening @ replaces the current recipient; text before the first @ goes to the current recipient, and later @ mentions start new instructions. Adjacent mentions share the following description. After an accepted send, a single recipient stays selected; multiple recipients return the next message to Commander. A Commander handoff selects its Agent. Temporary delegation keeps the current recipient until an Agent asks for your input; an input form selects its owner. Asking about a form does not submit it. An explicit transfer to Commander selects Commander; a later manual choice takes priority.# Model setupOrkas gives you two ways to use chat models: choose an Orkas-managed official model that is ready for your account, or connect a model provider you already use. The choice affects capability, speed, cost, billing, and the route your request takes.For a custom endpoint with Responses support, select OpenAI Responses in the Protocol field. Use the API base URL; a final /responses is removed automatically. Existing configurations keep their selected protocol.What it gives youOrkas built-in models include Orkas-1.5 and Orkas-1.5 Pro. Their current frontier lineup covers DeepSeek V4.1 Flash, GPT-6 models, Claude 5 models, Gemini 3.8 Flash, and Kimi K3; the list shown in Orkas is always authoritative.With Bring your own API Key, you can connect your own provider through OAuth or an API key, or add a custom OpenAI-compatible or Anthropic-compatible endpoint with its exact model ID. To use a ChatGPT plan, choose OpenAI Codex and authorize your account; the OpenAI entry uses an API key billed separately from the plan. For a Claude plan, choose Anthropic and authorize your account; its API key option is billed separately.Chat models share one task-input selector. Search, image, video, and text-to-speech services are configured separately, while external CLI agents use their own CLI model settings. The shared model control stays visible but disabled when every recipient is an external CLI Agent.Best forUse an official model when you want managed access to current models without setting up a provider key.Configure your own provider when you want to use your existing account, billing, endpoint, or a specific model.Switch models when a task needs different reasoning, coding, visual, speed, or cost characteristics.Start hereOpen Account settings > Models. Enable one of the Orkas built-in models, or add and test a provider under Bring your own API Key.In a task, open the model control and choose the ready model or saved provider configuration you want to use.Configure search, image, video, or text-to-speech in its own group only when the task needs that service.Availability and data: Official-model availability can depend on sign-in, credits, and account access. Your provider API keys remain on this device and those model calls go directly to that provider. Use the current in-app list for the latest model lineup. Orkas-run chat: This model requires a context window of at least 32000 tokens. Choose a model with a larger window.# ProjectsA Project gives a long-running goal one shared workspace, so related tasks begin with the same background instead of rebuilding context in every conversation.What it gives youKeep the goal, stable instructions, preferred output, and Project memory together.Reuse the agents, Library sources, and other resources that regularly support the work.Organize related tasks, conversations, to-dos, and Project automations in one place.Best forA goal will take several tasks, such as launching a product, running research, or producing content over time.Future tasks should follow the same background, rules, preferred output, agents, or reference material.Tasks, to-dos, and scheduled automation belong to one ongoing body of work.Start hereCreate or open a Project, state the ongoing goal, then add only the instructions and resources that should apply across its tasks.Put rules that should apply across future Project tasks in Goals & rules (up to 4000 characters).Put temporary directions in the current task instead.Add only the agents and sources that regularly support this Project, then review memory and to-dos as the work changes.Manage Project to-dos from that Project's conversation. When Commander creates a Project for this conversation, later to-dos in the same reply default to it; explicitly request global to-dos for global work. Other Projects remain inaccessible from outside.A to-do an Agent saves from a conversation is linked to it: every global one and, outside shared Projects, that conversation's first open Project to-do, including the first to-do of a Project created from it. Other to-dos are linked only when they start, edits never link them, and running a linked to-do from its card continues in that conversation while it stays in the same scope. After execution starts successfully, open Task conversation on its card to return to the latest execution. A successful new start updates the link; a failed start or a status-only update keeps it unchanged.Auto in To-do advances pending work when its dependencies are satisfied. It is off by default and runs on the assigned device while Orkas is running. A due date is a deadline, not a scheduled start; use Auto in the sidebar for time-based runs.Add an existing task to a ProjectFor a task outside a Project, open its three-dot menu and choose Add to project. Select an existing Project and click Move, or choose New project and confirm its name. The action is disabled while the task is running; wait for it to finish, or stop it and wait for remaining work to finish. History and attachments stay with the task.Participating agents are selected by default; uncheck any you do not want to add. A Commander-only task has no agent section. Unchecking an agent does not remove an existing Project member.If some agents cannot be added, the task stays in the Project and successful additions are kept. The message reports the failed count; open the Project to check its members.Commander creates a Project or Automation when you request it or accept its offer. An explicit request for recurring delivery already requests its schedule. A new Project can include initial to-dos and this conversation; filing finishes as the reply ends. To undo filing, say so in the same conversation or choose Remove from project. The Project itself remains. You can also ask Commander to move this conversation into an existing private Project by exact name. The move finishes when the reply ends and does not change the Project’s goals, to-dos or members. Use the task menu for shared Projects or to choose participating agents. If movement fails, the conversation stays in place; retry through its menu.Share a ProjectAs the owner, open Members > Invite members, review the sharing scope, then create and copy the invitation link. Check the displayed member allowance and expiry. Recipients open Orkas from the link and confirm joining with the intended account.Goals & rules, memory, files, to-dos and their attachments are shared. Tasks and automations stay private. Custom Agents need an explicit Share action; CLI Agents stay private. In shared Projects, locks mark private content. Members can edit any to-do; Auto only processes their own. In To-do, use All / Mine on the right of the board toolbar to filter shared work; personal to-dos stay visible. By project shows it for the selected shared project; By status shows it whenever any project is shared.Content saves locally before background publication; saving does not confirm delivery to members. Personal cloud sync is separate. Pending changes retry in the background, and compatible edits merge automatically. Only unresolved Project conflicts need a version choice. Use Refresh to retrieve updates immediately. Invitation links do not wait for uploads. Uploads can resume after interruption or restart; use Pause sync or Retry in Members. While content syncs, members can work with local Agents.Keep Orkas running and allow task notifications in Orkas and your system. New shared to-dos assigned to you by other members can trigger background reminders; click to locate and highlight the item. Existing items on first sync do not trigger reminders.Leaving or being removed keeps a personal copy, removes other members’ Agents and to-dos not assigned to you, and pauses Project automations. Rejoining creates a separate shared Project. The owner’s End sharing stops collaboration for everyone and removes shared cloud data; downloaded copies remain.# AutomationAutomation turns a well-defined instruction into work that runs once later or on a repeating schedule, without you starting the same task manually each time.What it gives youSchedule a one-time run or repeat every few hours, daily, weekly, or monthly, with an optional end date or run-count limit.Attach the automation to a Project so each run can use its stable context and resources.Use configured models and connectors at run time, review earlier results, and pause future runs without deleting them.Best forYou need a report, summary, collection, or review every few hours, daily, weekly, or monthly.A recurring check should use the same Project context or connected service every time.A one-time task should run at a specific future time instead of being remembered manually.Start hereOpen Auto, write the instruction as it should be understood at run time, choose the schedule, optional end condition, and optional Project, select the device that should run it, then save and enable it. Review the first result before relying on future runs.Weekly and monthly date dropdowns start with one selection. Enable Multiple selection to choose separate days; selected items show a check on the right. Workdays means Monday–Friday and is available only in single-selection mode. Use the latest app on the assigned device for these schedules.Run conditions: Auto uses the assigned device's local time. An end date includes that local day; a run-count limit counts scheduled runs, not Run now. The device and required access must still be available when the task is due. Disable an automation to stop future runs without deleting earlier results.Closing the window keeps Orkas running in the background so tasks and automations can continue. Click the macOS menu-bar icon or Windows system-tray icon, then Open to return or Quit to exit without a confirmation. Quitting stops active work and scheduled execution until Orkas runs again. Launch at startup in Account settings → General is off by default; when enabled, system startup runs Orkas with its window hidden. Sleep or shutdown can interrupt execution.# AgentsAn agent is a reusable specialist that owns a type of work with a defined role, method, quality bar, capabilities, and role-specific memory.What it gives youTurn recurring professional expectations into a specialist you can select instead of restating them.Give the specialist a workflow, required inputs, delivery standards, memory, and access to relevant capabilities.Use an Orkas-run agent or connect a supported local CLI agent such as Codex, Claude Code, or OpenCode.Best forYou repeatedly need the same specialist perspective, such as research, product design, data analysis, or content review.The work should follow stable quality standards, use specific capabilities, or remember role-related context.You want a local external CLI such as Codex, Claude Code, or OpenCode to own a task.Start hereOpen AI Team and choose Create agent to define an Orkas agent, then review its workflow, inputs, standards, and memory.Select an agent in the task input when that specialist should own the work. Add only agents that contribute to the requested result.To use Codex, Claude Code, OpenCode, or another supported CLI, choose Connect a coding agent on the AI Team page after installing and signing in to that CLI.In the external agent details, use Runtime settings to choose supported model, thinking, and permission overrides. Ask for permission forwards native CLI approval requests through the shared Orkas confirmation dialog, which shows the CLI action or selected path and returns the decision to the CLI. OpenCode uses fixed Full access and hides the permission selector.For Claude Code, Codex, and OpenCode, keep the workspace default or choose a project directory. Ask to switch projects during a task to choose another existing folder.During a task, Claude Code, Codex, OpenCode, Hermes, and OpenClaw can use the built-in Browser for that conversation only. You can switch to other Orkas pages while the agent continues working in its task browser. Other conversations and external browser windows are outside its access. In Task Details > Browser, you can interact with the page directly. AI page actions pause while you interact and become available again after 10 seconds without input, once held keys, dragging, or input-method composition have ended. The agent can read ordinary form values, fill and submit fields including passwords, verification codes and card details, and upload files from the task workspace or attachments. Sensitive field values are never returned to the model. Task downloads need no separate site approval. Uploads and downloads have no browser count or size quota; website limits apply. Choose Let AI continue for immediate handback after finishing your input. Allow website permissions or select a screen when prompted. Reset site permissions in the browser toolbar clears that site’s choices without reloading the form. Complete CAPTCHA or other site-required checks when prompted; automatic control recovery does not restart a stopped task. AI uploads use file paths and ordinary downloads save to task attachments without a file dialog. Attach external files to the conversation. Website native file-system pickers are cancelled during AI control; use the website manually if it offers no ordinary upload or download. AI can allow or deny keeping the screen awake for the current request. Other website permissions still require your choice.The first-user welcome card lists installed local Agents while checking their versions. Select the tools you want and choose Connect to add them to AI Team with default configuration. View beside the success message highlights the saved cards; use Retry beside a failed check to check that tool again.If a CLI is below the minimum supported version, upgrade it from the connection panel, Agent details, or the named CLI button at the bottom of the task error bubble. Progress appears on the button; the result appears beside it. Retry the task after a successful upgrade. Supported versions adapt automatically; if an explicitly selected model is unavailable, change it in Runtime settings.For an Orkas-run agent, ask Commander or the agent's edit conversation to save the available skills it should use by default. After a successful ed",
+        "requested_url": "https://orkas.ai/docs/",
+        "truncated": false
+      }
+    ]
+  }
+}

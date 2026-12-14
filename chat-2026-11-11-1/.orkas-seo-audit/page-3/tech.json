@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "data": {
+    "health_score": 98,
+    "assessed_dimensions": [
+      "content_meta",
+      "crawlability",
+      "i18n",
+      "indexability",
+      "media",
+      "mobile",
+      "schema",
+      "security",
+      "structure"
+    ],
+    "not_assessed": [],
+    "dimension_scores": {
+      "security": 100,
+      "indexability": 100,
+      "content_meta": 98,
+      "structure": 100,
+      "schema": 100,
+      "i18n": 100,
+      "media": 100,
+      "mobile": 100,
+      "crawlability": 100
+    },
+    "summary": { "critical": 0, "high": 0, "medium": 0, "low": 1, "total": 1 },
+    "findings": [
+      {
+        "id": "title_long",
+        "dimension": "content_meta",
+        "severity": "low",
+        "title": "Title may truncate in results",
+        "evidence": "title length 64 chars",
+        "recommendation": "Tighten to ~50–60 characters.",
+        "leading_indicator": "title ≤60 chars on recrawl",
+        "failure_criterion": "title still >60 chars",
+        "data_tier": "Measured"
+      }
+    ],
+    "meta": {
+      "url": "https://orkas.ai/use/",
+      "final_url": "https://orkas.ai/use/",
+      "fetched_at": "2026-11-11T23:00:49Z",
+      "origin": "https://orkas.ai",
+      "source": "fetch"
+    }
+  }
+}

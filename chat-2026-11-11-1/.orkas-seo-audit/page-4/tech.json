@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "data": {
+    "health_score": 100,
+    "assessed_dimensions": [
+      "content_meta",
+      "crawlability",
+      "i18n",
+      "indexability",
+      "media",
+      "mobile",
+      "schema",
+      "security",
+      "structure"
+    ],
+    "not_assessed": [],
+    "dimension_scores": {
+      "security": 100,
+      "indexability": 100,
+      "content_meta": 100,
+      "structure": 100,
+      "schema": 100,
+      "i18n": 100,
+      "media": 100,
+      "mobile": 100,
+      "crawlability": 100
+    },
+    "summary": { "critical": 0, "high": 0, "medium": 0, "low": 0, "total": 0 },
+    "findings": [],
+    "meta": {
+      "url": "https://orkas.ai/docs/",
+      "final_url": "https://orkas.ai/docs/",
+      "fetched_at": "2026-11-11T23:00:50Z",
+      "origin": "https://orkas.ai",
+      "source": "fetch"
+    }
+  }
+}
