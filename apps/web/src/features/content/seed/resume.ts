@@ -57,10 +57,10 @@ export const RESUME_SECTIONS: ResumeContent = {
     },
     {
       title: "Greenfield Engineer",
-      company: "Verizon Business (BlueJeans)",
+      company: "Verizon Business",
       period: "2021",
       highlights: [
-        "Greenfield engineer in a brand-new division built around an acquired company, on a WebRTC video SDK at enterprise scale."
+        "Built a WebRTC video platform for a large university in the Northeast, inside a brand-new division formed around the BlueJeans acquisition. Next.js, MobX and the BlueJeans SDK."
       ]
     },
     {
@@ -181,3 +181,4 @@ export const RESUME_SECTIONS: ResumeContent = {
     "WCAG 2.1 AA"
   ]
 }
+
