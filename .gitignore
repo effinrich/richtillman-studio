@@ -28,6 +28,7 @@ ms-playwright/
 playwright-browsers/
 
 # Local agent / editor state
+_workspace/
 .cursor/
 .mcp.json
 .omc/
