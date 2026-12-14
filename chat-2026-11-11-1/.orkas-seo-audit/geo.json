@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "data": {
+    "geo_score": 86,
+    "geo_dimensions": {
+      "citability": 60,
+      "structure": 100,
+      "multimodal": 70,
+      "authority": 100,
+      "technical": 100
+    },
+    "not_assessed": [],
+    "entity_status": "recognized",
+    "geo_recommendations": [
+      {
+        "dimension": "geo:citability",
+        "title": "No extractable answer up top",
+        "evidence": "opening paragraph 44 chars",
+        "recommendation": "Open with a 1–2 sentence direct answer in the first 30% (answer-first).",
+        "leading_indicator": "opening carries a quotable direct answer",
+        "failure_criterion": "answer still buried",
+        "data_tier": "Estimated"
+      },
+      {
+        "dimension": "geo:multimodal",
+        "title": "Images missing alt text",
+        "evidence": "6 images lack alt",
+        "recommendation": "Add descriptive alt so engines can read the visuals.",
+        "leading_indicator": "alt coverage 100%",
+        "failure_criterion": "alt still missing",
+        "data_tier": "Measured"
+      }
+    ],
+    "meta": { "url": "https://orkas.ai/", "entity_status": "recognized", "source": "fetch" }
+  }
+}

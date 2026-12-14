@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "data": {
+    "schema_score": 98,
+    "present_types": ["FAQPage", "Organization", "SoftwareApplication", "WebSite"],
+    "recommended_types": [],
+    "findings": [
+      {
+        "id": "schema_deprecated_richresult",
+        "dimension": "schema",
+        "severity": "low",
+        "title": "FAQPage no longer yields rich results for most sites",
+        "evidence": "FAQPage present",
+        "recommendation": "Keep the markup if the visible content matches, but don't expect a FAQPage rich result (Google restricted it).",
+        "leading_indicator": "no reliance on a deprecated rich result",
+        "failure_criterion": "n/a",
+        "data_tier": "Estimated"
+      }
+    ],
+    "summary": { "total": 1 },
+    "meta": { "url": "https://orkas.ai/" }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "data": {
+    "health_score": 90,
+    "assessed_dimensions": [
+      "content_meta",
+      "crawlability",
+      "i18n",
+      "indexability",
+      "media",
+      "mobile",
+      "schema",
+      "security",
+      "structure"
+    ],
+    "not_assessed": [],
+    "dimension_scores": {
+      "security": 100,
+      "indexability": 100,
+      "content_meta": 96,
+      "structure": 100,
+      "schema": 100,
+      "i18n": 100,
+      "media": 94,
+      "mobile": 100,
+      "crawlability": 100
+    },
+    "summary": { "critical": 0, "high": 0, "medium": 1, "low": 2, "total": 3 },
+    "findings": [
+      {
+        "id": "img_alt_missing",
+        "dimension": "media",
+        "severity": "medium",
+        "title": "Images missing alt text",
+        "evidence": "6 of 8 images lack alt",
+        "recommendation": "Add descriptive alt text to content images (accessibility + image search).",
+        "leading_indicator": "alt coverage reaches 100% on recrawl",
+        "failure_criterion": "images still missing alt",
+        "data_tier": "Measured"
+      },
+      {
+        "id": "title_long",
+        "dimension": "content_meta",
+        "severity": "low",
+        "title": "Title may truncate in results",
+        "evidence": "title length 61 chars",
+        "recommendation": "Tighten to ~50–60 characters.",
+        "leading_indicator": "title ≤60 chars on recrawl",
+        "failure_criterion": "title still >60 chars",
+        "data_tier": "Measured"
+      },
+      {
+        "id": "meta_desc_long",
+        "dimension": "content_meta",
+        "severity": "low",
+        "title": "Meta description may truncate",
+        "evidence": "description length 171 chars",
+        "recommendation": "Trim to ~150–160 characters.",
+        "leading_indicator": "description ≤160 on recrawl",
+        "failure_criterion": "description still >165",
+        "data_tier": "Measured"
+      }
+    ],
+    "meta": {
+      "url": "https://orkas.ai/",
+      "final_url": "https://orkas.ai/",
+      "fetched_at": "2026-11-11T23:00:28Z",
+      "origin": "https://orkas.ai",
+      "source": "fetch"
+    }
+  }
+}

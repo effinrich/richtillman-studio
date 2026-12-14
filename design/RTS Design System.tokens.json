@@ -1,0 +1,1040 @@
+{
+  "RT": {
+    "$extensions": {
+      "ai.storyteller.figcraft": {
+        "modes": ["Dark"]
+      }
+    },
+    "color": {
+      "accent": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": "{RT.color.cyan}"
+      },
+      "accent-foreground": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0, 0.0, 0.0],
+          "hex": "#000000"
+        }
+      },
+      "background": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0, 0.0, 0.0],
+          "hex": "#000000"
+        }
+      },
+      "border": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.0784313753247261,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "border-glass": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.07999999821186066,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "card": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.4000000059604645,
+          "colorSpace": "srgb",
+          "components": [0.0784313753247261, 0.0784313753247261, 0.0784313753247261],
+          "hex": "#141414"
+        }
+      },
+      "card-foreground": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "cyan": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0, 0.9411764740943909, 1.0],
+          "hex": "#00f0ff"
+        }
+      },
+      "destructive": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.9725490212440491, 0.4431372582912445, 0.4431372582912445],
+          "hex": "#f87171"
+        }
+      },
+      "foreground": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "glass": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.4000000059604645,
+          "colorSpace": "srgb",
+          "components": [0.0784313753247261, 0.0784313753247261, 0.0784313753247261],
+          "hex": "#141414"
+        }
+      },
+      "gold": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "gold-hover": {
+        "$description": "Gold Button hover fill and ghost Button hover text. Arbitrary value in code (hover:bg-[#ffe54c]).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 0.8980000019073486, 0.2980000078678131],
+          "hex": "#ffe54c"
+        }
+      },
+      "input": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.4000000059604645,
+          "colorSpace": "srgb",
+          "components": [0.0, 0.0, 0.0],
+          "hex": "#000000"
+        }
+      },
+      "magenta": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 0.0, 0.49803921580314636],
+          "hex": "#ff007f"
+        }
+      },
+      "muted": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.0784313753247261,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "muted-foreground": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.5,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "primary": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "primary-foreground": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0, 0.0, 0.0],
+          "hex": "#000000"
+        }
+      },
+      "ring": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "secondary": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.0784313753247261,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "secondary-foreground": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "success": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.29019609093666077, 0.8705882430076599, 0.501960813999176],
+          "hex": "#4ade80"
+        }
+      },
+      "success-foreground": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.5254902243614197, 0.9372549057006836, 0.6745098233222961],
+          "hex": "#86efac"
+        }
+      }
+    },
+    "layout": {
+      "content-max": {
+        "$description": "max-w-7xl — the content column inside NavigationBar, SiteFooter and every screen.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 1280.0
+        }
+      },
+      "ds-subnav-height": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 56.0
+        }
+      },
+      "site-header-height": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 80.0
+        }
+      }
+    },
+    "radius": {
+      "2xl": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["CORNER_RADIUS"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 16.0
+        }
+      },
+      "3xl": {
+        "$description": "rounded-3xl. Insights featured panel, Case Studies rows.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["CORNER_RADIUS"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 24.0
+        }
+      },
+      "control": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["CORNER_RADIUS"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 6.0
+        }
+      },
+      "full": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["CORNER_RADIUS"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 9999.0
+        }
+      },
+      "lg": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["CORNER_RADIUS"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 8.0
+        }
+      },
+      "sm": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["CORNER_RADIUS"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 4.0
+        }
+      },
+      "xl": {
+        "$description": "Tailwind rounded-xl (0.75rem). ContactSuccess banner.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["CORNER_RADIUS"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 12.0
+        }
+      }
+    },
+    "spacing": {
+      "0-5": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 2.0
+        }
+      },
+      "1": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 4.0
+        }
+      },
+      "1-5": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 6.0
+        }
+      },
+      "10": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 40.0
+        }
+      },
+      "11": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 44.0
+        }
+      },
+      "12": {
+        "$description": "gap-12 / mt-12. SiteFooter column gap and bottom-bar offset.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 48.0
+        }
+      },
+      "16": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 64.0
+        }
+      },
+      "2": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 8.0
+        }
+      },
+      "20": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 80.0
+        }
+      },
+      "24": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 96.0
+        }
+      },
+      "28": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 112.0
+        }
+      },
+      "3": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 12.0
+        }
+      },
+      "32": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 128.0
+        }
+      },
+      "4": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 16.0
+        }
+      },
+      "5": {
+        "$description": "gap-5. NavigationBar link gap at md (lg widens to spacing/8).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 20.0
+        }
+      },
+      "6": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 24.0
+        }
+      },
+      "8": {
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["WIDTH_HEIGHT", "GAP"]
+          }
+        },
+        "$type": "dimension",
+        "$value": {
+          "unit": "px",
+          "value": 32.0
+        }
+      }
+    },
+    "tint": {
+      "black-40": {
+        "$description": "ForgeKit npm command well (bg-black/40).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.4000000059604645,
+          "colorSpace": "srgb",
+          "components": [0.0, 0.0, 0.0],
+          "hex": "#000000"
+        }
+      },
+      "black-50": {
+        "$description": ".glass-input:focus fill — deepens from color/input black/40.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.5,
+          "colorSpace": "srgb",
+          "components": [0.0, 0.0, 0.0],
+          "hex": "#000000"
+        }
+      },
+      "cyan-05": {
+        "$description": "Insights featured wash, middle stop (via-cyan/5).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.05000000074505806,
+          "colorSpace": "srgb",
+          "components": [0.0, 0.9411764740943909, 1.0],
+          "hex": "#00f0ff"
+        }
+      },
+      "cyan-10": {
+        "$description": "Cyan Badge fill.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.10000000149011612,
+          "colorSpace": "srgb",
+          "components": [0.0, 0.9411764740943909, 1.0],
+          "hex": "#00f0ff"
+        }
+      },
+      "cyan-30": {
+        "$description": "Cyan Badge border.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.30000001192092896,
+          "colorSpace": "srgb",
+          "components": [0.0, 0.9411764740943909, 1.0],
+          "hex": "#00f0ff"
+        }
+      },
+      "gold-05": {
+        "$description": "Status Chip fill.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.05000000074505806,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "gold-10": {
+        "$description": "Gold Badge fill; outline Button hover fill.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.10000000149011612,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "gold-30": {
+        "$description": "Gold Badge border; outline Button border; status Chip border.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.30000001192092896,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "gold-40": {
+        "$description": "The 48x1px rule above a section eyebrow.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.4000000059604645,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "gold-50": {
+        "$description": "glass-input focus border.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.5,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "gold-60": {
+        "$description": "Focus ring, 2px with a 2px black offset.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.6000000238418579,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.843137264251709, 0.0],
+          "hex": "#ffd700"
+        }
+      },
+      "magenta-10": {
+        "$description": "Magenta Badge fill.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.10000000149011612,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.0, 0.49803921580314636],
+          "hex": "#ff007f"
+        }
+      },
+      "magenta-30": {
+        "$description": "Magenta Badge border.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.30000001192092896,
+          "colorSpace": "srgb",
+          "components": [1.0, 0.0, 0.49803921580314636],
+          "hex": "#ff007f"
+        }
+      },
+      "success-10": {
+        "$description": "ContactSuccess banner fill (bg-success/10).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.10000000149011612,
+          "colorSpace": "srgb",
+          "components": [0.29019609093666077, 0.8705882430076599, 0.501960813999176],
+          "hex": "#4ade80"
+        }
+      },
+      "success-30": {
+        "$description": "ContactSuccess banner border (border-success/30).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.30000001192092896,
+          "colorSpace": "srgb",
+          "components": [0.29019609093666077, 0.8705882430076599, 0.501960813999176],
+          "hex": "#4ade80"
+        }
+      },
+      "white-03": {
+        "$description": "CanvasBackground 40px grid lines. Inline style in code, not a Tailwind utility.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.029999999329447746,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-05": {
+        "$description": "Neutral Badge fill; glass Button and Chip hover.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.05000000074505806,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-10": {
+        "$description": "Neutral Badge border; Separator and InPageTabs rule; glass Button hover fill.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.10000000149011612,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-15": {
+        "$description": ".glass-input:hover border colour.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.15000000596046448,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-20": {
+        "$description": "ArticleCard meta separator dot (bg-white/20).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["FRAME_FILL", "SHAPE_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.20000000298023224,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-30": {
+        "$description": "ProjectCard kind icon when no image (text-white/30 on a lucide stroke icon).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.30000001192092896,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-60": {
+        "$description": "ContactInfo body text (text-white/60).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.6000000238418579,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-70": {
+        "$description": "Neutral Badge text; default Chip text.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.699999988079071,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-80": {
+        "$description": "InPageTabs inactive item on hover.",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL", "STROKE_COLOR"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.800000011920929,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      },
+      "white-90": {
+        "$description": "NavigationBar brand name (text-white/90).",
+        "$extensions": {
+          "ai.storyteller.figcraft": {
+            "scopes": ["TEXT_FILL"]
+          }
+        },
+        "$type": "color",
+        "$value": {
+          "alpha": 0.8999999761581421,
+          "colorSpace": "srgb",
+          "components": [1.0, 1.0, 1.0],
+          "hex": "#ffffff"
+        }
+      }
+    }
+  }
+}

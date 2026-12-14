@@ -1,0 +1,482 @@
+{
+  "ok": true,
+  "data": {
+    "site": {
+      "origin": "https://orkas.ai",
+      "fetched_at": "2026-11-11T23:00:48Z",
+      "robots": {
+        "status": 200,
+        "exists": true,
+        "sitemaps": ["https://orkas.ai/sitemap.xml"],
+        "text": "User-agent: *\nAllow: /\nDisallow: /share/\n\n# Crawl rules\nDisallow: /api/\nDisallow: /cdn-cgi/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Static CSS/JS in /comp/, /tools/, and the public AccountMgr.js shell helper is\n# required for search engines to render public pages correctly.\n\n# AI search / user-triggered crawlers — allowed (read & cite, not train)\nUser-agent: OAI-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ChatGPT-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: PerplexityBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Perplexity-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Model-training / bulk-collection crawlers — allowed (build brand recall in AI models)\nUser-agent: GPTBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Google-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: CCBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Bytespider\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: meta-externalagent\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\nSitemap: https://orkas.ai/sitemap.xml\n"
+      }
+    },
+    "pages": [
+      {
+        "url": "https://orkas.ai/pricing/",
+        "final_url": "https://orkas.ai/pricing/",
+        "status_code": 200,
+        "redirect_chain": [],
+        "response_time_ms": 670,
+        "fetched_at": "2026-11-11T23:00:48Z",
+        "https": true,
+        "content_type": "text/html; charset=UTF-8",
+        "lang": "en",
+        "title": "Orkas Pricing — Plans, Credits & Cloud Sync",
+        "title_length": 43,
+        "meta_description": "Credits cover models, web search, images, video, speech and other services. Model costs up to 50% less than provider API pricing. You can also use them in external products with an API key. Services configured with your own Key do not use Orkas credits.",
+        "meta_robots": "index,follow,max-image-preview:large,max-snippet:-1",
+        "canonical": "https://orkas.ai/pricing/",
+        "og_title": "Orkas Pricing — Plans, Credits & Cloud Sync",
+        "og_description": "Credits cover models, web search, images, video, speech and other services. Model costs up to 50% less than provider API pricing. You can also use them in external products with an API key. Services configured with your own Key do not use Orkas credits.",
+        "og_image": "https://orkas.ai/res/og.jpg",
+        "twitter_card": "summary_large_image",
+        "viewport": "width=device-width,initial-scale=1",
+        "charset": "UTF-8",
+        "h1s": ["Choose your plan"],
+        "h1_count": 1,
+        "h2_count": 3,
+        "heading_order": [1, 2, 2, 2],
+        "word_count": 1452,
+        "images_total": 1,
+        "images_missing_alt": 0,
+        "images": [{ "src": "https://orkas.ai/res/orkas.png", "alt": "Orkas" }],
+        "internal_link_count": 78,
+        "external_link_count": 2,
+        "internal_links": [
+          "https://orkas.ai/",
+          "https://orkas.ai/agents/commander/",
+          "https://orkas.ai/agents/content-writer/",
+          "https://orkas.ai/agents/deep-researcher/",
+          "https://orkas.ai/agents/image-studio/",
+          "https://orkas.ai/agents/office-worker/",
+          "https://orkas.ai/agents/ppt-maker/",
+          "https://orkas.ai/agents/product-developer/",
+          "https://orkas.ai/agents/seo-geo-agent/",
+          "https://orkas.ai/agents/ui-designer/",
+          "https://orkas.ai/agents/video-studio/",
+          "https://orkas.ai/api-docs/",
+          "https://orkas.ai/blog/",
+          "https://orkas.ai/cdn-cgi/l/email-protection",
+          "https://orkas.ai/cdn-cgi/l/email-protection#74070104041b0600341b061f15075a151d",
+          "https://orkas.ai/cdn-cgi/l/email-protection#8efdfbfefee1fcfacee1fce5effda0efe7b1fdfbece4ebedfab3c1fce5effdabbcbecbe0faebfcfefce7fdebabbcbee7e0fffbe7fcf7",
+          "https://orkas.ai/docs/",
+          "https://orkas.ai/download/",
+          "https://orkas.ai/pricing/",
+          "https://orkas.ai/security/",
+          "https://orkas.ai/use/",
+          "https://orkas.ai/use/automate-workspace/",
+          "https://orkas.ai/use/build-apps/",
+          "https://orkas.ai/use/chat-with-documents/",
+          "https://orkas.ai/use/client-projects/",
+          "https://orkas.ai/use/content-writing/",
+          "https://orkas.ai/use/data-analysis/",
+          "https://orkas.ai/use/developers/",
+          "https://orkas.ai/use/ecommerce/",
+          "https://orkas.ai/use/make-images/",
+          "https://orkas.ai/use/make-videos/",
+          "https://orkas.ai/use/product-launch/",
+          "https://orkas.ai/use/researchers/",
+          "https://orkas.ai/use/seo-geo/",
+          "https://orkas.ai/use/small-teams/",
+          "https://orkas.ai/use/ui-design/",
+          "https://orkas.ai/views/account/account.html",
+          "https://orkas.ai/views/legal/privacy.html",
+          "https://orkas.ai/views/legal/terms.html",
+          "https://orkas.ai/views/marketplace/"
+        ],
+        "external_links": ["https://github.com/Orkas-AI/Orkas"],
+        "has_structured_data": true,
+        "structured_data_types": ["Organization", "BreadcrumbList", "Product", "FAQPage"],
+        "structured_data": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://orkas.ai/#organization",
+            "name": "Orkas",
+            "alternateName": ["Orkas AI", "Orkas Desktop"],
+            "url": "https://orkas.ai/",
+            "logo": { "@type": "ImageObject", "url": "https://orkas.ai/res/orkas.png" },
+            "description": "Open-source, local-first multi-agent AI desktop client. Build and command an AI agent team through conversation.",
+            "sameAs": ["https://github.com/Orkas-AI", "https://github.com/Orkas-AI/Orkas"]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orkas.ai/" },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Pricing",
+                "item": "https://orkas.ai/pricing/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "Orkas",
+            "description": "Open-source, local-first multi-agent AI client.",
+            "image": ["https://orkas.ai/res/og.jpg"],
+            "brand": { "@type": "Brand", "name": "Orkas" },
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Free",
+                "price": "0",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "description": "Core features, plus project collaboration: up to 5 shared projects with up to 5 members each and 100 MB of cloud storage.",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+                  "shippingDestination": [
+                    { "@type": "DefinedRegion", "addressCountry": "US" },
+                    { "@type": "DefinedRegion", "addressCountry": "CN" },
+                    { "@type": "DefinedRegion", "addressCountry": "JP" }
+                  ],
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": ["US", "CN", "JP"],
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Lite",
+                "price": "5.99",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "description": "0–50,000 monthly credits, 1 GB of cloud storage, multi-device sync, and 50 collaborative projects with up to 50 members each including the owner.",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+                  "shippingDestination": [
+                    { "@type": "DefinedRegion", "addressCountry": "US" },
+                    { "@type": "DefinedRegion", "addressCountry": "CN" },
+                    { "@type": "DefinedRegion", "addressCountry": "JP" }
+                  ],
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": ["US", "CN", "JP"],
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Pro",
+                "price": "16.99",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "description": "0–50,000 monthly credits, 5 GB of cloud storage, multi-device sync, and 50 collaborative projects with up to 50 members each including the owner.",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+                  "shippingDestination": [
+                    { "@type": "DefinedRegion", "addressCountry": "US" },
+                    { "@type": "DefinedRegion", "addressCountry": "CN" },
+                    { "@type": "DefinedRegion", "addressCountry": "JP" }
+                  ],
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": ["US", "CN", "JP"],
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Max",
+                "price": "29.99",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "description": "0–50,000 monthly credits, 10 GB of cloud storage, multi-device sync, and 50 collaborative projects with up to 50 members each including the owner.",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+                  "shippingDestination": [
+                    { "@type": "DefinedRegion", "addressCountry": "US" },
+                    { "@type": "DefinedRegion", "addressCountry": "CN" },
+                    { "@type": "DefinedRegion", "addressCountry": "JP" }
+                  ],
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": ["US", "CN", "JP"],
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "1,000 lifetime credits — non-member",
+                "price": "3.99",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "description": "One-time credit pack for non-members.",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+                  "shippingDestination": [
+                    { "@type": "DefinedRegion", "addressCountry": "US" },
+                    { "@type": "DefinedRegion", "addressCountry": "CN" },
+                    { "@type": "DefinedRegion", "addressCountry": "JP" }
+                  ],
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": ["US", "CN", "JP"],
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "1,000 lifetime credits — member top-up",
+                "price": "2.99",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "description": "One-time member top-up credit pack.",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+                  "shippingDestination": [
+                    { "@type": "DefinedRegion", "addressCountry": "US" },
+                    { "@type": "DefinedRegion", "addressCountry": "CN" },
+                    { "@type": "DefinedRegion", "addressCountry": "JP" }
+                  ],
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 0,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": ["US", "CN", "JP"],
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is Orkas free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You can use Orkas without a subscription and get 500 bonus credits, Orkas built-in models and models using your own API Key, Claude Code and Codex integrations, and core features. Free accounts also include project collaboration: up to 5 shared projects with up to 5 members each, including the owner, and 100 MB of cloud storage for them. Subscribe for multi-device sync, more cloud storage and collaboration, web apps, and monthly credits. New users claim their welcome credits by signing in to the desktop app; web login does not grant them."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What capabilities does Lite unlock?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lite includes 0–50,000 monthly credits, 1 GB of cloud storage shared by personal sync and owned projects, multi-device sync, and 50 collaborative projects with up to 50 members each including the owner. For cloud sync, project collaboration, web apps and more."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between Pro and Max?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pro includes 0–50,000 monthly credits, 5 GB of cloud storage, and 50 projects with up to 50 members each. Max includes 0–50,000 monthly credits, 10 GB, and 50 projects with up to 50 members each. Both include multi-device sync; member limits include the owner."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are monthly credits used for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Monthly credits cover Studio Agent work, model input and output, speech, connectors, and optional generation-model calls. ImageStudio and VideoStudio can compose locally without image or video generation APIs; those jobs mainly use credits for Agent planning, code, review, and repair. Generation-model calls are charged separately when used."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do monthly and lifetime credits differ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Monthly credits refresh at each renewal and unused credits do not roll over. Lifetime credits remain valid. Monthly credits are used first, followed by lifetime credits."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is cloud storage shared by sync, projects and published apps?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lite, Pro and Max provide 1 GB, 5 GB and 10 GB per account. Personal cloud-sync data, shared projects you own (including teammates’ uploads), and published web-app files and databases share this space. The 50-project, 50-member-per-project and 50-published-app limits do not grant extra space per project, member or app. Joining someone else’s project uses neither your owned-project slots nor your cloud storage; its owner provides the space. Free includes 100 MB across your own shared projects, up to 5 projects and 5 members per project including the owner, without personal multi-device sync or app publishing. Local-only data does not use cloud storage."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens when cloud storage is full?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Operations that need more cloud space are blocked: growing sync data, project uploads, new or larger app publications, and app database growth. Your local data remains usable. While membership is active, existing published apps remain accessible, but writes needing more space may fail. Free space or choose a plan with more storage, then retry. Buying credits does not increase storage. Membership expiry follows the separate retention policy."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does cloud sync change Orkas' local-first model?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Orkas remains local-first by default. Lite cloud sync is optional, and synced data is stored on Orkas servers for multi-device access. Model traffic follows the path you choose: Orkas built-in models use Orkas services, while calls using your own provider go directly to it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When do plan changes and cancellations take effect?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Buying the same or another membership plan starts a new monthly cycle immediately after successful payment. Remaining time and monthly credits are not refunded or credited; lifetime credits are unchanged. A subscription repurchase resets the existing subscription. Buying a one-month plan stops the previous automatic renewal. Canceling without replacing keeps benefits until the paid period ends."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does a struck-through price mean?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The struck-through price is the standard price shown for comparison with the current discount. The checkout page shows the amount you will actually pay."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which payment methods are supported?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Stripe Checkout: Subscriptions support cards and Link; one-month plans and credit packs also support Alipay. Available methods are shown at checkout."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What should I do if I have a problem after payment?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "If your benefits have not arrived after payment, you were charged twice, or you have another payment issue, email support@orkas.ai with your Orkas account, payment time, and order details so we can investigate and help."
+                }
+              }
+            ]
+          }
+        ],
+        "hreflang_tags": [
+          { "hreflang": "en", "href": "https://orkas.ai/pricing/" },
+          { "hreflang": "es", "href": "https://orkas.ai/pricing/?lang=es" },
+          { "hreflang": "fr", "href": "https://orkas.ai/pricing/?lang=fr" },
+          { "hreflang": "ko", "href": "https://orkas.ai/pricing/?lang=ko" },
+          { "hreflang": "de", "href": "https://orkas.ai/pricing/?lang=de" },
+          { "hreflang": "ru", "href": "https://orkas.ai/pricing/?lang=ru" },
+          { "hreflang": "it", "href": "https://orkas.ai/pricing/?lang=it" },
+          { "hreflang": "zh-CN", "href": "https://orkas.ai/pricing/?lang=zh" },
+          { "hreflang": "ja", "href": "https://orkas.ai/pricing/?lang=ja" },
+          { "hreflang": "pt-BR", "href": "https://orkas.ai/pricing/?lang=pt" },
+          { "hreflang": "x-default", "href": "https://orkas.ai/pricing/" },
+          { "hreflang": "ar", "href": "https://orkas.ai/pricing/?lang=ar" },
+          { "hreflang": "zh-TW", "href": "https://orkas.ai/pricing/?lang=zh-tw" },
+          { "hreflang": "hi", "href": "https://orkas.ai/pricing/?lang=hi" },
+          { "hreflang": "id", "href": "https://orkas.ai/pricing/?lang=id" },
+          { "hreflang": "pt-PT", "href": "https://orkas.ai/pricing/?lang=pt-pt" },
+          { "hreflang": "th", "href": "https://orkas.ai/pricing/?lang=th" },
+          { "hreflang": "tr", "href": "https://orkas.ai/pricing/?lang=tr" },
+          { "hreflang": "vi", "href": "https://orkas.ai/pricing/?lang=vi" }
+        ],
+        "is_indexable": true,
+        "noindex": false,
+        "first_paragraph": "Home › Pricing",
+        "text_length": 10146,
+        "text_sample": "OrkasHomePricingTeam membersCommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use casesResearch & knowledgeMarket entry decisionInternal knowledge Q&AData analysisContent & mediaMarketing contentImage design & productionVideo production workflowProduct & buildProduct workflow launchSoftware developmentServe customersEditable UI deliveryOperations & growthStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →ResourcesSecurityDocsAPI DocsBlogDownload GitHubHomePricingTeam members+CommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use cases+Market entry decisionInternal knowledge Q&AData analysisMarketing contentImage design & productionVideo production workflowProduct workflow launchSoftware developmentServe customersEditable UI deliveryStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →Resources+SecurityDocsAPI DocsBlogDownloadGitHub简体中文繁體中文EnglishFrançaisDeutschहिन्दीBahasa IndonesiaItaliano日本語한국어Português (Brasil)Português (Portugal)РусскийEspañolEspañol (Latinoamérica)ไทยTürkçeTiếng ViệtالعربيةHome › PricingChoose your planCredits cover models, web search, images, video, speech and other services. Model costs up to 50% less than provider API pricing. You can also use them in external products with an API key. Services configured with your own Key do not use Orkas credits.Models include frontier options such as Claude Opus 5.5, GPT-6.1 Sol, and Kimi K3.Dev mode uses Stripe sandbox. Test cards only; no real charge. Free500 bonus creditsNew users can claim them by signing in to the desktop app$0 / monthFree downloadLifetime credits: 500Project collaboration: Up to 5 shared projects · 5 members per projectJoin unlimited shared projectsCloud storage: 100 MBFor project collaborationAI team: Commander coordinates specialist agentsLocal agents: Claude Code, Codex, OpenCode, OpenClaw, HermesModel choice: use Orkas built-in models, or set up your existing model accountsPrivacy and security: open-source code, with data stored on your device by defaultLite1,000 credits/mo$2/k0 credits/mo1,000 credits/mo$2/k5,000 credits/mo$1.6/k10,000 credits/mo$1.5/k50,000 credits/mo$1.48/kModel costs 30% less than provider API pricing$5.99 / monthSubscribe to LiteCard / Link · Auto-renews, cancel anytimeorBuy one month · $6.99Alipay supported · No auto-renewalMonthly credits: 1,000ChangeProject collaboration: Up to 50 shared projects · 50 members per projectWeb apps: publish up to 50Cloud sync: Sync across unlimited devicesCloud storage: 1 GBFor project collaboration, web apps, cloud sync and moreRecommendedPro5,000 credits/mo$1.6/k0 credits/mo1,000 credits/mo$2/k5,000 credits/mo$1.6/k10,000 credits/mo$1.5/k50,000 credits/mo$1.48/kModel costs 44% less than provider API pricing$16.99 / monthSubscribe to ProCard / Link · Auto-renews, cancel anytimeorBuy one month · $17.99Alipay supported · No auto-renewalMonthly credits: 5,000ChangeProject collaboration: Up to 50 shared projects · 50 members per projectWeb apps: publish up to 50Cloud sync: Sync across unlimited devicesCloud storage: 5 GBFor project collaboration, web apps, cloud sync and moreMax10,000 credits/mo$1.5/k0 credits/mo1,000 credits/mo$2/k5,000 credits/mo$1.6/k10,000 credits/mo$1.5/k50,000 credits/mo$1.48/kModel costs 48% less than provider API pricing$29.99 / monthSubscribe to MaxCard / Link · Auto-renews, cancel anytimeorBuy one month · $30.99Alipay supported · No auto-renewalMonthly credits: 10,000ChangeProject collaboration: Up to 50 shared projects · 50 members per projectWeb apps: publish up to 50Cloud sync: Sync across unlimited devicesCloud storage: 10 GBFor project collaboration, web apps, cloud sync and moreLifetime creditsCredit amount1,000 credits$3.99/k 1,000 credits$3.99/k5,000 credits$2/k10,000 credits$1.7/k50,000 credits$1.54/kStandard users $3.99Members $2.99Buy nowCard / Link / AlipayLifetime credits: 1,000ChangeTask conversations: 70～350 chatsorWeb search: 2000 searchesorImage generation: 83 imagesorVideo generation: 10～20 secondsorSpeech recognition and synthesis: 2+ hoursorSome connectors: 2380 callsEach estimate is for a single use, not all uses combined.EnterpriseFor enterprise customersCustom pricingContact usIf email didn't open, contact us at: [email protected]Fits teams of any size or adoption stagePlans shaped around your team size and usageFits your purchasing requirementsMonthly credit powerMonthly credits can cover a lot of everyday workCredit usage is calculated from the relevant provider’s official pricing and may change when the provider adjusts its prices.Each estimate assumes a single use. Mixed usage shares the same credits.Monthly credits Use case1,0005,00010,00050,000task conversations (chats)70～350350～1750700～35003500～17500Web search (searches)20001000020000100000image generation (images)Seedream 5.0 Flash834168334166video generation (seconds)Seedance 2.0/2.510～2050～100100～200500～1000speech recognition and synthesis (hours)2+11+22+110+Some connectors (calls)23801190023800119000See the underlying ratesContentApprox. usageModel input60～120 credits / 1M tokensModel input (cache hit)6～12 credits / 1M tokensModel output360～540 credits / 1M tokensSome connectors0.42 credits / tool callSpeech recognition and synthesis0.125 credits / secondWeb search0.5 credits / searchImage generationSeedream 5.0 Flash12 credits / imageVideo generationSeedance 2.0/2.550～100 creditsFAQPricing questionsIs Orkas free?Yes. You can use Orkas without a subscription and get 500 bonus credits, Orkas built-in models and models using your own API Key, Claude Code and Codex integrations, and core features. Free accounts also include project collaboration: up to 5 shared projects with up to 5 members each, including the owner, and 100 MB of cloud storage for them. Subscribe for multi-device sync, more cloud storage and collaboration, web apps, and monthly credits. New users claim their welcome credits by signing in to the desktop app; web login does not grant them.What capabilities does Lite unlock?Lite includes 0–50,000 monthly credits, 1 GB of cloud storage shared by personal sync and owned projects, multi-device sync, and 50 collaborative projects with up to 50 members each including the owner. For cloud sync, project collaboration, web apps and more.What is the difference between Pro and Max?Pro includes 0–50,000 monthly credits, 5 GB of cloud storage, and 50 projects with up to 50 members each. Max includes 0–50,000 monthly credits, 10 GB, and 50 projects with up to 50 members each. Both include multi-device sync; member limits include the owner.What are monthly credits used for?Monthly credits cover Studio Agent work, model input and output, speech, connectors, and optional generation-model calls. ImageStudio and VideoStudio can compose locally without image or video generation APIs; those jobs mainly use credits for Agent planning, code, review, and repair. Generation-model calls are charged separately when used.How do monthly and lifetime credits differ?Monthly credits refresh at each renewal and unused credits do not roll over. Lifetime credits remain valid. Monthly credits are used first, followed by lifetime credits.How is cloud storage shared by sync, projects and published apps?Lite, Pro and Max provide 1 GB, 5 GB and 10 GB per account. Personal cloud-sync data, shared projects you own (including teammates’ uploads), and published web-app files and databases share this space. The 50-project, 50-member-per-project and 50-published-app limits do not grant extra space per project, member or app. Joining someone else’s project uses neither your owned-project slots nor your cloud storage; its owner provides the space. Free includes 100 MB across your own shared projects, up to 5 projects and 5 members per project including the owner, without personal multi-device sync or app publishing. Local-only data does not use cloud storage.What happens when cloud storage is full?Operations that need more cloud space are blocked: growing sync data, project uploads, new or larger app publications, and app database growth. Your local data remains usable. While membership is active, existing published apps remain accessible, but writes needing more space may fail. Free space or choose a plan with more storage, then retry. Buying credits does not increase storage. Membership expiry follows the separate retention policy.Does cloud sync change Orkas' local-first model?Orkas remains local-first by default. Lite cloud sync is optional, and synced data is stored on Orkas servers for multi-device access. Model traffic follows the path you choose: Orkas built-in models use Orkas services, while calls using your own provider go directly to it.When do plan changes and cancellations take effect?Buying the same or another membership plan starts a new monthly cycle immediately after successful payment. Remaining time and monthly credits are not refunded or credited; lifetime credits are unchanged. A subscription repurchase resets the existing subscription. Buying a one-month plan stops the previous automatic renewal. Canceling without replacing keeps benefits until the paid period ends.What does a struck-through price mean?The struck-through price is the standard price shown for comparison with the current discount. The checkout page shows the amount you will actually pay.Which payment methods are supported?Stripe Checkout: Subscriptions support cards and Link; one-month plans and credit packs also support Alipay. Available methods are shown at checkout.What should I do if I have a problem after payment?If your benefits have not arrived after payment, you were charged twice, or you have another payment issue, email [email protected] with your Orkas account, payment time, and order details so we can investigate and help.Already subscribed? Manage your subscription.Orkas · Scale your business without hiringPrivacy · Terms · © 2026 Orkas",
+        "requested_url": "https://orkas.ai/pricing/",
+        "truncated": false
+      }
+    ]
+  }
+}

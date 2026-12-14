@@ -1,0 +1,213 @@
+{
+  "ok": true,
+  "data": {
+    "site": {
+      "origin": "https://orkas.ai",
+      "fetched_at": "2026-11-11T23:00:49Z",
+      "robots": {
+        "status": 200,
+        "exists": true,
+        "sitemaps": ["https://orkas.ai/sitemap.xml"],
+        "text": "User-agent: *\nAllow: /\nDisallow: /share/\n\n# Crawl rules\nDisallow: /api/\nDisallow: /cdn-cgi/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Static CSS/JS in /comp/, /tools/, and the public AccountMgr.js shell helper is\n# required for search engines to render public pages correctly.\n\n# AI search / user-triggered crawlers — allowed (read & cite, not train)\nUser-agent: OAI-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ChatGPT-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: PerplexityBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Perplexity-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-SearchBot\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Claude-User\nAllow: /\nAllow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\n# Model-training / bulk-collection crawlers — allowed (build brand recall in AI models)\nUser-agent: GPTBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Google-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: CCBot\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Bytespider\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: meta-externalagent\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /share/\nDisallow: /api/\nAllow: /mgr/AccountMgr.js\nDisallow: /mgr/\n\nSitemap: https://orkas.ai/sitemap.xml\n"
+      }
+    },
+    "pages": [
+      {
+        "url": "https://orkas.ai/use/",
+        "final_url": "https://orkas.ai/use/",
+        "status_code": 200,
+        "redirect_chain": [],
+        "response_time_ms": 389,
+        "fetched_at": "2026-11-11T23:00:49Z",
+        "https": true,
+        "content_type": "text/html; charset=UTF-8",
+        "lang": "en",
+        "title": "AI Agent Use Cases — What a Team of Agents Actually Does | Orkas",
+        "title_length": 64,
+        "meta_description": "Every job you can hand an Orkas agent team: research, documents, data, content, images, video, apps, UI, reporting, operations, search visibility, e-commerce.",
+        "meta_robots": "index,follow,max-image-preview:large,max-snippet:-1",
+        "canonical": "https://orkas.ai/use/",
+        "og_title": "AI Agent Use Cases — What a Team of Agents Actually Does | Orkas",
+        "og_description": "Every job you can hand an Orkas agent team: research, documents, data, content, images, video, apps, UI, reporting, operations, search visibility, e-commerce.",
+        "og_image": "https://orkas.ai/res/og.jpg",
+        "twitter_card": "summary_large_image",
+        "viewport": "width=device-width,initial-scale=1",
+        "charset": "UTF-8",
+        "h1s": ["What people actually hand over,one page per job."],
+        "h1_count": 1,
+        "h2_count": 8,
+        "heading_order": [1, 2, 2, 2, 2, 2, 2, 2, 2],
+        "word_count": 862,
+        "images_total": 1,
+        "images_missing_alt": 0,
+        "images": [{ "src": "https://orkas.ai/res/orkas.png", "alt": "Orkas" }],
+        "internal_link_count": 113,
+        "external_link_count": 2,
+        "internal_links": [
+          "https://orkas.ai/",
+          "https://orkas.ai/agents/commander/",
+          "https://orkas.ai/agents/content-writer/",
+          "https://orkas.ai/agents/deep-researcher/",
+          "https://orkas.ai/agents/image-studio/",
+          "https://orkas.ai/agents/office-worker/",
+          "https://orkas.ai/agents/ppt-maker/",
+          "https://orkas.ai/agents/product-developer/",
+          "https://orkas.ai/agents/seo-geo-agent/",
+          "https://orkas.ai/agents/ui-designer/",
+          "https://orkas.ai/agents/video-studio/",
+          "https://orkas.ai/ai-agent-for-amazon-sellers/",
+          "https://orkas.ai/ai-for-ecommerce-sellers/",
+          "https://orkas.ai/ai-slides-generator/",
+          "https://orkas.ai/ai-workflow-automation/",
+          "https://orkas.ai/amazon-listing-suppressed/",
+          "https://orkas.ai/amazon-review-analysis/",
+          "https://orkas.ai/api-docs/",
+          "https://orkas.ai/blog/",
+          "https://orkas.ai/claude-code-opencode-cline-orchestration/",
+          "https://orkas.ai/claude-for-amazon-ppc/",
+          "https://orkas.ai/claude-for-competitor-analysis/",
+          "https://orkas.ai/claude-for-customer-support/",
+          "https://orkas.ai/claude-for-dropshipping/",
+          "https://orkas.ai/claude-for-ebay/",
+          "https://orkas.ai/claude-for-shopify/",
+          "https://orkas.ai/claude-for-store-data-analysis/",
+          "https://orkas.ai/compare/",
+          "https://orkas.ai/docs/",
+          "https://orkas.ai/download/",
+          "https://orkas.ai/local-first-ai-agent/",
+          "https://orkas.ai/multi-agent-desktop-app/",
+          "https://orkas.ai/open-source-ai-agent-orchestration/",
+          "https://orkas.ai/open-source-ai-assistant/",
+          "https://orkas.ai/open-source-manus-alternative/",
+          "https://orkas.ai/pricing/",
+          "https://orkas.ai/private-ai-assistant/",
+          "https://orkas.ai/private-ai-workspace/",
+          "https://orkas.ai/product-photo-prompts/",
+          "https://orkas.ai/security/",
+          "https://orkas.ai/use/",
+          "https://orkas.ai/use/automate-workspace/",
+          "https://orkas.ai/use/build-apps/",
+          "https://orkas.ai/use/chat-with-documents/",
+          "https://orkas.ai/use/client-projects/",
+          "https://orkas.ai/use/content-writing/",
+          "https://orkas.ai/use/data-analysis/",
+          "https://orkas.ai/use/developers/",
+          "https://orkas.ai/use/ecommerce/",
+          "https://orkas.ai/use/make-images/",
+          "https://orkas.ai/use/make-videos/",
+          "https://orkas.ai/use/product-launch/",
+          "https://orkas.ai/use/researchers/",
+          "https://orkas.ai/use/seo-geo/",
+          "https://orkas.ai/use/small-teams/",
+          "https://orkas.ai/use/ui-design/",
+          "https://orkas.ai/views/legal/privacy.html",
+          "https://orkas.ai/views/legal/terms.html",
+          "https://orkas.ai/views/marketplace/"
+        ],
+        "external_links": ["https://github.com/Orkas-AI/Orkas"],
+        "has_structured_data": true,
+        "structured_data_types": ["Organization", "BreadcrumbList", "CollectionPage"],
+        "structured_data": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://orkas.ai/#organization",
+            "name": "Orkas",
+            "alternateName": ["Orkas AI", "Orkas Desktop"],
+            "url": "https://orkas.ai/",
+            "logo": { "@type": "ImageObject", "url": "https://orkas.ai/res/orkas.png" },
+            "description": "Open-source, local-first multi-agent AI desktop client. Build and command an AI agent team through conversation.",
+            "sameAs": ["https://github.com/Orkas-AI", "https://github.com/Orkas-AI/Orkas"]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orkas.ai/" },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Use Cases",
+                "item": "https://orkas.ai/use/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "AI Agent Use Cases — What a Team of Agents Actually Does",
+            "url": "https://orkas.ai/use/",
+            "description": "Every job you can hand an Orkas agent team: research, documents, data, content, images, video, apps, UI, reporting, operations, search visibility, e-commerce.",
+            "mainEntity": {
+              "@type": "ItemList",
+              "numberOfItems": 13,
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "url": "https://orkas.ai/use/researchers/" },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "url": "https://orkas.ai/use/chat-with-documents/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "url": "https://orkas.ai/use/data-analysis/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "url": "https://orkas.ai/use/content-writing/"
+                },
+                { "@type": "ListItem", "position": 5, "url": "https://orkas.ai/use/make-images/" },
+                { "@type": "ListItem", "position": 6, "url": "https://orkas.ai/use/make-videos/" },
+                { "@type": "ListItem", "position": 7, "url": "https://orkas.ai/use/developers/" },
+                { "@type": "ListItem", "position": 8, "url": "https://orkas.ai/use/build-apps/" },
+                { "@type": "ListItem", "position": 9, "url": "https://orkas.ai/use/ui-design/" },
+                {
+                  "@type": "ListItem",
+                  "position": 10,
+                  "url": "https://orkas.ai/use/office-documents/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 11,
+                  "url": "https://orkas.ai/use/automate-workspace/"
+                },
+                { "@type": "ListItem", "position": 12, "url": "https://orkas.ai/use/seo-geo/" },
+                { "@type": "ListItem", "position": 13, "url": "https://orkas.ai/use/small-teams/" }
+              ]
+            }
+          }
+        ],
+        "hreflang_tags": [
+          { "hreflang": "en", "href": "https://orkas.ai/use/" },
+          { "hreflang": "es", "href": "https://orkas.ai/use/?lang=es" },
+          { "hreflang": "fr", "href": "https://orkas.ai/use/?lang=fr" },
+          { "hreflang": "ko", "href": "https://orkas.ai/use/?lang=ko" },
+          { "hreflang": "de", "href": "https://orkas.ai/use/?lang=de" },
+          { "hreflang": "ru", "href": "https://orkas.ai/use/?lang=ru" },
+          { "hreflang": "it", "href": "https://orkas.ai/use/?lang=it" },
+          { "hreflang": "zh-CN", "href": "https://orkas.ai/use/?lang=zh" },
+          { "hreflang": "ja", "href": "https://orkas.ai/use/?lang=ja" },
+          { "hreflang": "pt-BR", "href": "https://orkas.ai/use/?lang=pt" },
+          { "hreflang": "x-default", "href": "https://orkas.ai/use/" },
+          { "hreflang": "ar", "href": "https://orkas.ai/use/?lang=ar" },
+          { "hreflang": "zh-TW", "href": "https://orkas.ai/use/?lang=zh-tw" },
+          { "hreflang": "hi", "href": "https://orkas.ai/use/?lang=hi" },
+          { "hreflang": "id", "href": "https://orkas.ai/use/?lang=id" },
+          { "hreflang": "pt-PT", "href": "https://orkas.ai/use/?lang=pt-pt" },
+          { "hreflang": "th", "href": "https://orkas.ai/use/?lang=th" },
+          { "hreflang": "tr", "href": "https://orkas.ai/use/?lang=tr" },
+          { "hreflang": "vi", "href": "https://orkas.ai/use/?lang=vi" }
+        ],
+        "is_indexable": true,
+        "noindex": false,
+        "first_paragraph": "Home › Use cases",
+        "text_length": 6074,
+        "text_sample": "OrkasHomePricingTeam membersCommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use casesResearch & knowledgeMarket entry decisionInternal knowledge Q&AData analysisContent & mediaMarketing contentImage design & productionVideo production workflowProduct & buildProduct workflow launchSoftware developmentServe customersEditable UI deliveryOperations & growthStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →ResourcesSecurityDocsAPI DocsBlogDownload GitHubHomePricingTeam members+CommanderDeepResearcherContentWriterPptMakerImageStudioVideoStudioOfficeWorkerProductDeveloperUIDesignerSeoGeoAgentMore agents & skills →Use cases+Market entry decisionInternal knowledge Q&AData analysisMarketing contentImage design & productionVideo production workflowProduct workflow launchSoftware developmentServe customersEditable UI deliveryStore reviewClient deliveryWeekly team operationsSearch & AI answer visibilitySmall-team shared projectsAll use cases →Resources+SecurityDocsAPI DocsBlogDownloadGitHub简体中文繁體中文EnglishFrançaisDeutschहिन्दीBahasa IndonesiaItaliano日本語한국어Português (Brasil)Português (Portugal)РусскийEspañolEspañol (Latinoamérica)ไทยTürkçeTiếng ViệtالعربيةHome › Use cases12 scenarios · 12 need-based pages · one desktop clientWhat people actually hand over,one page per job.Each page below is one job, start to finish: what you hand over, what happens to it, and what comes back as a file you can open. They all run in the same desktop app, on folders already on your machine, using either your own AI account or ours.Download Orkas — free✓ Runs on your machine ✓ Our AI account or your own ✓ MIT open sourceResearch & knowledgeTurning material you already have into a decision you can defendMarket entry decision Evidence you can follow back to the source it came from Internal knowledge Q&A; Ask a folder of documents and get the page the answer came from Data analysis CSV, Excel and Sheets cleaned, analysed and charted in placeContent & mediaOne outline turning into an article, a set of images and a finished videoProduct launch campaign Article, image and a sixty-second video from the same outline Image design & production Reference-image editing on hosted models, so the subject survives Video production workflow Script, storyboard, captions and voice, with a quote before it spendsAll of these run in the same clientYou do not pick a different product for each one. You point the same app at the folder the work is already in.Download Orkas — freeProduct & buildGetting from a requirement to something that runs and was testedInternal tools, designed and tested From an operations need through design, build and a test run Build an app from a prompt A small app described in a sentence and running in the conversation Editable UI delivery Screens handed over as files you can open and change, not picturesOperations & growthThe recurring work that eats a week and never gets easierWeekly status report GitHub, Slack and Notion collapsed into Monday morning's summary Search & AI answer visibility Whether search engines and answer engines can quote you at all Small-team shared projects One project for your small team. Everyone brings their own AI agents.Selling onlineThe jobs behind a storefront, each one its own pageE-commerce store review Connect the store or drop the exports; get Monday's action list Reviews into a fix list Cluster an export by root cause, then route each cluster to who can fix it Competitor analysis A fixed structure and a source behind every claim, rerunnable in March A full listing image set Hero, lifestyle, in-hand and detail from one reference photo One SKU, four marketplaces Item specifics, bullets and tags written for each site's own rules Product research The reading half of deciding whether an item is worth doing Ad report to negatives Four thousand rows down to a dozen negative keywords, on a schedule More than one storefront One source per SKU, every store's version written from it Support drafts, not a bot Group tickets by cause, draft the replies, send nothing yourself A listing that went dark Check it field by field against the category requirements Store data to Monday's actions Sales, ads, returns and stock turn read together, once a weekBy need, not by scenarioIf you arrived with a requirement instead of a taskThese pages answer a constraint rather than describing a workflow: a platform you are stuck with, a licence you need, a privacy rule you have to meet. If you are weighing Orkas against something specific, the comparison pages cover twenty-six alternatives, including the rows Orkas loses.AI agent for Amazon sellers Sourcing, listings, photos and reviews in one place AI for e-commerce sellers Amazon, Shopify, eBay, Etsy and the Chinese platforms in one client AI slides generator Real PowerPoint files, checked page by page before you get them AI workflow automation Agents you reuse, so there is no flowchart to maintain Local-first AI agent What stays on your machine, and what a model call actually sends Multi-agent desktop app How a lead agent splits work and hands it between specialists Private AI assistant Your files, your own AI account, limits you set Open-source AI assistant MIT-licensed, and an honest account of the ChatGPT comparison Orchestrating coding CLIs Claude Code, Codex and OpenCode driven from one conversation Open-source agent orchestration Coordinating agents without writing orchestration code Open-source Manus alternative The same general-agent shape, running locally under MIT Private AI workspace A lead agent and its sub-agents sharing local projects and memoryPick the one closest to what is on your desk todayFree, open source, macOS and Windows.Download Orkas — freeClient deliveryClient reports and meeting briefs, with the same project contextSoftware developmentFrom UI design to working code, build in one projectOrkas · Scale your business without hiringPrivacy · Terms · © 2026 Orkas",
+        "requested_url": "https://orkas.ai/use/",
+        "truncated": false
+      }
+    ]
+  }
+}

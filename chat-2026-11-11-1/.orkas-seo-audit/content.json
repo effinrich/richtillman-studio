@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "data": {
+    "content_score": 94,
+    "findings": [
+      {
+        "id": "no_answer_first",
+        "dimension": "content",
+        "severity": "medium",
+        "title": "No direct answer in the opening",
+        "evidence": "first paragraph is 44 chars",
+        "recommendation": "Front-load a 1–2 sentence direct answer in the first 30% of the page (GEO answer-first pattern).",
+        "leading_indicator": "first paragraph carries an extractable direct answer; AI-citation eligibility improves",
+        "failure_criterion": "recrawl still buries the answer",
+        "data_tier": "Estimated"
+      }
+    ],
+    "summary": { "total": 1 },
+    "meta": {
+      "url": "https://orkas.ai/",
+      "claims_detected": 11,
+      "ai_phrase_hits": 0,
+      "avg_sentence_words": 15.4,
+      "word_count": 2262
+    }
+  }
+}
