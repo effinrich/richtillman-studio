@@ -8,7 +8,7 @@ export const RESUME_SECTIONS: ResumeContent = {
   experience: [
     {
       title: "Founding Engineer - Open Source & AI Platform",
-      company: "ForgeKit (open source)",
+      company: "ForgeKit LLC",
       period: "Jun 2024 - Present",
       highlights: [
         "Built and maintain ForgeKit: an open-source suite of MCP servers, a Figma plugin, and a deterministic Nx monorepo generator, published as 11 npm packages.",
@@ -17,7 +17,7 @@ export const RESUME_SECTIONS: ResumeContent = {
     },
     {
       title: "Senior Software Engineer, AI Platform",
-      company: "",
+      company: "ForgeKit LLC",
       period: "Nov 2025 - Present",
       highlights: [
         "Evaluated, ranked, and red-teamed frontier AI model output against React and TypeScript rubrics for confidential clients, authoring adversarial cases to expose model failure modes."
@@ -181,6 +181,7 @@ export const RESUME_SECTIONS: ResumeContent = {
     "WCAG 2.1 AA"
   ]
 }
+
 
 
 
