@@ -4,15 +4,18 @@ import type { ResumeContent } from "./types"
 
 export const RESUME_SECTIONS: ResumeContent = {
   summary:
-    "Founding engineer of ForgeKit, an open-source MCP and agent-tooling suite with {{featured_npm_downloads}} npm downloads in 12 months. Fifteen years across five 0-to-1 startups, IC to Engineering Director. I build Nx monorepos, design systems, and React platforms from Figma through production. Seeking Staff or Principal roles in developer experience, AI platform, and design systems.",
+    "Founding engineer of ForgeKit, an open-source MCP, agent-skill and component-kit suite with {{featured_npm_downloads}} npm downloads in 12 months. Fifteen years across five 0-to-1 startups, IC to Engineering Director. I build Nx monorepos, design systems, and React platforms from Figma through production. Seeking Staff or Principal roles in developer experience, AI platform, and design systems.",
   experience: [
     {
       title: "Founding Engineer - Open Source & AI Platform",
       company: "ForgeKit LLC",
       period: "Jun 2024 - Present",
       highlights: [
-        "Built and maintain ForgeKit: an open-source suite of MCP servers, a Figma plugin, and a deterministic Nx monorepo generator, published as 11 npm packages.",
-        "Designed the agent context layer as harness and spec tooling for AI coding agents, shipped as reusable MCP servers rather than one-off scripts."
+        "Founded and maintain ForgeKit: MCP servers for Storybook, Figma, Radix and Nx monorepo generation, a Figma plugin, and eleven published npm packages with {{featured_npm_downloads}} downloads in 12 months.",
+        "Shipped forgekit-ui, a component kit with an MCP server inside it: 85 components, 96 stories, 10 open-code page blocks, an MCP server with 7 tools and 4 resources, and an Nx plugin that scaffolds it.",
+        "Designed the agent context layer: reusable MCP servers and installable agent skills a repository takes with one command (npx skills add effinrich/forgekit-ui, feature-based-skill, feature-sliced-design-skill).",
+        "Built the harness those agents run in: spec-stack with a hard gate and parallel agents, and agent-harness, whose gate writes its verdict from exit codes only and fails CI on a weakened gate.",
+        "Shipped the applications on top of it, all AI-integrated: a design-token converter, an MCP server directory, two offline-first mobile apps, an AI writing studio, a two-way Storybook and Figma bridge, and an overlay CMS."
       ]
     },
     {
@@ -181,6 +184,7 @@ export const RESUME_SECTIONS: ResumeContent = {
     "WCAG 2.1 AA"
   ]
 }
+
 
 
 
