@@ -56,17 +56,9 @@ export const RESUME_SECTIONS: ResumeContent = {
       ]
     },
     {
-      title: "Greenfield Engineer",
-      company: "Verizon Business",
-      period: "Feb 2021 - Jun 2021",
-      highlights: [
-        "Built a WebRTC video platform for a large university in the Northeast, inside a brand-new division formed around the BlueJeans acquisition. Next.js, MobX and the BlueJeans SDK."
-      ]
-    },
-    {
       title: "Frontend Architect & Tech Lead",
       company: "EPCVIP - microfrontend platform",
-      period: "Jan 2020 - Jul 2020",
+      period: "Jan 2021 - Jun 2021",
       highlights: [
         "Built EPCVIP's microfrontend platform: a hub plus four authenticated applications as services, turning two React developers into feature owners.",
         "Made the correct path the only path: TypeScript, opinionated linting, a feature-based layout and Storybook component-driven development, enforced by tooling rather than argument.",
@@ -74,9 +66,17 @@ export const RESUME_SECTIONS: ResumeContent = {
       ]
     },
     {
+      title: "Greenfield Engineer",
+      company: "Verizon Business",
+      period: "Apr 2021 - Jun 2021",
+      highlights: [
+        "Concurrent engagement: built a WebRTC video platform for a large university in the Northeast, inside a brand-new division formed around the BlueJeans acquisition. Next.js, MobX and the BlueJeans SDK."
+      ]
+    },
+    {
       title: "Lead Frontend Engineer",
       company: "Freebird",
-      period: "Sep 2016 - Jan 2020",
+      period: "Sep 2016 - Dec 2020",
       highlights: [
         "Built one of the earliest production React UI libraries on Storybook: a 200-component design system spanning B2B, B2C, and React Native, eliminating the need for separate iOS and Android teams.",
         "Migrated the team's Redux + Redux-Saga boilerplate to Redux Toolkit (RTK) in 2019, cutting state-management boilerplate and standardizing patterns across the design system.",
@@ -181,5 +181,6 @@ export const RESUME_SECTIONS: ResumeContent = {
     "WCAG 2.1 AA"
   ]
 }
+
 
 
