@@ -61,7 +61,7 @@ The two halves of the bridge agree on three rules, and each one is enforced in c
 
 ## License
 
-ForgeKit Bridge and the `@forgekit/sync-core` package are MIT licensed. Copyright (c) 2026 Rich Tillman. See the [LICENSE](https://github.com/effinrich/forgekit-bridge-v2/blob/master/LICENSE) file at the root of the forgekit-bridge-v2 repository.
+ForgeKit Bridge and the `@forgekit/sync-core` package are MIT licensed. Copyright (c) 2026 Rich Tillman. Read the [MIT license text](/license/).
 
 ## Where to go next
 

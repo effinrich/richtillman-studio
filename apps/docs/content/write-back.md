@@ -31,7 +31,7 @@ The dispatched `figma-to-code-sync.yml` workflow runs `nx run sync-testing:apply
 - `layoutMode: "VERTICAL"` becomes `flex flex-col`; `"HORIZONTAL"` becomes `flex` and `"NONE"` becomes `block`.
 - `itemSpacing 24` becomes `gap-6`.
 - Four equal paddings of 32 become `p-8`; unequal sides become `px-`/`py-`/`pt-` and so on.
-- `borderRadius` snaps to the nearest token, so `6` becomes `rounded-md` and `8` becomes `rounded-lg`.
+- `borderRadius` snaps to the nearest token, but the two write-back paths use different radius tables. On the `updatedClasses` response path, `SYSTEM_TOKEN_REFERENCE_DEFAULTS.borderRadius` in `packages/sync-core/src/resolvers/tailwind.ts` (with `snapToNearestRadiusToken`) maps `6` to `rounded-md` and `8` to `rounded-lg`. On the resolved cva component rewrite path, `RADIUS_BY_CLASS` in `packages/sync-core/src/component-writeback.ts` (with `radiusToken`) maps `6` to `rounded-sm` and `8` to `rounded-md`.
 - When present, width and height become `w-*`/`h-*`, alignment becomes `justify-*`/`items-*` and position becomes `left-*`/`top-*`.
 
 The response carries `updatedClasses` and `pandaProps`. The Panda adapter emits typed props and rejects `className`.

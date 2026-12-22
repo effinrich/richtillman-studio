@@ -17,7 +17,8 @@ export const PAGES: DocPage[] = [
   { slug: "pairing", file: "pairing.md", nav: "Pairing" },
   { slug: "capture-accuracy", file: "capture-accuracy.md", nav: "Capture accuracy" },
   { slug: "write-back", file: "write-back.md", nav: "Write-back" },
-  { slug: "shipping", file: "shipping.md", nav: "Shipping" }
+  { slug: "shipping", file: "shipping.md", nav: "Shipping" },
+  { slug: "license", file: "license.md", nav: "License" }
 ]
 
 /**
