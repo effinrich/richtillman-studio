@@ -1,4 +1,6 @@
-# Where things ship from
+---
+title: "Where things ship from"
+---
 
 Both the npm package `@forgekit/sync-core` and the Storybook site are intended to deploy from `master` (a project decision).
 

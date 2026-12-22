@@ -1,0 +1,7 @@
+---
+import { PageTitle as ForgePageTitle } from "./forge/page-title"
+
+const title = Astro.locals.starlightRoute.entry.data.title
+---
+
+<ForgePageTitle title={title} />

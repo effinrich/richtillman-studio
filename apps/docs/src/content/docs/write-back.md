@@ -1,4 +1,6 @@
-# Write-back rules
+---
+title: "Write-back rules"
+---
 
 In Figma, a designer edits a synced frame's auto-layout properties: layout mode, gap, padding, alignment or corner radius. The plugin posts the frame's geometry and the baseline it was built with to the registry, and the registry decides what happens to the source.
 

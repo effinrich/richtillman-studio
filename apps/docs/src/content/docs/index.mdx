@@ -1,4 +1,9 @@
-# ForgeKit Bridge
+---
+title: "ForgeKit Bridge"
+description: "Local two-way bridge between a compiled Storybook build and a Figma file."
+---
+
+import { NextSteps } from "../../components/forge/next-steps.tsx"
 
 ForgeKit Bridge is a local two-way bridge between a compiled Storybook build and a Figma file. It captures design system components from Storybook as layered Figma components, and writes layout edits made in Figma back into source for review.
 
@@ -65,9 +70,37 @@ ForgeKit Bridge and the `@forgekit/sync-core` package are MIT licensed. Copyrigh
 
 ## Where to go next
 
-- [Install](/install/): requirements and the first commands.
-- [First run](/first-run/): one command to the first synced component.
-- [Pairing](/pairing/): how the plugin is approved without an API key or a code to paste.
-- [Capture accuracy](/capture-accuracy/): what capture measures, how accuracy is checked, and the known limits.
-- [Write-back rules](/write-back/): what Figma edits write, and when they are refused.
-- [Where things ship](/shipping/): the npm package and the Storybook site.
+<NextSteps
+  items={[
+    {
+      href: "/install/",
+      label: "Install",
+      description: "requirements and the first commands."
+    },
+    {
+      href: "/first-run/",
+      label: "First run",
+      description: "the path from a fresh checkout to the first synced component."
+    },
+    {
+      href: "/pairing/",
+      label: "Pairing",
+      description: "how the plugin is approved without an API key or a code to paste."
+    },
+    {
+      href: "/capture-accuracy/",
+      label: "Capture accuracy",
+      description: "what capture measures, how accuracy is checked, and the known limits."
+    },
+    {
+      href: "/write-back/",
+      label: "Write-back rules",
+      description: "what Figma edits write, and when they are refused."
+    },
+    {
+      href: "/shipping/",
+      label: "Where things ship",
+      description: "the npm package and the Storybook site."
+    }
+  ]}
+/>

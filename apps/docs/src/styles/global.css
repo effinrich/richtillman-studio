@@ -1,0 +1,290 @@
+@import "forgekit-ui/styles.css";
+
+/*
+ * Starlight theme variables mapped onto forgekit-ui tokens.
+ * The token values themselves come from forgekit-ui/styles.css and switch
+ * between the default dark palette and the light palette on [data-theme].
+ */
+:root {
+  --sl-font: var(--fonts-sans);
+  --sl-font-mono: var(--fonts-mono);
+
+  --sl-color-white: var(--colors-fg-strong);
+  --sl-color-gray-1: var(--colors-fg-strong);
+  --sl-color-gray-2: var(--colors-fg-default);
+  --sl-color-gray-3: var(--colors-fg-muted);
+  --sl-color-gray-4: var(--colors-fg-subtle);
+  --sl-color-gray-5: var(--colors-border-default);
+  --sl-color-gray-6: var(--colors-border-subtle);
+  --sl-color-gray-7: var(--colors-bg-subtle);
+  --sl-color-black: var(--colors-bg-canvas);
+
+  --sl-color-accent-low: var(--colors-accent-subtle);
+  --sl-color-accent: var(--colors-accent-default);
+  --sl-color-accent-high: var(--colors-accent-hover);
+
+  --sl-color-text: var(--colors-fg-default);
+  --sl-color-text-accent: var(--colors-accent-hover);
+  --sl-color-text-invert: var(--colors-accent-fg);
+  --sl-color-bg: var(--colors-bg-canvas);
+  --sl-color-bg-nav: var(--colors-bg-panel);
+  --sl-color-bg-sidebar: var(--colors-bg-panel);
+  --sl-color-bg-inline-code: var(--colors-bg-subtle);
+  --sl-color-bg-accent: var(--colors-accent-default);
+  --sl-color-hairline-light: var(--colors-border-default);
+  --sl-color-hairline: var(--colors-border-subtle);
+  --sl-color-hairline-shade: var(--colors-border-default);
+  --sl-color-backdrop-overlay: var(--colors-bg-backdrop);
+
+  --sl-color-orange-low: var(--colors-status-amber-bg);
+  --sl-color-orange: var(--colors-amber-500);
+  --sl-color-orange-high: var(--colors-status-amber-fg);
+  --sl-color-red-low: var(--colors-status-crimson-bg);
+  --sl-color-red: var(--colors-crimson-500);
+  --sl-color-red-high: var(--colors-status-crimson-fg);
+  --sl-color-green-low: var(--colors-status-emerald-bg);
+  --sl-color-green: var(--colors-accent-default);
+  --sl-color-green-high: var(--colors-status-emerald-fg);
+  --sl-color-blue-low: color-mix(in srgb, var(--colors-info-fg) 14%, transparent);
+  --sl-color-blue: var(--colors-info-fg);
+  --sl-color-blue-high: var(--colors-info-fg);
+  --sl-color-purple-low: var(--colors-accent-subtle);
+  --sl-color-purple: var(--colors-accent-default);
+  --sl-color-purple-high: var(--colors-accent-hover);
+
+  --sl-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.12);
+  --sl-shadow-md: var(--shadows-elevated);
+  --sl-shadow-lg: var(--shadows-elevated);
+
+  --sl-text-2xs: var(--font-sizes-2xs);
+  --sl-text-xs: var(--font-sizes-xs);
+  --sl-text-sm: var(--font-sizes-sm);
+  --sl-text-base: var(--font-sizes-md);
+  --sl-text-lg: var(--font-sizes-lg);
+  --sl-text-xl: var(--font-sizes-xl);
+  --sl-text-2xl: var(--font-sizes-2xl);
+  --sl-text-h1: var(--font-sizes-3xl);
+  --sl-text-h2: var(--font-sizes-2xl);
+  --sl-text-h3: var(--font-sizes-xl);
+  --sl-text-h4: var(--font-sizes-lg);
+  --sl-text-h5: var(--font-sizes-md);
+  --sl-text-h6: var(--font-sizes-sm);
+}
+
+.site-title {
+  align-items: center;
+  gap: var(--spacing-2);
+  min-width: 0;
+  color: var(--sl-color-text-accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-title-name {
+  margin: 0;
+  font-size: var(--font-sizes-lg);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--colors-fg-strong);
+}
+
+.site-title:hover .site-title-name {
+  color: var(--colors-accent-hover);
+}
+
+.site-title-tag {
+  flex-shrink: 0;
+}
+
+.forge-page-title {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-size: var(--font-sizes-3xl);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--colors-fg-strong);
+}
+
+.forge-sidebar {
+  padding-top: var(--spacing-2);
+}
+
+.sl-markdown-content :is(h1, h2, h3, h4, h5, h6):not(:where(.not-content *)) {
+  font-family: var(--fonts-heading);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--colors-fg-strong);
+}
+
+.sl-markdown-content a:not(:where(.not-content *)) {
+  color: var(--colors-accent-hover);
+  text-decoration-color: color-mix(in srgb, var(--colors-accent-hover) 45%, transparent);
+  text-underline-offset: 3px;
+}
+
+.sl-markdown-content a:hover:not(:where(.not-content *)) {
+  color: var(--colors-fg-strong);
+}
+
+.sl-markdown-content :is(p, li, td, th) code:not(:where(.not-content *)) {
+  border-radius: var(--radii-sm);
+  background-color: var(--colors-bg-subtle);
+  color: var(--colors-accent-hover);
+  font-family: var(--fonts-mono);
+}
+
+.sl-markdown-content blockquote:not(:where(.not-content *)) {
+  border-inline-start: 2px solid var(--colors-accent-default);
+  padding-inline-start: var(--spacing-4);
+  color: var(--colors-fg-muted);
+}
+
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) {
+  border-bottom: 1px solid var(--colors-border-default);
+}
+
+.forge-next-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: var(--spacing-4);
+}
+
+.forge-next-steps > article {
+  height: 100%;
+}
+
+.forge-next-steps a {
+  font-family: var(--fonts-heading);
+  font-size: var(--font-sizes-lg);
+  font-weight: 600;
+  color: var(--colors-accent-hover);
+}
+
+.forge-next-steps a:hover {
+  color: var(--colors-fg-strong);
+}
+
+.forge-callout section {
+  padding: var(--spacing-4);
+  border-radius: var(--radii-md);
+}
+
+.forge-callout h3 {
+  font-family: var(--fonts-heading);
+  font-size: var(--font-sizes-sm);
+  font-weight: 600;
+}
+
+.forge-callout p {
+  font-size: var(--font-sizes-sm);
+  line-height: 1.6;
+}
+
+.forge-pagination {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: var(--spacing-4);
+}
+
+.forge-pagination-link {
+  width: 100%;
+  height: auto;
+  justify-content: space-between;
+  gap: var(--spacing-3);
+  padding: var(--spacing-4);
+  border-radius: var(--radii-md);
+  white-space: normal;
+  text-align: start;
+  text-decoration: none;
+}
+
+.forge-pagination-link:hover {
+  border-color: var(--colors-accent-default);
+}
+
+.forge-pagination-next {
+  text-align: end;
+}
+
+.forge-pagination-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.forge-pagination-label {
+  font-family: var(--fonts-mono);
+  font-size: var(--font-sizes-2xs);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--colors-fg-subtle);
+}
+
+.forge-pagination-title {
+  font-family: var(--fonts-heading);
+  font-size: var(--font-sizes-lg);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--colors-fg-strong);
+}
+
+.forge-pagination-arrow {
+  flex-shrink: 0;
+  font-size: var(--font-sizes-xl);
+  line-height: 1;
+  color: var(--colors-accent-hover);
+}
+
+.forge-source {
+  margin-top: var(--spacing-6);
+  padding-top: var(--spacing-4);
+  border-top: 1px solid var(--colors-border-subtle);
+}
+
+.forge-source p {
+  font-family: var(--fonts-sans);
+  line-height: 1.7;
+  color: var(--colors-fg-subtle);
+}
+
+.forge-source code {
+  font-family: var(--fonts-mono);
+  font-size: var(--font-sizes-xs);
+  color: var(--colors-accent-hover);
+}
+
+/* The mobile menu footer inherits the forgekit border tokens. */
+.sidebar-content .mobile-preferences {
+  border-top-color: var(--colors-border-subtle);
+}
+
+@media (max-width: 50rem) {
+  .site-title-name {
+    font-size: var(--font-sizes-md);
+  }
+}
+
+.forge-license-text {
+  margin-top: var(--sl-content-gap-y);
+  padding: var(--spacing-4) var(--spacing-5);
+  overflow-x: auto;
+  border: 1px solid var(--colors-border-default);
+  border-radius: var(--radii-md);
+  background-color: var(--colors-bg-panel);
+  color: var(--colors-fg-default);
+  font-family: var(--fonts-mono);
+  font-size: var(--font-sizes-sm);
+  line-height: 1.65;
+  white-space: pre;
+}
+
+.forge-license-text code {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+}

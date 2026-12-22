@@ -1,4 +1,6 @@
-# Capture accuracy and known limits
+---
+title: "Capture accuracy and known limits"
+---
 
 Capture turns tagged Storybook stories into a measured manifest and screenshots. This page describes what it measures, how its accuracy is checked, and what it does not represent.
 

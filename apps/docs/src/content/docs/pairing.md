@@ -1,4 +1,6 @@
-# Pairing
+---
+title: "Pairing"
+---
 
 Pairing connects the Figma plugin to the local registry without an API key and without a code to paste.
 

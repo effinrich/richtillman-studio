@@ -1,0 +1,7 @@
+---
+import { SiteTitle as ForgeSiteTitle } from "./forge/site-title"
+
+const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute
+---
+
+<ForgeSiteTitle href={siteTitleHref} title={siteTitle} />

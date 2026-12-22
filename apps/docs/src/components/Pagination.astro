@@ -1,0 +1,22 @@
+---
+import { Pagination as ForgePagination } from "./forge/pagination"
+
+const { pagination, dir } = Astro.locals.starlightRoute
+
+const prev = pagination.prev
+  ? { href: pagination.prev.href, label: pagination.prev.label }
+  : null
+const next = pagination.next
+  ? { href: pagination.next.href, label: pagination.next.label }
+  : null
+const previousLabel = Astro.locals.t("page.previousLink")
+const nextLabel = Astro.locals.t("page.nextLink")
+---
+
+<ForgePagination
+  {prev}
+  {next}
+  {dir}
+  {previousLabel}
+  {nextLabel}
+/>

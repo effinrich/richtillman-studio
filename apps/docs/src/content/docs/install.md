@@ -1,4 +1,6 @@
-# Install
+---
+title: "Install"
+---
 
 ForgeKit Bridge is an Nx monorepo (`apps/*`, `packages/*`) managed with Bun workspaces. Each app and package has its own `package.json` and is registered as an Nx project.
 
