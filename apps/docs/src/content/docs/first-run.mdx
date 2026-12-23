@@ -1,0 +1,104 @@
+---
+title: "First run: install to the first synced component"
+description: "The whole path from a fresh checkout to the first component set on a Figma canvas."
+---
+
+import { Callout } from "../../components/forge/callout.tsx"
+
+This is the whole path from a fresh checkout to the first component set on a Figma canvas. Run the commands from the repository root.
+
+## 1. Install dependencies and Chromium
+
+```bash
+bun install
+bunx playwright install chromium
+```
+
+## 2. Start the local registry and Storybook together
+
+```bash
+bun run dev:sync
+```
+
+Wait for `[dev:sync] Ready.` The command builds Storybook, captures every `manifest` story into `storybook-visual-manifest.json`, starts the registry in local mode on :4500, and starts the Storybook dev server on `http://localhost:6006` where the **ForgeKit** panel lives.
+
+It also rebuilds and recaptures whenever `packages/ui/src` changes, and writes a starting story for any component under `packages/ui/src/components/ui` that has none and exports a component named after its file. Leave this terminal running.
+
+If Storybook already answers on :6006, `dev:sync` uses it instead of starting a second copy.
+
+## 3. Build and stage the Figma plugin
+
+In a second terminal:
+
+```bash
+bunx nx run figma-drift-plugin:bundle
+```
+
+That writes `apps/figma-drift-plugin/bundle/manifest.json`, `bundle/dist/code.js` and `bundle/dist/ui.html`. Alternatively, `bun run plugin:build` writes `dist/` and you can import `apps/figma-drift-plugin/manifest.json` directly. CI's `plugin-bundle` job attaches the staged `bundle/` folder as the `figma-plugin-bundle` workflow artifact, so you can import it without building from source.
+
+## 4. Import and run the plugin in Figma desktop
+
+In the Figma desktop app, choose **Plugins → Development → Import plugin from manifest…** and pick `apps/figma-drift-plugin/bundle/manifest.json`, then run the plugin.
+
+<Callout
+  title="Figma caches development plugin bundles"
+  description="After a rebuild, reload the plugin (or restart Figma) before concluding that a change did not take."
+/>
+
+## 5. Pair the plugin
+
+In the plugin panel press **Pair with local registry**. The plugin banner starts `Waiting for approval in the Storybook panel.` and shows the 6-digit code to compare. Nothing is typed, pasted or copied.
+
+In Storybook at `http://localhost:6006`, open the **ForgeKit** panel. Under **Pairing approval**, check the plugin name (**ForgeKit Sync**), the Figma file name and the `code <6 digits>` shown there, compare the code with the plugin panel, then press **Approve**. The panel reports `Approved. The plugin is paired, and it will not ask again.`, the plugin status pill reads **Connected**, the feed records **Paired**, and the list under **Synced components** fills from the manifest.
+
+The registry remembers the plugin by the SHA-256 hash of its secret in `.forgekit/trusted-plugins.json` (git-ignored); the secret itself stays in Figma's `figma.clientStorage`. Every later **Pair with local registry** connects without asking again, including after a registry restart.
+
+## 6. Fetch and build the component matrix
+
+Press **Fetch & Build Component Matrix** in the plugin panel. The plugin pulls the manifest with its session token and builds the components and component sets in Figma from the captured element trees. The panel banner reports `Built <N> components` and the feed records **Built**; the list under **Synced components** lists the pulled stories, starting with `ui-alert--default` for the default Storybook, and that story's component set `UI/Alert` is on the canvas.
+
+The Figma half of this walkthrough has a fill-in proof form at `docs/proof/2026-12-22-first-synced-component-figma.md`.
+
+## Editing a synced component from Figma
+
+Select a synced component on the canvas and edit its auto-layout (layout mode, gap, padding, alignment or corner radius). In local mode the edit reaches the working tree:
+
+- A cva component edit appears in the **ForgeKit** panel under **Component edits awaiting confirmation** with its diff. Nothing is written until you press **Confirm** (or **Discard**).
+- The panel then reports **Applied**, **Partly applied** or **Refused**, and an unsafe target is refused with the reason.
+- Review the result with `git diff`.
+
+[Write-back rules](/write-back/) lists what edits do and when they are refused.
+
+## Running the parts separately
+
+- `bun run storybook` on its own attaches to a registry that `forgekit start` or `dev:sync` already left running (reading `.forgekit/bridge.json`), or starts `dev:sync` itself when no registry answers. `FORGEKIT_BRIDGE=off` turns the addon off, and `FORGEKIT_REGISTRY_URL` points it at a specific registry.
+- To serve an already-captured manifest without the capture loop, run `bun run dev:backend` with `BRIDGE_API_TOKEN` set. That command does not set local mode, so edits are staged to `storage/pending-mutations.json` and optionally dispatched instead of written to the working tree; pairing is still approved in Storybook.
+
+## Quick start without a Storybook build
+
+The repository ships a fixture generator so the pipeline can be exercised without a real Storybook build:
+
+```bash
+cp .env.example .env           # then set BRIDGE_API_TOKEN to any shared secret
+bun run test:scaffold          # nx run sync-testing:scaffold
+bun run engine:capture         # nx run sync-capture:capture
+bun run plugin:build           # nx build figma-drift-plugin
+bun run dev:backend            # nx serve figma-drift-backend
+```
+
+Expected result: `storage/screenshots/{light,dark}/components-button--primary.png` and `.../components-card--default.png` exist, and `storybook-visual-manifest.json` reports `"totalComponents": 2`. The fixture also carries a third story (`components-button--scratch`) without the `manifest` tag, and the capture reports it as skipped rather than capturing it.
+
+Then, in a second terminal:
+
+```bash
+$TOKEN=$(grep BRIDGE_API_TOKEN .env | cut -d= -f2)
+
+curl -X POST http://localhost:4500/api/sync/manifest \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $TOKEN" \
+  -d @storybook-visual-manifest.json
+curl -H "Authorization: Bearer $TOKEN" http://localhost:4500/api/plugin/pull
+curl -H "Authorization: Bearer $TOKEN" -o shot.png http://localhost:4500/assets/light/components-button--primary.png
+```
+
+`/assets` is mounted on `storage/screenshots` and requires a bearer token, so the theme directory is part of the URL.

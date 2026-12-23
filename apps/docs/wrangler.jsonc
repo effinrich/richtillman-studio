@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  // Placeholder Worker name. This is an assets-only Worker: wrangler uploads
+  // the static build in ./dist and no server script runs.
+  "name": "forgekit-bridge-docs",
+  "compatibility_date": "2026-09-17",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+  // No custom domain and no route is bound yet. When the domain is decided,
+  // add it here, for example:
+  //   "routes": [{ "pattern": "docs.example.com", "custom_domain": true }]
+}

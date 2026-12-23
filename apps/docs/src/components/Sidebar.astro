@@ -1,0 +1,31 @@
+---
+import MobileMenuFooter from "@astrojs/starlight/components/MobileMenuFooter.astro"
+import SidebarPersister from "@astrojs/starlight/components/SidebarPersister.astro"
+import { Sidebar as ForgeSidebar, type SidebarGroup } from "./forge/sidebar"
+
+const { sidebar } = Astro.locals.starlightRoute
+
+const groups: SidebarGroup[] = sidebar.map((entry) => {
+  if (entry.type === "link") {
+    return {
+      items: [{ id: entry.href, label: entry.label, href: entry.href }],
+    }
+  }
+  const items = entry.entries.flatMap((child) =>
+    child.type === "link"
+      ? [{ id: child.href, label: child.label, href: child.href }]
+      : [],
+  )
+  return { label: entry.label, items }
+})
+
+const activeId = Astro.url.pathname.endsWith("/")
+  ? Astro.url.pathname
+  : Astro.url.pathname + "/"
+---
+
+<SidebarPersister>
+  <ForgeSidebar groups={groups} activeId={activeId} />
+</SidebarPersister>
+
+<div class="md:sl-hidden"><MobileMenuFooter /></div>

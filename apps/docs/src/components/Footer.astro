@@ -1,0 +1,9 @@
+---
+import DefaultFooter from "@astrojs/starlight/components/Footer.astro"
+import { FooterNote } from "./forge/footer-note"
+
+const SOURCE_COMMIT = "4a2b87511d997db68eb23aff5fade3f4752dda8d"
+---
+
+<DefaultFooter />
+<FooterNote commit={SOURCE_COMMIT} />
